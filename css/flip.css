@@ -1,0 +1,29 @@
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;overflow:hidden;background:#000}
+body{font-family:Arial,Helvetica,sans-serif;-webkit-tap-highlight-color:transparent;user-select:none}
+.stage{position:fixed;inset:0;perspective:1400px;cursor:pointer;outline:none}
+.screen{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:48px 20px 80px;text-align:center;will-change:transform}
+.home{background:linear-gradient(90deg,#0f1f3d,#162b52);color:#fff;border-bottom:10px solid #b08d4a}
+.bull{background:#0f1f3d url(../images/bull.jpg) center 45%/auto 82% no-repeat}
+.bear{background:#0f1f3d url(../images/bear.jpg) center 45%/auto 82% no-repeat}
+.home .side-c{display:none}.bull .home-c,.bear .home-c{display:none}
+.logo{display:flex;gap:16px;align-items:center;text-align:left;justify-content:center}
+.globe{width:78px;height:78px;display:block;filter:drop-shadow(0 2px 6px rgba(0,0,0,.45))}
+.logo b{display:block;font:bold 40px Georgia,"Times New Roman",serif}
+.logo small{display:block;color:#c4aa78;letter-spacing:5px;font-size:14px;margin-top:4px}
+.tag{color:#c9a45c;font-weight:bold;font-size:22px;margin-top:34px}
+.motto{font:italic bold 20px Georgia,serif;margin-top:14px}
+.side-c{display:flex;flex-direction:column;align-items:center;gap:6px}
+.em{font-size:min(44vw,260px);line-height:1}
+.side-c h1{font-size:min(20vw,120px);letter-spacing:.12em;font-weight:900}
+.hint{position:absolute;bottom:72px;left:0;right:0;font-size:22px;letter-spacing:2px;opacity:.75;text-transform:uppercase}
+.spinning .hint{visibility:hidden}
+.disc{position:fixed;left:0;right:0;bottom:16px;text-align:center;font-size:17px;padding:0 12px;line-height:1.35;color:#fff;opacity:.85;text-shadow:0 1px 2px rgba(0,0,0,.6)}
+.disc a{color:#fff}
+.bull .hint,.bear .hint{display:none}
+@media (max-aspect-ratio:9/16){.bull,.bear{background-size:92% auto}}
+.reset{display:none;position:fixed;left:50%;bottom:60px;transform:translateX(-50%);z-index:5;padding:12px 28px;border:2px solid #b08d4a;border-radius:999px;background:rgba(15,31,61,.9);color:#fff;font:bold 15px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;cursor:pointer}
+.landed .reset{display:block}
+.mini{display:none;position:absolute;top:calc(18px + env(safe-area-inset-top));left:0;right:0;align-items:center;justify-content:center;gap:10px;color:#fff;font:bold 22px Georgia,"Times New Roman",serif;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.mini img{width:34px;height:34px}
+.bull .mini,.bear .mini{display:flex}

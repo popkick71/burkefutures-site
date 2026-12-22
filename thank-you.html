@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thank you | BFG Trading</title><link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16.png"><link rel="apple-touch-icon" href="/images/apple-touch-icon.png"><meta name="description" content="Request received."><meta name="robots" content="noindex">
+<link rel="stylesheet" href="css/styles.css"><script src="js/main.js?v=logosp" defer></script><style id="bfg-drop-width">nav.main ul.drop{min-width:14rem;white-space:nowrap}</style><style id="bfg-gold-nav">
+/* Gold Tracker menu (Dec 16, 2026 preview): BTC Tracker > BTC Levels, Gold Tracker > Gold Levels */
+nav.main li.hasdrop{position:relative}
+nav.main ul.drop{display:none;position:absolute;left:-.8rem;top:100%;min-width:11rem;white-space:nowrap;background:var(--navy);border:1px solid var(--navy2);border-top:2px solid var(--gold);padding:.6rem .8rem;flex-direction:column;gap:.5rem;z-index:50}
+nav.main li.hasdrop:hover>ul.drop,nav.main li.hasdrop:focus-within>ul.drop,nav.main li.hasdrop.open>ul.drop{display:flex}
+nav.main li.hasdrop>a .caret{font-size:.7em;margin-left:.3em;letter-spacing:0}
+@media(min-width:1201px){nav.main li.hasdrop>ul.drop{padding-top:.8rem;margin-top:-.1rem}}
+@media(max-width:1200px){nav.main.open ul.drop{display:flex;position:static;border:0;padding:.5rem 0 0 1rem;background:none}}
+</style>
+</head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap hbar"><a class="brand" href="index.html"><svg viewBox="0 0 260 52" role="img" aria-label="BFG Trading, Burke Futures"><image href="/images/bf-globe.png" x="0" y="3" width="44" height="44"/><text x="54" y="27" fill="#fff" font-family="Georgia,serif" font-size="22" font-weight="600">BFG Trading</text><text x="55" y="45" fill="#c7b48a" font-family="Arial,sans-serif" font-size="10.5" letter-spacing="3">BURKE FUTURES</text></svg></a>
+<button class="navtoggle" type="button" aria-expanded="false" aria-controls="mainnav">Menu</button>
+<nav class="main" id="mainnav" aria-label="Main"><ul><li class="hasdrop"><a href="btc-tracker.html">BTC Tracker<span class="caret" aria-hidden="true">&#9662;</span></a><ul class="drop"><li><a href="example.html">BTC Levels</a></li></ul></li><li class="hasdrop"><a href="gold-tracker.html">Gold Tracker<span class="caret" aria-hidden="true">&#9662;</span></a><ul class="drop"><li><a href="gold-levels.html">Gold Levels</a></li></ul></li><li><a href="flip.html" class="stack2">Bull or Bear<br>Flip</a></li><li><a href="contact.html">Contact</a></li></ul></nav></div></header>
+<main id="main">
+
+<section class="hero"><div class="wrap narrow"><p class="eyebrow">BFG Trading</p>
+<div id="success"><h1>Thank you</h1><p class="lead" id="thanks-lead">Your request was received. Burke Futures will follow up. You do not need to send a separate email.</p><p>This confirms receipt of your request, not paid access or an active subscription.</p></div>
+<div id="error" hidden><h1>Your form could not be sent</h1><p class="lead">Please go back, check your name and email, and try again. If the problem continues, call <a href="tel:+13127312292">(312) 731-2292</a>.</p></div>
+<p><a class="btn" href="research/index.html">Read the research</a> &nbsp; <a class="btn ghost" href="index.html">Home</a></p>
+<noscript><p>If the address bar shows <strong>?error=1</strong>, your form could not be sent. Please go back and try again.</p></noscript>
+</div></section>
+<script>
+(function () {
+  var failed = /(?:^|[?&])error=1(?:&|$)/.test(window.location.search);
+  document.getElementById('success').hidden = failed;
+  document.getElementById('error').hidden = !failed;
+  var w = (window.location.search.match(/[?&]w=([^&]*)/) || [])[1] || '';
+  w = decodeURIComponent(w);
+  if (!failed && w === 'pending') {
+    document.querySelector('#success h1').textContent = 'Check your email';
+    document.getElementById('thanks-lead').textContent = 'Almost done. We sent a short email to the address you entered. Open the link in it within 48 hours to confirm your request. Nothing else is sent until you confirm. If you do not see it, check your spam or junk folder.';
+  } else if (!failed && /^(complimentary|professional|institutional)$/.test(w)) {
+    document.getElementById('thanks-lead').textContent = 'Your request was received. You should also get a confirmation email shortly, and your first Free Daily Levels tomorrow. If the email is not in your inbox, check your spam or junk folder.';
+  }
+})();
+</script>
+
+<!-- bfg-follow-signup -->
+<section class="alt followbar" id="follow"><div class="wrap narrow"><p class="followline"><a href="https://x.com/BFG_Trading" rel="noopener">Follow @BFG_Trading on X</a> for the live tape. Get tomorrow&#39;s levels free.</p></div></section>
+</main>
+<footer class="site"><div class="wrap"><div class="cols">
+<div><h4>BFG Trading</h4><p>The research platform of Burke Futures. Educational research on SOFR (as published by the New York Fed and traded at CME Group) and gold futures at CME Group.</p></div>
+<div><h4>Site</h4><ul><li><a href="contact.html">Contact</a></li><li><a href="disclaimer.html">Disclaimer</a></li><li><a href="disclosures.html">Disclosures</a></li></ul></div>
+<div><h4>Contact</h4><ul><li style="color:#fff">Dan Burke</li><li><a href="contact.html">Inquiry form</a></li><li><a href="tel:+13127312292">(312) 731-2292</a></li><li><a href="mailto:db@burkefutures.com">db@burkefutures.com</a></li></ul></div></div>
+<p class="disc" id="numbers-sources" style="border-top:0;margin-top:1.5rem;padding-top:0">Where our numbers come from: Bitcoin levels from Kalshi; SR3Z27 from Yahoo Finance/CME, delayed about 10 minutes; spot gold from the Swissquote mid quote; gold futures (GC=F) from Yahoo Finance/COMEX. All times are Central Time. <a href="disclosures.html#sources">Sources</a> &middot; <a href="disclosures.html">Disclosures</a>.</p>
+<p class="disc">BFG Trading content is provided for educational and informational purposes only and is not investment, legal, tax, or trading advice, nor a solicitation to buy or sell any futures, options, or other instrument. Trading futures and options involves substantial risk of loss and is not suitable for all investors. Losses can exceed the amount deposited. Past performance is not indicative of future results. <a href="disclaimer.html">Full disclaimer</a>.<br>&copy; 2026 Burke Futures. All rights reserved.</p></div></footer>
+<script id="bfg-gold-nav-js">
+/* Touch / tap support for the Tracker submenus. On touch devices wider than the mobile
+   breakpoint, the first tap on "BTC Tracker" or "Gold Tracker" opens its submenu and the
+   second tap follows the link. At mobile widths the submenu is listed inline once Menu is open. */
+(function () {
+  var items = document.querySelectorAll('nav.main li.hasdrop');
+  if (!items.length) return;
+  function mq(q) { return window.matchMedia && window.matchMedia(q).matches; }
+  function closeAll(except) {
+    Array.prototype.forEach.call(items, function (li) {
+      if (li !== except) {
+        li.classList.remove('open');
+        var a = li.querySelector(':scope > a');
+        if (a) a.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
+  Array.prototype.forEach.call(items, function (li) {
+    var a = li.querySelector(':scope > a');
+    if (!a) return;
+    a.setAttribute('aria-haspopup', 'true');
+    a.setAttribute('aria-expanded', 'false');
+    a.addEventListener('click', function (ev) {
+      if (mq('(max-width: 1200px)')) return; /* submenu already listed inline */
+      if (!mq('(hover: none)')) return;      /* desktop: hover / focus opens it */
+      if (!li.classList.contains('open')) {
+        ev.preventDefault();
+        closeAll(li);
+        li.classList.add('open');
+        a.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+  document.addEventListener('click', function (ev) {
+    if (!ev.target.closest || !ev.target.closest('nav.main li.hasdrop')) closeAll(null);
+  });
+  document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape') closeAll(null); });
+})();
+</script>
+</body></html>

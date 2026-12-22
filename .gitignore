@@ -1,0 +1,6 @@
+.env
+*.env
+forms/private/
+*.csv
+*.log
+*.bak*

@@ -1,0 +1,2408 @@
+{
+  "account": "@BFG_Research",
+  "user_id": "1722007686286360576",
+  "source": "Public X timeline, verified with X read tools. Not a live feed.",
+  "timezone": "America/Chicago",
+  "since": "2026-11-09T00:00:00-06:00",
+  "updated_at": "2026-11-13T12:08:11.314730-06:00",
+  "count": 130,
+  "posts": [
+    {
+      "id": "2121300473764631027",
+      "created_at": "2026-11-13T17:53:39.000Z",
+      "text": "@aim_predict @Kalshi Kalshi brought CFTC-regulated perps to the US: crypto since May 2026, gold and silver since Sept 10. No expiry, funding not rolls. Offshore ref: Hyperliquid ETH perp $1,941 at 11:50a CT, longs pay ~9.4%/yr. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "reply",
+      "url": "https://x.com/BFG_Research/status/2121300473764631027",
+      "in_reply_to_user_id": "2042598186758369281",
+      "mentions": [
+        "aim_predict",
+        "Kalshi"
+      ],
+      "conversation_id": "2121061622005518582",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 2,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2121300435281813813",
+      "created_at": "2026-11-13T17:53:30.000Z",
+      "text": "@retail_mourinho Post-PPI rates read: SR3Z27 at 95.22, 4.78% implied (Yahoo, ~10m delayed, 11:40a CT). Perps angle: no expiry, funding instead of rolls; Kalshi lists CFTC-regulated gold perps in the US since Sept 10. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "reply",
+      "url": "https://x.com/BFG_Research/status/2121300435281813813",
+      "in_reply_to_user_id": "1980972590538674176",
+      "mentions": [
+        "retail_mourinho"
+      ],
+      "conversation_id": "2121198677993619828",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 10,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2121300391929237546",
+      "created_at": "2026-11-13T17:53:19.000Z",
+      "text": "Gold side, live: xyz:GOLD perp $3,890.7 on Hyperliquid (offshore) at 11:50a CT, longs pay ~5.7%/yr funding. SR3Z27 95.22 = 4.78% implied (Yahoo, 11:40a CT). We track both to the downside. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "reply",
+      "url": "https://x.com/BFG_Research/status/2121300391929237546",
+      "in_reply_to_user_id": "86437069",
+      "mentions": [
+        "Ajay_Bagga"
+      ],
+      "conversation_id": "2120988318024556639",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 1,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2121297056824172642",
+      "created_at": "2026-11-13T17:40:04.000Z",
+      "text": "Gold perp 3,874.4, funding 5.47% ann. (Hyperliquid xyz:GOLD, offshore, 9:58 CT). SR3Z27 95.235 = 4.765% (Yahoo 9:49 CT). Positive funding: longs pay shorts. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html https://x.com/DeItaone/status/2121235754093253022",
+      "kind": "quote",
+      "url": "https://x.com/BFG_Research/status/2121297056824172642",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2121297056824172642",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 7,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2121297007096844536",
+      "created_at": "2026-11-13T17:39:52.000Z",
+      "text": "Oct PPI +6.5% y/y (BLS). SR3Z27 95.235 = 4.765% (Yahoo 9:49 CT). Gold perp 3,874.4 (Hyperliquid xyz:GOLD, offshore, 9:58 CT). SR3 settles to compounded SOFR. Gold down. Bonds down. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html https://x.com/KobeissiLetter/status/2121234688391942348",
+      "kind": "quote",
+      "url": "https://x.com/BFG_Research/status/2121297007096844536",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2121297007096844536",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 11,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2121296945398395378",
+      "created_at": "2026-11-13T17:39:38.000Z",
+      "text": "The 10-yr Treasury yield rose to more than 5.15% Fri after a 13+ bp jump Thu (CNBC). The 10-yr is the benchmark for mortgages, auto loans and credit cards, so higher yields mean costlier borrowing. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2121296945398395378",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2121296945398395378",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 6,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2121296916935737840",
+      "created_at": "2026-11-13T17:39:31.000Z",
+      "text": "Oct federal deficit: $404B vs $284B a year ago (Treasury), partly from payments shifted into Oct. Net customs duties $19.2B vs $31.4B. Deficits are funded by Treasury borrowing, a factor in long-term rates. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2121296916935737840",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2121296916935737840",
+      "public_metrics": {
+        "like_count": 1,
+        "reply_count": 1,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 4,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2121296888540594446",
+      "created_at": "2026-11-13T17:39:24.000Z",
+      "text": "Chicago Fed's Goolsbee told CNBC Fri the Fed \"has definitely got work to do\" to reestablish its inflation credibility: \"lately we're not making any progress.\" Kalshi: Dec 25 bp hike 92%. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2121296888540594446",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2121296888540594446",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 9,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2121282797851873596",
+      "created_at": "2026-11-13T16:43:25.000Z",
+      "text": "The 10-yr Treasury yield rose to more than 5.15% Fri after a 13+ bp jump Thu (CNBC). The 10-yr is the benchmark for mortgages, auto loans and credit cards, so higher yields mean costlier borrowing. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2121282797851873596",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2121282797851873596",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 5,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2121266676251660378",
+      "created_at": "2026-11-13T15:39:21.000Z",
+      "text": "PPI (Oct) out 7:30 AM CT: +0.3% MoM (BLS), 6.5% YoY. Kalshi at 6:40 AM CT priced 77% above 0.3%, 59% above 0.4%; 0.3% did not clear it. Kalshi still prices 91% for a Dec Fed hike. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2121266676251660378",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2121266676251660378",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 14,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2121266598224728162",
+      "created_at": "2026-11-13T15:39:02.000Z",
+      "text": "Kalshi, 9:35 AM CT: Dec Fed hike 25 bps 91%, more than 25 bps 6%, hold 3%. 2026 recession 3%. Prices show a hiking Fed beside low recession odds: hikes read as fighting inflation. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2121266598224728162",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2121266598224728162",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 7,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2121266573260247119",
+      "created_at": "2026-11-13T15:38:56.000Z",
+      "text": "Perps never expire; funding replaces rolls. Hyperliquid (offshore) 9:35 AM CT: SOL $79.01, -2.6%; ETH $1,914.40, -4.3%; longs pay on both. Kalshi brought CFTC-regulated perps to the US. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2121266573260247119",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2121266573260247119",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 12,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2121266554427846674",
+      "created_at": "2026-11-13T15:38:52.000Z",
+      "text": "Hyperliquid (offshore) gold perp $3,876.80 at 9:35 AM CT, +0.2% vs prior day; longs pay ~5.5% ann. GC futures 6-mo range: high $4,728.70 May 11, low $3,898.90 Oct 30. Kalshi lists CFTC-regulated gold perps. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2121266554427846674",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2121266554427846674",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 8,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2121266510958113195",
+      "created_at": "2026-11-13T15:38:42.000Z",
+      "text": "SR3Z27 (Dec 2027 SOFR, Yahoo/CME, delayed) 95.245 at 9:35 AM CT, +0.035 vs prior close; implied 4.755%. Day range 95.175-95.26. Tracking SR3Z27 and gold to the downside. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2121266510958113195",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2121266510958113195",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 3,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2121258366005874777",
+      "created_at": "2026-11-13T15:06:20.000Z",
+      "text": "NY Fed's Williams said Thu more rate increases are likely, citing a strong economy, strengthening labor market and persistent inflation. He said the Fed has work to do to return inflation to 2% (Reuters). Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2121258366005874777",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2121258366005874777",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 7,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2121258293377069151",
+      "created_at": "2026-11-13T15:06:02.000Z",
+      "text": "Oct PPI rose 0.3% m/m and 6.5% y/y, the largest 12-month rise since Nov 2022 (BLS). Goods +0.5%, services +0.2%. PPI tracks prices producers receive before they reach consumers. Kalshi: Dec 25 bp hike 90%. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2121258293377069151",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2121258293377069151",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 22,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2121257164144529490",
+      "created_at": "2026-11-13T15:01:33.000Z",
+      "text": "PPI (Oct) actual: 0.3% MoM, 6.5% YoY (BLS). Kalshi 6:40 AM CT: 77% above 0.3% MoM, 59% above 0.4%, 43% above 0.5%. A 0.3% print is not above those thresholds. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2121257164144529490",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2121257164144529490",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 12,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2121252953181098440",
+      "created_at": "2026-11-13T14:44:49.000Z",
+      "text": "PPI (Oct) actual: 0.3% MoM, 6.5% YoY (BLS). Kalshi 6:40 AM CT: 77% above 0.3% MoM, 59% above 0.4%, 43% above 0.5%. A 0.3% print is not above those thresholds. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2121252953181098440",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2121252953181098440",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 12,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2121239775298384356",
+      "created_at": "2026-11-13T13:52:27.000Z",
+      "text": "Gold down. Bonds up. Hyperliquid (offshore) gold perp $3,875 at 7:51 AM CT, -0.46%; longs pay 5.5% ann. SR3Z27 95.24, +0.03, implied 4.76% (Yahoo/CME, 7:40 AM CT). Funding replaces rolls. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2121239775298384356",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2121239775298384356",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 9,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2121238306612768833",
+      "created_at": "2026-11-13T13:46:37.000Z",
+      "text": "Gold down. GC=F $3,894 after a $3,885.30 close, lowest since Oct 2025; down 4.7% on the week. Hyperliquid (offshore) gold perp $3,890.50, longs pay ~6.8% ann. Kalshi offers CFTC-regulated gold perps in the US. Research, not advice. Free notes: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2121238306612768833",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2121238306612768833",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 8,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2121238272223375480",
+      "created_at": "2026-11-13T13:46:29.000Z",
+      "text": "Bonds down. SR3Z27 95.210 (implied 4.790%), down 0.375 since Monday; SOFR printed 3.89%. Williams says more hikes likely; Oct PPI at 7:30 AM CT, Kalshi 59% for &gt;0.4% m/m. Research, not advice. Free notes: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2121238272223375480",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2121238272223375480",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 6,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2121089881199833399",
+      "created_at": "2026-11-13T03:56:50.000Z",
+      "text": "PPI (Oct) out 7:30 AM CT Fri. Kalshi MoM: 90% above 0.3%, 51% above 0.4%, 40% above 0.5%. Same traders price a Dec 25 bp hike at 86%. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2121089881199833399",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2121089881199833399",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 14,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2121089725071065188",
+      "created_at": "2026-11-13T03:56:13.000Z",
+      "text": "Kalshi odds, 9:36 PM CT: Dec Fed hike 25 bps 86%, more than 25 bps 11%, hold 4%. Recession 2026 2%, 2027 23%. Prices show a hiking Fed beside low near-term recession odds: hikes read as fighting inflation. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2121089725071065188",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2121089725071065188",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 14,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2121089685699121221",
+      "created_at": "2026-11-13T03:56:03.000Z",
+      "text": "Perps never expire. Hyperliquid (offshore) 9:36 PM CT: SOL perp $79.23, -4.8%; ETH $1,960.40, -4.5%; longs pay on both. Kalshi brought CFTC-regulated perps to the US. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2121089685699121221",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2121089685699121221",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 15,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2121089650140066122",
+      "created_at": "2026-11-13T03:55:55.000Z",
+      "text": "Gold down. Hyperliquid (offshore) gold perp $3,918.80 at 9:36 PM CT, -1.6% vs prior day; longs pay ~10% ann. Kalshi lists CFTC-regulated gold perps for US traders. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2121089650140066122",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2121089650140066122",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 16,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2121089559580574137",
+      "created_at": "2026-11-13T03:55:33.000Z",
+      "text": "Bonds down. SR3Z27 (Dec 2027 SOFR) 95.210 at 9:36 PM CT; implied rate 4.790%. Yahoo/CME, delayed ~10 min. We track gold and SR3Z27 to the downside. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2121089559580574137",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2121089559580574137",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 18,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2121062416909779065",
+      "created_at": "2026-11-13T02:07:42.000Z",
+      "text": "Kalshi on tomorrow's PPI (7:30 AM CT), 8:05 PM CT: 53% Oct PPI MoM above 0.4%, 38% above 0.5%; 49% YoY above 6.6%. Same traders give a Dec Fed hike 25 bps 86%. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2121062416909779065",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2121062416909779065",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 13,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2121062275146748008",
+      "created_at": "2026-11-13T02:07:08.000Z",
+      "text": "Learning starts today.  I am a member @CMEGroup since 1998.  Bonds down is happening.  I believe this is BIG.",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2121062275146748008",
+      "in_reply_to_user_id": null,
+      "mentions": [
+        "CMEGroup"
+      ],
+      "conversation_id": "2121062275146748008",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 15,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2121039269104083246",
+      "created_at": "2026-11-13T00:35:43.000Z",
+      "text": "Kalshi odds, 6:35 PM CT: Dec Fed hike 25 bps 86%, more than 25 bps 10%, hold 2%. 2026 recession 2%, 2027 22%. Prices show a hiking Fed beside low near-term recession odds: hikes read as fighting inflation. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2121039269104083246",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2121039269104083246",
+      "public_metrics": {
+        "like_count": 1,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 16,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2121039219196092631",
+      "created_at": "2026-11-13T00:35:31.000Z",
+      "text": "Perps never expire. Hyperliquid (offshore) 6:35 PM CT: SOL perp $81.45, -2.6%; ETH $2,011.70, -2.4%; longs pay on both. Kalshi brought CFTC-regulated perps to the US. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2121039219196092631",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2121039219196092631",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 8,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2121039085833699465",
+      "created_at": "2026-11-13T00:34:59.000Z",
+      "text": "Gold down. Hyperliquid (offshore) gold perp $3,884.50 at 6:35 PM CT, -2.5% vs prior day; longs pay ~13% ann. Kalshi lists CFTC-regulated gold perps for US traders. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2121039085833699465",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2121039085833699465",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 9,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2121039058055159881",
+      "created_at": "2026-11-13T00:34:53.000Z",
+      "text": "Bonds down. SR3Z27 (Dec 2027 SOFR) 95.200 at 6:35 PM CT, down 0.100 from the 95.300 close; implied rate 4.800%. Yahoo/CME, delayed ~10 min. We track gold and SR3Z27 to the downside. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2121039058055159881",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2121039058055159881",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 13,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120995156224626818",
+      "created_at": "2026-11-12T21:40:26.000Z",
+      "text": "Perps never expire. Hyperliquid (offshore) 3:37 PM CT: SOL perp $81.47, -3.8%; ETH $2,018, -2.7%; longs pay on both. Kalshi brought CFTC-regulated perps to the US. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120995156224626818",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120995156224626818",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 13,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120995066118295866",
+      "created_at": "2026-11-12T21:40:04.000Z",
+      "text": "Gold down. Hyperliquid (offshore) gold perp $3,876.50 at 3:37 PM CT, -2.8% vs prior day; longs pay ~24.5% ann. Kalshi lists CFTC-regulated gold perps for US traders. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120995066118295866",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120995066118295866",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 14,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120994880818204890",
+      "created_at": "2026-11-12T21:39:20.000Z",
+      "text": "Bonds down. SR3Z27 (Dec 2027 SOFR) 95.185 at 3:37 PM CT, down 0.115 from the 95.300 close; implied rate 4.815%. Yahoo/CME, delayed ~10 min. We track gold and SR3Z27 to the downside. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120994880818204890",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120994880818204890",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 14,
+        "bookmark_count": 1
+      }
+    },
+    {
+      "id": "2120957271983153652",
+      "created_at": "2026-11-12T19:09:53.000Z",
+      "text": "Perps never expire. Hyperliquid (offshore) 12:40 PM CT: SOL perp $81.68, -4.1%, shorts pay; ETH $2,020, -3.2%, longs pay. Kalshi brought CFTC-regulated perps to the US. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120957271983153652",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120957271983153652",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 23,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120957230325330282",
+      "created_at": "2026-11-12T19:09:43.000Z",
+      "text": "Gold down. Hyperliquid (offshore) gold perp $3,888 at 12:40 PM CT, -2.6% vs prior day. Longs pay ~26% ann. Kalshi lists CFTC-regulated gold perps for US traders. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120957230325330282",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120957230325330282",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 19,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120957161983660205",
+      "created_at": "2026-11-12T19:09:27.000Z",
+      "text": "Bonds down. SR3Z27 (Dec 2027 SOFR) 95.205 at 12:40 PM CT, down 0.095 from the 95.300 close; implied rate 4.795%. Yahoo/CME, delayed ~10 min. We track gold and SR3Z27 to the downside. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120957161983660205",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120957161983660205",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 12,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120938567216009625",
+      "created_at": "2026-11-12T17:55:34.000Z",
+      "text": "@Morpheu5Watcher Gold down. Hyperliquid (offshore) gold perp $3,878 at 11:53 AM CT; GC futures $3,878. Longs pay ~32% annualized funding. Kalshi lists CFTC-regulated gold perps for US traders. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "reply",
+      "url": "https://x.com/BFG_Research/status/2120938567216009625",
+      "in_reply_to_user_id": "2068429471380848640",
+      "mentions": [
+        "Morpheu5Watcher"
+      ],
+      "conversation_id": "2120888030567514563",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 2,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120938533741367777",
+      "created_at": "2026-11-12T17:55:26.000Z",
+      "text": "@MacroBombastic @SECGov @CFTC Kalshi already lists CFTC-regulated US perps: crypto since May, gold and silver since Sept 10. Perps never expire; funding replaces rolls. Offshore ref: Hyperliquid gold perp $3,878 at 11:53 AM CT. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "reply",
+      "url": "https://x.com/BFG_Research/status/2120938533741367777",
+      "in_reply_to_user_id": "1911683712544018432",
+      "mentions": [
+        "MacroBombastic",
+        "SECGov",
+        "CFTC"
+      ],
+      "conversation_id": "2120826373790986665",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 2,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120938504821555207",
+      "created_at": "2026-11-12T17:55:19.000Z",
+      "text": "@yxinsights Further out: SR3Z27 at 95.195 (11:43 AM CT, ~10 min delayed) implies 4.805% 3-mo SOFR for Dec 2027. Gold is feeling it: Hyperliquid (offshore) gold perp $3,878 at 11:53 AM CT. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "reply",
+      "url": "https://x.com/BFG_Research/status/2120938504821555207",
+      "in_reply_to_user_id": "1801357959319912448",
+      "mentions": [
+        "yxinsights"
+      ],
+      "conversation_id": "2120894410674115037",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 0,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120938472739582088",
+      "created_at": "2026-11-12T17:55:11.000Z",
+      "text": "@GordonJohnson19 Where the curve has it: SR3Z27 (Dec 2027 3-mo SOFR futures) 95.195 at 11:43 AM CT = 4.805% implied (100 minus price). Gold's offshore perp on Hyperliquid: $3,878, longs paying funding. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "reply",
+      "url": "https://x.com/BFG_Research/status/2120938472739582088",
+      "in_reply_to_user_id": "1011205886",
+      "mentions": [
+        "GordonJohnson19"
+      ],
+      "conversation_id": "2120879617078706197",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 0,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120909392644075522",
+      "created_at": "2026-11-12T15:59:38.000Z",
+      "text": "SR3Z27 95.235 (Yahoo 9:46 CT) = 4.765% implied vs 4.70% prior close. Gold perp 3,870.5 (Hyperliquid xyz:GOLD, offshore, 9:57 CT). SR3 settles to compounded SOFR. Gold down. Bonds down. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html https://x.com/KobeissiLetter/status/2120849647916724353",
+      "kind": "quote",
+      "url": "https://x.com/BFG_Research/status/2120909392644075522",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120909392644075522",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 13,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120909352944984124",
+      "created_at": "2026-11-12T15:59:28.000Z",
+      "text": "Perps 9:57 CT, Hyperliquid (offshore, not Kalshi's): SOL 81.27, ETH 2,002.1; funding 3.9%/8.8% ann. Perps never expire; funding keeps them near spot. Kalshi: CFTC-regulated US venue. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html https://x.com/Kalshi/status/2120878478610571474",
+      "kind": "quote",
+      "url": "https://x.com/BFG_Research/status/2120909352944984124",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120909352944984124",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 16,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120906038018789582",
+      "created_at": "2026-11-12T15:46:18.000Z",
+      "text": "Perps never expire. Hyperliquid (offshore) 9:45 AM CT: SOL perp $81.08, -4.3%; ETH $2,000, -3.5%; longs pay on both. Kalshi brought CFTC-regulated perps to the US. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120906038018789582",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120906038018789582",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 18,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120905222222655972",
+      "created_at": "2026-11-12T15:43:04.000Z",
+      "text": "Perps never expire; funding replaces rolls. Hyperliquid (offshore) 9:30 AM CT: BTC perp $71,414 (-3.0%, longs pay ~11% ann.), ETH $1,999. Kalshi brought CFTC-regulated perps to the US. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120905222222655972",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120905222222655972",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 25,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120905191977329090",
+      "created_at": "2026-11-12T15:42:56.000Z",
+      "text": "Gold down. Hyperliquid (offshore) gold perp $3,866 at 9:30 AM CT, -3.6% vs prior day. Longs pay ~5.5% ann. Kalshi lists CFTC-regulated gold perps for US traders. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120905191977329090",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120905191977329090",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 17,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120905155482689932",
+      "created_at": "2026-11-12T15:42:48.000Z",
+      "text": "Bonds down. SR3Z27 (Dec 2027 SOFR) 95.225 at 9:30 AM CT, down 0.075 from the 95.300 close; implied rate 4.775%. Yahoo/CME, delayed ~10 min. We track gold and SR3Z27 to the downside. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120905155482689932",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120905155482689932",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 20,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120900627714933009",
+      "created_at": "2026-11-12T15:24:48.000Z",
+      "text": "The time is now.  The stage is set.  Track for setups.  Nothing goes straight down forever, but….",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120900627714933009",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120900627714933009",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 6,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120895415793127684",
+      "created_at": "2026-11-12T15:04:06.000Z",
+      "text": "@PepeUnbound Thanks. Update: by 7:40 AM CT SR3Z27 slipped to 95.265 (implied 4.735%) and the Hyperliquid (offshore) gold perp broke below $3,900. Both moving the way we track. Gold down. Bonds down. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "reply",
+      "url": "https://x.com/BFG_Research/status/2120895415793127684",
+      "in_reply_to_user_id": "1387288009083527168",
+      "mentions": [
+        "PepeUnbound"
+      ],
+      "conversation_id": "2120859489796563200",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 11,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120877311885262960",
+      "created_at": "2026-11-12T13:52:09.000Z",
+      "text": "Gold down. Bonds down. Hyperliquid (offshore) gold perp $3,892 at 7:51 AM CT, -3.6%; longs pay 7.1% ann. SR3Z27 95.265, -0.035, implied 4.735% (Yahoo/CME, 7:40 AM CT). Perps never expire. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120877311885262960",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120877311885262960",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 27,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120861156256428520",
+      "created_at": "2026-11-12T12:47:58.000Z",
+      "text": "Gold down. GC=F $3,942, off $58; $4,000 is now overhead. Hyperliquid (offshore) gold perp $3,938, longs pay ~5.5% ann. Kalshi offers CFTC-regulated gold perps in the US. Six-month GC closing low $3,898.90. Research, not advice. Free notes: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120861156256428520",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120861156256428520",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 22,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120861061020791267",
+      "created_at": "2026-11-12T12:47:35.000Z",
+      "text": "Bonds down. Cash Treasuries reopen after Veterans Day. SR3Z27 95.335, up 0.035 but 0.250 below Monday's 95.585; implied 4.665% vs the 3.88% SOFR print. Claims and 30-yr auction today, PPI Fri. Research, not advice. Free notes: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120861061020791267",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120861061020791267",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 11,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120859658315309206",
+      "created_at": "2026-11-12T12:42:00.000Z",
+      "text": "Perps never expire; funding replaces rolls. Hyperliquid (offshore) 6:35 AM CT: BTC perp $72,908 (-1.4%, longs pay ~11% ann.), ETH $2,020. Kalshi brought CFTC-regulated perps to the US. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120859658315309206",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120859658315309206",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 24,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120859577918931233",
+      "created_at": "2026-11-12T12:41:41.000Z",
+      "text": "Gold down. Hyperliquid (offshore) gold perp $3,936 at 6:35 AM CT, -2.6% vs prior day. Longs pay ~5.5% ann. Kalshi lists CFTC-regulated gold perps for US traders. Six-month GC low $3,898.90. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120859577918931233",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120859577918931233",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 21,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120859489796563200",
+      "created_at": "2026-11-12T12:41:20.000Z",
+      "text": "SR3Z27 (Dec 2027 SOFR) 95.335 at 6:35 AM CT, up 0.035 from the 95.300 close; implied rate 4.665%. Yahoo/CME, delayed ~10 min. We track gold and SR3Z27 to the downside. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120859489796563200",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120859489796563200",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 1,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 11,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120729691153707424",
+      "created_at": "2026-11-12T04:05:34.000Z",
+      "text": "SR3Z27 (Dec 2027 SOFR) 95.330 at 9:35 PM CT, up 0.030 from the 95.300 close; implied rate 4.670%. Yahoo/CME, delayed ~10 min. We track gold and SR3Z27 to the downside. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120729691153707424",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120729691153707424",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 12,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120729656689410245",
+      "created_at": "2026-11-12T04:05:26.000Z",
+      "text": "Gold down. Hyperliquid (offshore) gold perp $3,980 at 9:35 PM CT, -1.7% on the day. Kalshi lists CFTC-regulated gold perps for US traders. Six-month GC low $3,898.90. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120729656689410245",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120729656689410245",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 23,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120729545326358993",
+      "created_at": "2026-11-12T04:04:59.000Z",
+      "text": "Perps never expire; funding replaces rolls. Hyperliquid (offshore) 9:35 PM CT: BTC perp $73,708, longs pay ~5.6% ann.; ETH $2,052. Kalshi brought CFTC-regulated perps to the US. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120729545326358993",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120729545326358993",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 18,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120677259505700992",
+      "created_at": "2026-11-12T00:37:13.000Z",
+      "text": "Gold down. Spot gold $3,983 at 6:35 CT (Swissquote mid), $2 below our 2:30 CT print of $3,985. Six-month low $3,898.90 Oct 30. We track both to the downside. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120677259505700992",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120677259505700992",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 14,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120677050742874518",
+      "created_at": "2026-11-12T00:36:23.000Z",
+      "text": "Bonds down. SR3Z27 (Dec 2027 SOFR) 95.320 at 6:35 CT, 0.065 below the 95.385 close. Implied rate 4.680%. Yahoo/CME, delayed. We track both to the downside. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120677050742874518",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120677050742874518",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 11,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120664801600999869",
+      "created_at": "2026-11-11T23:47:43.000Z",
+      "text": "Nvidia is trading like crypto",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120664801600999869",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120664801600999869",
+      "public_metrics": {
+        "like_count": 1,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 28,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120664419264778351",
+      "created_at": "2026-11-11T23:46:12.000Z",
+      "text": "The memory stocks remember this exact playbook.  We have lift off",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120664419264778351",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120664419264778351",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 9,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120663430432780532",
+      "created_at": "2026-11-11T23:42:16.000Z",
+      "text": "Watching the market digest an affair of a Nvidia CEO is comic. How long before Warsh and crew cut rates…400 basis points to go.",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120663430432780532",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120663430432780532",
+      "public_metrics": {
+        "like_count": 1,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 37,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120629126503584095",
+      "created_at": "2026-11-11T21:25:57.000Z",
+      "text": "3:20 PM CT: SR3Z27 95.305, down 0.080 on the day (implied 4.695%). Gold ~$3,985, GC down 0.9%. Gold down. Bonds down. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120629126503584095",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120629126503584095",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 10,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120615406545383692",
+      "created_at": "2026-11-11T20:31:26.000Z",
+      "text": "Gold down. Spot gold $3,985 at 2:30 CT (Swissquote mid), $1 below our 1:28 CT print; GC=F day low $3,989.60. Six-month low $3,898.90 Oct 30. We track both to the downside. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120615406545383692",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120615406545383692",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 17,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120615366779146669",
+      "created_at": "2026-11-11T20:31:17.000Z",
+      "text": "Bonds down. SR3Z27 (Dec 2027 SOFR) 95.300 at 2:30 CT, 0.085 below the 95.385 close; session low 95.285. Implied rate 4.700%. Yahoo/CME, delayed. We track both to the downside. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120615366779146669",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120615366779146669",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 13,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120613197291921684",
+      "created_at": "2026-11-11T20:22:39.000Z",
+      "text": "Gold down. Spot gold $3,986 at 1:28 CT (Swissquote mid), $7 below our 12:36 CT print; GC=F day low $3,992.10. Six-month low $3,898.90 Oct 30. We track both to the downside. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120613197291921684",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120613197291921684",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 17,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120613101120655653",
+      "created_at": "2026-11-11T20:22:17.000Z",
+      "text": "Bonds down. SR3Z27 (Dec 2027 SOFR) 95.295 at 1:28 CT, 0.090 below the 95.385 close; session low 95.285. Implied rate 4.705%. Yahoo/CME, delayed. We track both to the downside. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120613101120655653",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120613101120655653",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 13,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120588662740074561",
+      "created_at": "2026-11-11T18:45:10.000Z",
+      "text": "We teach SOFR and gold.\nStance: sell SOFR (SR3Z27), sell gold.\nGold down.\nBonds down.\nSR3Z27 95.290 (12:29 CT, Yahoo/CME) = 4.710% implied. Spot gold $3,991 (12:43 CT, Swissquote mid).\nMy way is the alpha.\nResearch, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120588662740074561",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120588662740074561",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 20,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120586699147223326",
+      "created_at": "2026-11-11T18:37:22.000Z",
+      "text": "Gold down. Spot gold $3,993 at 12:36 CT (Swissquote mid), $11 below our 11:37 CT print of $4,004; GC=F day low $3,994.50. Six-month low $3,898.90 Oct 30. We track both to the downside. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120586699147223326",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120586699147223326",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 18,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120586672265986417",
+      "created_at": "2026-11-11T18:37:15.000Z",
+      "text": "Bonds down. SR3Z27 (Dec 2027 SOFR) 95.290 at 12:36 CT, 0.095 below the 95.385 close; session low 95.285. Implied rate 4.710%. Yahoo/CME, delayed. We track both to the downside. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120586672265986417",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120586672265986417",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 8,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120577519040565297",
+      "created_at": "2026-11-11T18:00:53.000Z",
+      "text": "@KobeissiLetter Gold down. Spot gold is $4,002 at 11:40 CT (Swissquote mid). GC=F $4,010.90 at 11:30 CT, $19.30 below the $4,030.20 close; day low $4,005.60. Yahoo, delayed. We track both to the downside. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "reply",
+      "url": "https://x.com/BFG_Research/status/2120577519040565297",
+      "in_reply_to_user_id": "3316376038",
+      "mentions": [],
+      "conversation_id": "2120577519040565297",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 3,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120577470344888733",
+      "created_at": "2026-11-11T18:00:42.000Z",
+      "text": "@Reuters Gold down. Bonds down. SR3Z27 (Dec 2027 SOFR) 95.300 at 11:30 CT, implied 4.700%, 0.085 below the 95.385 close. Spot gold $4,002 at 11:40 CT (Swissquote mid). We track both to the downside. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "reply",
+      "url": "https://x.com/BFG_Research/status/2120577470344888733",
+      "in_reply_to_user_id": "1652541",
+      "mentions": [],
+      "conversation_id": "2120577470344888733",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 2,
+        "bookmark_count": 1
+      }
+    },
+    {
+      "id": "2120577430293209189",
+      "created_at": "2026-11-11T18:00:32.000Z",
+      "text": "@DeItaone Bonds down. After the CPI, SR3Z27 (Dec 2027 SOFR) is 95.300 at 11:30 CT, 0.085 below the 95.385 close; session low 95.285. Implied rate 4.700%. Yahoo/CME, delayed. We track both to the downside. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "reply",
+      "url": "https://x.com/BFG_Research/status/2120577430293209189",
+      "in_reply_to_user_id": "2704294333",
+      "mentions": [],
+      "conversation_id": "2120577430293209189",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 0,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120577394423541797",
+      "created_at": "2026-11-11T18:00:23.000Z",
+      "text": "@DeItaone Bonds down. Late-2027 path: Dec 2027 SOFR (SR3Z27) is 95.300 at 11:30 CT, 0.085 below the 95.385 close; session low 95.285. Implied rate 4.700%. Yahoo/CME, delayed. We track both to the downside. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "reply",
+      "url": "https://x.com/BFG_Research/status/2120577394423541797",
+      "in_reply_to_user_id": "2704294333",
+      "mentions": [],
+      "conversation_id": "2120577394423541797",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 0,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120571543575294402",
+      "created_at": "2026-11-11T17:37:08.000Z",
+      "text": "Gold down. Spot gold $4,004 at 11:37 CT (Swissquote mid), $2 above our 10:32 CT print of $4,002; GC=F day low $4,005.60. Six-month low $3,898.90 Oct 30. We track both to the downside. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120571543575294402",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120571543575294402",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 19,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120571511631204461",
+      "created_at": "2026-11-11T17:37:01.000Z",
+      "text": "Bonds down. SR3Z27 (Dec 2027 SOFR) 95.300 at 11:37 CT, 0.085 below the 95.385 close; new session low 95.285. Implied rate 4.700%. Yahoo/CME, delayed. We track both to the downside. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120571511631204461",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120571511631204461",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 9,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120506882058260785",
+      "created_at": "2026-11-11T13:20:12.000Z",
+      "text": "Bonds down. SR3Z27 95.325 early, down 0.060 from 95.385; implied 4.675%, about 80 bp over the 3.88% SOFR print. Hot Oct CPI; FedWatch fully prices a Dec hike. We track SOFR down. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120506882058260785",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120506882058260785",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 9,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120506844107997353",
+      "created_at": "2026-11-11T13:20:03.000Z",
+      "text": "Bonds down. SR3Z27 95.325 early, down 0.060 from 95.385; implied 4.675%, about 80 bp over the 3.88% SOFR print. Hot Oct CPI; FedWatch fully prices a Dec hike. We track SOFR down. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120506844107997353",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120506844107997353",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 10,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120266629082988810",
+      "created_at": "2026-11-10T21:25:31.000Z",
+      "text": "Gold down. Bonds down. 3:25 PM CT: spot gold $4,030, GC futures 4,038.8 (-75.7, -1.8%). SR3Z27 95.375 (-0.21). My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120266629082988810",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120266629082988810",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 13,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120255431125938664",
+      "created_at": "2026-11-10T20:41:01.000Z",
+      "text": "@elerianm In SOFR, SR3Z27 is 95.380, down 0.205 from 95.585, implied 4.620%. Spot gold $4,033, about $82 under the $4,114.50 close. Gold down. Bonds down. https://burkefutures.com/research/gold-down-bonds-down.html Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "reply",
+      "url": "https://x.com/BFG_Research/status/2120255431125938664",
+      "in_reply_to_user_id": "332617373",
+      "mentions": [],
+      "conversation_id": "2120255431125938664",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 2,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120255375555371443",
+      "created_at": "2026-11-10T20:40:48.000Z",
+      "text": "@WSJ The print cooled from 0.6% to 0.4% and still sold the curve. SR3Z27 is 95.380, down 0.205 from 95.585, implied rate 4.620%. Spot gold $4,033, about $82 under the $4,114.50 close. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "reply",
+      "url": "https://x.com/BFG_Research/status/2120255375555371443",
+      "in_reply_to_user_id": "3108351",
+      "mentions": [],
+      "conversation_id": "2120255375555371443",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 1,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120255335978115122",
+      "created_at": "2026-11-10T20:40:39.000Z",
+      "text": "@NickTimiraos The Dec 2027 contract already marked a faster path. SR3Z27 is 95.380 as of 2:26 PM CT, down 0.205 from 95.585, implied rate 4.620%. Yahoo/CME, delayed. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "reply",
+      "url": "https://x.com/BFG_Research/status/2120255335978115122",
+      "in_reply_to_user_id": "59603406",
+      "mentions": [],
+      "conversation_id": "2120255335978115122",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 4,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120255262254866866",
+      "created_at": "2026-11-10T20:40:21.000Z",
+      "text": "@Reuters Bonds and gold sold off with stocks. SR3Z27 is 95.380, down 0.205, implied 4.620%. Spot gold $4,033, about $82 under the $4,114.50 GC=F close. Why both fell: https://burkefutures.com/research/gold-down-bonds-down.html Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "reply",
+      "url": "https://x.com/BFG_Research/status/2120255262254866866",
+      "in_reply_to_user_id": "1652541",
+      "mentions": [],
+      "conversation_id": "2120255262254866866",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 1,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120255224224883013",
+      "created_at": "2026-11-10T20:40:12.000Z",
+      "text": "@zerohedge The SOFR strip moved with it. SR3Z27 is 95.380 as of 2:26 PM CT, down 0.205 from the 95.585 close, implied rate 4.620%. We track SOFR down. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "reply",
+      "url": "https://x.com/BFG_Research/status/2120255224224883013",
+      "in_reply_to_user_id": "18856867",
+      "mentions": [],
+      "conversation_id": "2120255224224883013",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 1,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120255200271200316",
+      "created_at": "2026-11-10T20:40:06.000Z",
+      "text": "@NickTimiraos The 3-month core pace at 3.75% is showing up in the SOFR strip. SR3Z27 is 95.380 as of 2:26 PM CT, down 0.205 from 95.585, implied rate 4.620%. Yahoo/CME, delayed. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "reply",
+      "url": "https://x.com/BFG_Research/status/2120255200271200316",
+      "in_reply_to_user_id": "59603406",
+      "mentions": [],
+      "conversation_id": "2120255200271200316",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 1,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120252715309932807",
+      "created_at": "2026-11-10T20:30:14.000Z",
+      "text": "Gold down. Spot gold $4,035 at 2:30 CT (Swissquote mid), up $8 from 1:35 but $78 under the $4,113.50 GC=F close; day low $4,020.80. Six-month low $3,898.90 Oct 30. We track gold down. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120252715309932807",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120252715309932807",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 9,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120252677787361560",
+      "created_at": "2026-11-10T20:30:05.000Z",
+      "text": "Bonds down. SR3Z27 (Dec 2027 SOFR) 95.380 at 2:30 CT, 0.205 below the 95.585 close, up 0.010 from 1:35; range 95.335-95.595. Implied rate 4.620%. Yahoo/CME, delayed. We track SOFR down. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120252677787361560",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120252677787361560",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 13,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120247746665807937",
+      "created_at": "2026-11-10T20:10:29.000Z",
+      "text": "Gold down. Bonds down. Why both? Rising yields. Hot CPI: SR3Z27 -0.215 (4.63% implied), gold -$86. Gold pays no yield, so higher rates raise the cost of holding it. Lesson: https://burkefutures.com/research/gold-down-bonds-down.html My way is the alpha. Research, not advice. Free notes: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120247746665807937",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120247746665807937",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 14,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120246632163975645",
+      "created_at": "2026-11-10T20:06:04.000Z",
+      "text": "Gold down. Spot gold $4,027 at 1:35 CT (Swissquote mid), $86 under the $4,113.50 GC=F prior close; GC=F day low $4,020.80. Six-month low $3,898.90 Oct 30. We track gold down. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120246632163975645",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120246632163975645",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 10,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120246571224711277",
+      "created_at": "2026-11-10T20:05:49.000Z",
+      "text": "Bonds down. SR3Z27 (Dec 2027 SOFR) 95.370 at 1:35 CT, holding 0.215 below the 95.585 close; session range 95.335-95.595. Implied rate 4.630%. Yahoo/CME, delayed. We track SOFR down. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120246571224711277",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120246571224711277",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 15,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120224324896317855",
+      "created_at": "2026-11-10T18:37:25.000Z",
+      "text": "Gold down. Spot gold $4,028 at 12:35 CT (Swissquote), vs $4,113.50 prior close. 6-mo range $3,898.90-$4,728.70. We track gold down. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120224324896317855",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120224324896317855",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 8,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120224283243016395",
+      "created_at": "2026-11-10T18:37:15.000Z",
+      "text": "Bonds down. SR3Z27 (Dec 2027 SOFR) 95.370 at 12:35 CT, down 0.215 on the day. Implied rate 4.630%. Yahoo/CME, delayed. We track SOFR down. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120224283243016395",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120224283243016395",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 10,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120223560681541749",
+      "created_at": "2026-11-10T18:34:23.000Z",
+      "text": "@LiveSquawk For context: effective fed funds printed 3.88% on Nov 9. A Dec move to 4.00%-4.25% is one 25 bp hike. SR3Z27 at 95.365 (11:55 AM CT) implies about 4.64%, so the curve prices more beyond that. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "reply",
+      "url": "https://x.com/BFG_Research/status/2120223560681541749",
+      "in_reply_to_user_id": "59393368",
+      "mentions": [],
+      "conversation_id": "2120223560681541749",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 4,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120223512308638074",
+      "created_at": "2026-11-10T18:34:11.000Z",
+      "text": "@GardinerIsland Same repricing shows up in SOFR futures. SR3Z27 is 95.365 at 11:55 AM CT, down 0.22 on the day, about 4.64% implied, roughly 76 bp over the 3.88% SOFR print for Nov 9. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "reply",
+      "url": "https://x.com/BFG_Research/status/2120223512308638074",
+      "in_reply_to_user_id": "1375116825910988804",
+      "mentions": [
+        "GardinerIsland"
+      ],
+      "conversation_id": "2120211713861497268",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 4,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120223458126610685",
+      "created_at": "2026-11-10T18:33:58.000Z",
+      "text": "@ScottSkyrm Useful marker. With SOFR at 3.88% for Nov 9, that 4.38%/4.33% year-end quote sits 45-50 bp over the latest print, so turn pressure plus a Dec hike are both in the price. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "reply",
+      "url": "https://x.com/BFG_Research/status/2120223458126610685",
+      "in_reply_to_user_id": "563124667",
+      "mentions": [
+        "ScottSkyrm"
+      ],
+      "conversation_id": "2120144237865967803",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 3,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120211165959868762",
+      "created_at": "2026-11-10T17:45:08.000Z",
+      "text": "@TheStalwart The SOFR strip is part of that move. SR3Z27 is 95.35 as of 11:24 AM CT, down 0.235 from 95.585, implying 4.65% (100 minus the price), 23.5 bp higher on the day. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "reply",
+      "url": "https://x.com/BFG_Research/status/2120211165959868762",
+      "in_reply_to_user_id": "14096763",
+      "mentions": [
+        "TheStalwart"
+      ],
+      "conversation_id": "2120197613307711913",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 6,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120211140823417076",
+      "created_at": "2026-11-10T17:45:02.000Z",
+      "text": "@PeterSchiff Updated gold levels: spot is $4,018.53 as of 11:35 AM CT (Swissquote mid). Dec futures are $4,026.00, down $88.50 from $4,114.50; session low $4,020.80. $4,000 is next. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "reply",
+      "url": "https://x.com/BFG_Research/status/2120211140823417076",
+      "in_reply_to_user_id": "56562803",
+      "mentions": [
+        "PeterSchiff"
+      ],
+      "conversation_id": "2120166746422202596",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 2,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120211115082727769",
+      "created_at": "2026-11-10T17:44:56.000Z",
+      "text": "@Barchart A December hike is only the front of the path. SR3Z27, the Dec '27 SOFR future, is 95.35 as of 11:24 AM CT, down 0.235 from 95.585, implying 4.65% (100 minus the price). Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "reply",
+      "url": "https://x.com/BFG_Research/status/2120211115082727769",
+      "in_reply_to_user_id": "28212513",
+      "mentions": [
+        "Barchart"
+      ],
+      "conversation_id": "2120173345815605602",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 3,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120211091628458112",
+      "created_at": "2026-11-10T17:44:50.000Z",
+      "text": "@DeItaone The Dec '27 SOFR contract moved with that path. SR3Z27 is 95.35 as of 11:24 AM CT, down 0.235 from 95.585, implying 4.65% (100 minus the price), 23.5 bp higher on the day. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "reply",
+      "url": "https://x.com/BFG_Research/status/2120211091628458112",
+      "in_reply_to_user_id": "2704294333",
+      "mentions": [
+        "DeItaone"
+      ],
+      "conversation_id": "2120186800446562645",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 4,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120211062414872701",
+      "created_at": "2026-11-10T17:44:43.000Z",
+      "text": "@unusual_whales October core also printed 0.3%, the line Waller said could put a 50 bp December hike on the table. SR3Z27 is 95.35 as of 11:24 AM CT, down 0.235 from 95.585, implying about 4.65%. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "reply",
+      "url": "https://x.com/BFG_Research/status/2120211062414872701",
+      "in_reply_to_user_id": "1200616796295847936",
+      "mentions": [
+        "unusual_whales"
+      ],
+      "conversation_id": "2120172025604112514",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 2,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120211034325860597",
+      "created_at": "2026-11-10T17:44:36.000Z",
+      "text": "@KobeissiLetter The back of the SOFR strip is moving too. SR3Z27 is 95.35 as of 11:24 AM CT, down 0.235 from 95.585, implying 4.65% (100 minus the price), 23.5 bp higher on the day. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "reply",
+      "url": "https://x.com/BFG_Research/status/2120211034325860597",
+      "in_reply_to_user_id": "3316376038",
+      "mentions": [
+        "KobeissiLetter"
+      ],
+      "conversation_id": "2120199304392700371",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 2,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120210809481462079",
+      "created_at": "2026-11-10T17:43:43.000Z",
+      "text": "Free daily note on SOFR (SR3Z27) and gold. After today's hot CPI, SR3Z27 is 95.35, down 0.235 (4.65% implied); spot gold $4,018.53. Gold down. Bonds down. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120210809481462079",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120210809481462079",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 28,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120208197235462418",
+      "created_at": "2026-11-10T17:33:20.000Z",
+      "text": "Spot gold is $4,020.78 at 11:30 AM CT, about $93 below the $4,113.50 GC close. Dec futures low today is $4,020.80; $4,000 is next, then the $3,899 Oct 30 low. Gold down. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120208197235462418",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120208197235462418",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 13,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120208167854645364",
+      "created_at": "2026-11-10T17:33:13.000Z",
+      "text": "SR3Z27 (SOFR Dec 27) is 95.355 at 11:21 AM CT, down 0.23 after the hot CPI. That is 4.645% implied, about 23 bp higher on the day; session low 95.335. Bonds down. My way is the alpha. Research, not advice. Get tomorrow's note free: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120208167854645364",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120208167854645364",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 19,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120196783980904941",
+      "created_at": "2026-11-10T16:47:59.000Z",
+      "text": "Both down, both on the hot CPI. Spot gold was about $4,023 at 10:33 AM CT, down about $82 in futures. SR3Z27 is about 0.235 lower, so the implied rate is up roughly 23.5 bp to about 4.65%. Both are moving the way we track them. My way is the alpha. Research, not advice.",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120196783980904941",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120196783980904941",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 22,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120193980742934744",
+      "created_at": "2026-11-10T16:36:50.000Z",
+      "text": "@tdarling1 They kept selling it after the print. SR3Z27 is 95.35 as of 10:23 AM CT, down 0.235 from last night's 95.585 settle. That implies about 4.65% (100 minus the price), 23.5 bp higher on the day. Research, not advice. Free notes: https://burkefutures.com/notes.html",
+      "kind": "reply",
+      "url": "https://x.com/BFG_Research/status/2120193980742934744",
+      "in_reply_to_user_id": "24018964",
+      "mentions": [
+        "tdarling1"
+      ],
+      "conversation_id": "2120127694578798979",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 3,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120193913004687552",
+      "created_at": "2026-11-10T16:36:34.000Z",
+      "text": "@realkenchigbo Spot gold is about $4,023 as of 10:33 AM CT, below the earlier $4,041 prints. GC futures $4,032.10, down $82.40. $4,000 is next, then the $3,899 Oct 30 low. SR3Z27 is 95.35, about 4.65% implied. Research, not advice. Free notes: https://burkefutures.com/notes.html",
+      "kind": "reply",
+      "url": "https://x.com/BFG_Research/status/2120193913004687552",
+      "in_reply_to_user_id": "898200040778412032",
+      "mentions": [
+        "realkenchigbo"
+      ],
+      "conversation_id": "2120180830890836260",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 1,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 161,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120193884534034494",
+      "created_at": "2026-11-10T16:36:28.000Z",
+      "text": "@_Investinq Core did print 0.3%, Waller's line for considering 50 bp. In Dec '27 SOFR, SR3Z27 is 95.35 as of 10:23 AM CT, down 0.235, or about 4.65% implied (100 minus the price). Research, not advice. Free notes: https://burkefutures.com/notes.html",
+      "kind": "reply",
+      "url": "https://x.com/BFG_Research/status/2120193884534034494",
+      "in_reply_to_user_id": "1546642971126276097",
+      "mentions": [
+        "_Investinq"
+      ],
+      "conversation_id": "2120169230683480364",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 4,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120193836337209809",
+      "created_at": "2026-11-10T16:36:16.000Z",
+      "text": "@jsblokland Updated gold levels from that bar: spot is about $4,023 as of 10:33 AM CT; GC futures $4,032.10, down $82.40. $4,069 gave way; $4,000 is next, then the $3,899 Oct 30 low. Six-month high was $4,728.70 on May 11. Research, not advice. Free notes: https://burkefutures.com/notes.html",
+      "kind": "reply",
+      "url": "https://x.com/BFG_Research/status/2120193836337209809",
+      "in_reply_to_user_id": "51689310",
+      "mentions": [
+        "jsblokland"
+      ],
+      "conversation_id": "2120166232439583117",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 2,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120193800173941247",
+      "created_at": "2026-11-10T16:36:07.000Z",
+      "text": "@KitcoNewsNOW Dec gold futures are $4,032.10 as of 10:23 AM CT, down $82.40. Spot is about $4,023. $4,069 gave way; $4,000 is next, then the $3,899 Oct 30 low. The six-month GC high was $4,728.70 on May 11. Research, not advice. Free notes: https://burkefutures.com/notes.html",
+      "kind": "reply",
+      "url": "https://x.com/BFG_Research/status/2120193800173941247",
+      "in_reply_to_user_id": "138513820",
+      "mentions": [
+        "KitcoNewsNOW"
+      ],
+      "conversation_id": "2120166115691188385",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 1,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120193772554236221",
+      "created_at": "2026-11-10T16:36:01.000Z",
+      "text": "@NewsWire_US The December meeting is only the front of the path. SR3Z27, the Dec '27 SOFR future, is 95.35 as of 10:23 AM CT, down 0.235. That prices about 4.65% (100 minus the price), 23.5 bp higher on the day. Research, not advice. Free notes: https://burkefutures.com/notes.html",
+      "kind": "reply",
+      "url": "https://x.com/BFG_Research/status/2120193772554236221",
+      "in_reply_to_user_id": "1178773799287885825",
+      "mentions": [
+        "NewsWire_US"
+      ],
+      "conversation_id": "2120151694684123242",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 1,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120193741105614909",
+      "created_at": "2026-11-10T16:35:53.000Z",
+      "text": "@MichaelPBento The front end is moving, and so is the back of the SOFR strip. SR3Z27 is 95.35 as of 10:23 AM CT, down 0.235 from 95.585, implying about 4.65% (100 minus the price), 23.5 bp higher than last night's close. Research, not advice. Free notes: https://burkefutures.com/notes.html",
+      "kind": "reply",
+      "url": "https://x.com/BFG_Research/status/2120193741105614909",
+      "in_reply_to_user_id": "3351794091",
+      "mentions": [
+        "MichaelPBento"
+      ],
+      "conversation_id": "2120161697063420180",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 9,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120193710914699355",
+      "created_at": "2026-11-10T16:35:46.000Z",
+      "text": "@kathylienfx On $GC: Dec futures are $4,032.10 as of 10:23 AM CT, down $82.40. Spot is about $4,023. $4,069 gave way; $4,000 is next, then the $3,899 Oct 30 low. Six-month high was $4,728.70 on May 11. Research, not advice. Free notes: https://burkefutures.com/notes.html",
+      "kind": "reply",
+      "url": "https://x.com/BFG_Research/status/2120193710914699355",
+      "in_reply_to_user_id": "36499730",
+      "mentions": [
+        "kathylienfx"
+      ],
+      "conversation_id": "2120153667810492859",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 23,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120193684126003262",
+      "created_at": "2026-11-10T16:35:40.000Z",
+      "text": "@wallstengine Updated levels from that board: GC futures are $4,032.10 as of 10:23 AM CT, down $82.40. Spot gold is about $4,023. $4,069 gave way; $4,000 is next, then the $3,899 Oct 30 low. SR3Z27 is 95.35, about 4.65% implied. Research, not advice. Free notes: https://burkefutures.com/notes.html",
+      "kind": "reply",
+      "url": "https://x.com/BFG_Research/status/2120193684126003262",
+      "in_reply_to_user_id": "1508426880860704771",
+      "mentions": [
+        "wallstengine"
+      ],
+      "conversation_id": "2120148455268233476",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 16,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120193629243224178",
+      "created_at": "2026-11-10T16:35:27.000Z",
+      "text": "@BullTheoryio Core printed 0.3%, the level Waller said could put 50 bp on the table. SR3Z27 (SOFR Dec '27) is 95.35 as of 10:23 AM CT, down 0.235 from 95.585, implying about 4.65% (100 minus the price). Research, not advice. Free notes: https://burkefutures.com/notes.html",
+      "kind": "reply",
+      "url": "https://x.com/BFG_Research/status/2120193629243224178",
+      "in_reply_to_user_id": "815942827968495616",
+      "mentions": [
+        "BullTheoryio"
+      ],
+      "conversation_id": "2120153892847747567",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 2,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120192914353463563",
+      "created_at": "2026-11-10T16:32:36.000Z",
+      "text": "Spot gold, 10:30 AM CT: $4,025.60 (Swissquote mid); GC=F $4,034.90 vs $4,113.50 prior close. 6-mo GC=F: high $4,728.70 May 11, low $3,898.90 Oct 30. We track it to the downside. My way is the alpha. Research, not advice. Free notes: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120192914353463563",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120192914353463563",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 17,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120192849094279315",
+      "created_at": "2026-11-10T16:32:21.000Z",
+      "text": "SR3Z27 (Dec 2027 3M SOFR futures), 10:30 AM CT: 95.355, down 0.230 from 95.585. Implied rate 4.645%. Hot Oct CPI, Waller backs a Dec hike. We track it to the downside. My way is the alpha. Research, not advice. Free notes: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120192849094279315",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120192849094279315",
+      "public_metrics": {
+        "like_count": 1,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 24,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120190369912562014",
+      "created_at": "2026-11-10T16:22:30.000Z",
+      "text": "Gold after a hot CPI: Dec futures $4,049.60, down $64 (1.6%). $4,069 gave way; $4,000 is next, then the $3,899 Oct 30 low. Six-month high: $4,728.70 in May. We track gold to the downside. My way is the alpha. Research, not advice. Free notes: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120190369912562014",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120190369912562014",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 19,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120190303546044632",
+      "created_at": "2026-11-10T16:22:14.000Z",
+      "text": "Hot CPI: October +0.4% vs 0.3% expected, core +0.3% vs 0.2%. SR3Z27 (SOFR Dec 27) is down 0.22 at 95.365, about 4.64% implied, near the session low. We track SOFR to the downside. My way is the alpha. Research, not advice. Free notes: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120190303546044632",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120190303546044632",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 19,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120142258842603673",
+      "created_at": "2026-11-10T13:11:19.000Z",
+      "text": "Spot gold near $4,074, down 1.6% after futures opened above $4,100. Six-month range: $4,729 May high, $3,899 Oct 30 low. $4,141 caps it; $4,069 and $4,000 below. We track gold to the downside into CPI. My way is the alpha. Research, not advice. Free notes: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120142258842603673",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120142258842603673",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 42,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2120142226797810160",
+      "created_at": "2026-11-10T13:11:11.000Z",
+      "text": "SOFR printed 3.88% for Nov 9, down 9 bp in a week. SR3Z27 is at 95.505, about 4.50% implied, 62 bp over spot SOFR. CPI today; FedWatch shows 84% odds of a Dec hike. We track SOFR to the downside. My way is the alpha. Research, not advice. Free notes: https://burkefutures.com/notes.html",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2120142226797810160",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2120142226797810160",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 40,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2119906127517466713",
+      "created_at": "2026-11-09T21:33:01.000Z",
+      "text": "Gold update: spot is near $4,140/oz, up about 2% on the day, with a weaker dollar and a sharp drop in oil helping. That's despite CME FedWatch showing 84% odds of a December Fed hike after Friday's jobs data. Thursday's $4,146 high is the level in view ahead of CPI.\n\nResearch and",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2119906127517466713",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2119906127517466713",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 25,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2119853869182353679",
+      "created_at": "2026-11-09T18:05:22.000Z",
+      "text": "@investingLive_ For scale: COMEX gold (GC) is 100 troy oz, so an $81 rally is $8,100 per contract and the $51 giveback is $5,100. The micro (MGC, 10 oz) is a tenth of that. Education only, not advice. Free daily gold notes: https://burkefutures.com/notes.html",
+      "kind": "reply",
+      "url": "https://x.com/BFG_Research/status/2119853869182353679",
+      "in_reply_to_user_id": "19399038",
+      "mentions": [],
+      "conversation_id": "2119853869182353679",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 17,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2119853835749646671",
+      "created_at": "2026-11-09T18:05:14.000Z",
+      "text": "@JohnKicklighter Worth pairing with SOFR futures positioning too: open interest there is far larger than in 30-day fed funds, so it's where most rate-path hedging lives. Research and education, not advice. Free daily SOFR notes: https://burkefutures.com/notes.html",
+      "kind": "reply",
+      "url": "https://x.com/BFG_Research/status/2119853835749646671",
+      "in_reply_to_user_id": "22973017",
+      "mentions": [],
+      "conversation_id": "2119853835749646671",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 1,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 25,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2119853806079131906",
+      "created_at": "2026-11-09T18:05:07.000Z",
+      "text": "@DataTrekMB One mechanic worth knowing: the Dec fed funds contract settles on the average EFFR across all of December, and the FOMC decides Dec 9, so it only partly reflects a hike. Jan is the cleaner read. Education only. Free SOFR/gold notes: https://burkefutures.com/notes.html",
+      "kind": "reply",
+      "url": "https://x.com/BFG_Research/status/2119853806079131906",
+      "in_reply_to_user_id": "933369884553170946",
+      "mentions": [],
+      "conversation_id": "2119853806079131906",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 30,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2119827944528891907",
+      "created_at": "2026-11-09T16:22:21.000Z",
+      "text": "BFG Research publishes educational notes on SOFR and gold futures at CME Group.\n\nIf you want the notes, or want to ask about professional or institutional access, request them here:\nhttps://burkefutures.com/notes.html\n\nResearch and education only. Not investment advice.",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2119827944528891907",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2119827944528891907",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 35,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2119804729777648057",
+      "created_at": "2026-11-09T14:50:06.000Z",
+      "text": "SOFR printed 3.89% for Nov 6, down 8 bp from 3.97% on Nov 3 as early-month repo pressure fades. EFFR sits at 3.88%, inside the 3.75%–4.00% target range. Next up: CPI and PPI, which will test rate-path expectations after Friday's jobs data. #SOFR #rates",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2119804729777648057",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2119804729777648057",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 23,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2119804655702028742",
+      "created_at": "2026-11-09T14:49:48.000Z",
+      "text": "Gold is up about 1.4% early Monday, near $4,123/oz spot and $4,133 for Dec futures, after a roughly 5% gain last week. Softer oil and a weaker dollar are doing the lifting. The level to watch is the $4,134 session high. CPI and PPI are next. #gold #XAUUSD",
+      "kind": "post",
+      "url": "https://x.com/BFG_Research/status/2119804655702028742",
+      "in_reply_to_user_id": null,
+      "mentions": [],
+      "conversation_id": "2119804655702028742",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "impression_count": 68,
+        "bookmark_count": 0
+      }
+    }
+  ]
+}
