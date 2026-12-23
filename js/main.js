@@ -28,7 +28,7 @@ document.addEventListener('DOMContentLoaded', function () {
     }
     try {
       var xhr = new XMLHttpRequest();
-      xhr.open('GET', '/lead.php?tk=1&r=' + Date.now(), true);
+      xhr.open('GET', 'https://bfg-forms.db-e82.workers.dev/lead.php?tk=1&r=' + Date.now(), true);
       xhr.onload = function () {
         if (xhr.status === 200) input.value = String(xhr.responseText || '').trim();
         finish();

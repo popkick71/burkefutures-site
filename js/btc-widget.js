@@ -17,7 +17,7 @@
 
   var SOURCE_ORDER = ['coinbase', 'hyperliquid', 'pyth', 'kalshi'];
 
-  var KALSHI_ENDPOINT = '/api/btc.php';
+  var KALSHI_ENDPOINT = 'https://bfg-forms.db-e82.workers.dev/api/btc.php';
   var PYTH_TOKEN_ENDPOINT = '/api/pyth-token.php';
   var PYTH_CHANGE_ENDPOINT = '/api/pyth-change.php';
   var KALSHI_REFRESH_MS = 1000;

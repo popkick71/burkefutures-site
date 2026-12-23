@@ -33,8 +33,8 @@
 var st=document.getElementById('stage'),sc=document.getElementById('screen');
 function count(){
  if(sc.classList.contains('spinning'))return;
- try{if(navigator.sendBeacon&&navigator.sendBeacon('/flip-count.php'))return;}catch(e){}
- try{if(window.fetch)fetch('/flip-count.php',{method:'POST',keepalive:true,credentials:'omit'}).catch(function(){});}catch(e){}
+ try{if(navigator.sendBeacon&&navigator.sendBeacon('https://bfg-forms.db-e82.workers.dev/flip-count.php'))return;}catch(e){}
+ try{if(window.fetch)fetch('https://bfg-forms.db-e82.workers.dev/flip-count.php',{method:'POST',keepalive:true,credentials:'omit'}).catch(function(){});}catch(e){}
 }
 document.addEventListener('click',function(e){if(e.target===st||st.contains(e.target))count();},true);
 st.addEventListener('keydown',function(e){if(e.key==' '||e.key=='Enter')count();},true);
