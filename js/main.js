@@ -8,8 +8,8 @@ document.addEventListener('DOMContentLoaded', function () {
   });
 });
 
-// Form guard (Nov 20, 2026): each on-site form gets a one-time token from /lead.php.
-// The server uses it to drop instant, scripted submissions. Visitors see no change.
+// Form guard: each on-site form gets a signed timestamp from /lead.php.
+// The Worker also verifies the Cloudflare Turnstile response.
 document.addEventListener('DOMContentLoaded', function () {
   var forms = document.querySelectorAll('form.onsite');
   Array.prototype.forEach.call(forms, function (form) {
@@ -18,32 +18,86 @@ document.addEventListener('DOMContentLoaded', function () {
     input.name = 'bfg_tk';
     form.appendChild(input);
     var done = false;
-    var waiting = false;
-    function finish() {
-      done = true;
-      if (waiting) {
-        waiting = false;
-        form.submit();
+    var receivedAt = 0;
+    var pending = false;
+    var status = document.createElement('p');
+    status.className = 'form-help';
+    status.setAttribute('role', 'status');
+    status.setAttribute('aria-live', 'polite');
+    status.hidden = true;
+    form.appendChild(status);
+
+    function show(message) {
+      status.textContent = message;
+      status.hidden = !message;
+    }
+    function loadToken() {
+      done = false;
+      input.value = '';
+      try {
+        var xhr = new XMLHttpRequest();
+        xhr.open('GET', 'https://bfg-forms.db-390.workers.dev/lead.php?tk=1&r=' + Date.now(), true);
+        xhr.onload = function () {
+          if (xhr.status === 200) {
+            input.value = String(xhr.responseText || '').trim();
+            receivedAt = Date.now();
+          }
+          done = true;
+        };
+        xhr.onerror = xhr.ontimeout = function () { done = true; };
+        xhr.timeout = 10000;
+        xhr.send();
+      } catch (e) {
+        done = true;
       }
     }
-    try {
-      var xhr = new XMLHttpRequest();
-      xhr.open('GET', 'https://bfg-forms.db-390.workers.dev/lead.php?tk=1&r=' + Date.now(), true);
-      xhr.onload = function () {
-        if (xhr.status === 200) input.value = String(xhr.responseText || '').trim();
-        finish();
-      };
-      xhr.onerror = finish;
-      xhr.ontimeout = finish;
-      xhr.timeout = 10000;
-      xhr.send();
-    } catch (e) {
-      finish();
+    function turnstileToken() {
+      var el = form.querySelector('[name="cf-turnstile-response"]');
+      return el ? el.value : '';
     }
+    function ready() {
+      return done && input.value && (Date.now() - receivedAt >= 3500) && turnstileToken();
+    }
+    loadToken();
+
     form.addEventListener('submit', function (ev) {
-      if (done) return;
+      if (pending) {
+        ev.preventDefault();
+        return;
+      }
+      if (done && input.value && Date.now() - receivedAt > 23 * 60 * 60 * 1000) loadToken();
+      if (ready()) {
+        show('');
+        return;
+      }
       ev.preventDefault();
-      waiting = true;
+      pending = true;
+      show('Verifying your submission…');
+      var started = Date.now();
+      var timer = setInterval(function () {
+        if (ready()) {
+          clearInterval(timer);
+          pending = false;
+          show('');
+          form.submit();
+        } else if (Date.now() - started > 15000) {
+          clearInterval(timer);
+          pending = false;
+          if (done && !input.value) loadToken();
+          show('The security check has not completed. Please complete the check and try again, or email db@burkefutures.com.');
+        }
+      }, 200);
+    });
+
+    window.addEventListener('pageshow', function (ev) {
+      if (!ev.persisted) return;
+      loadToken();
+      try {
+        if (window.turnstile) {
+          var widget = form.querySelector('.cf-turnstile');
+          if (widget) window.turnstile.reset(widget);
+        }
+      } catch (e) {}
     });
   });
 });
