@@ -110,7 +110,7 @@ nav.main li:nth-child(6) a,nav.main li:nth-child(6) a:hover,nav.main li:nth-chil
 .post-card .post-link{margin:0;font-size:.9rem}
 .post-card .post-link a{font-weight:600}
 
-/* Seventh nav tab: Free Levels (Nov 17, 2026 preview) */
+/* Seventh nav tab: Levels (Nov 17, 2026 preview) */
 nav.main li:nth-child(7) a,nav.main li:nth-child(7) a:hover,nav.main li:nth-child(7) a[aria-current]{color:#6ed389}
 @media(max-width:1200px){nav.main ul{gap:.95rem}}
 @media(max-width:1100px){
@@ -121,11 +121,11 @@ nav.main li:nth-child(7) a,nav.main li:nth-child(7) a:hover,nav.main li:nth-chil
   header.site{position:relative}
 }
 
-/* Free levels page */
+/* Levels page */
 .ladder-frame{background:#fff;border:1px solid var(--line);padding:.6rem;border-radius:2px}
 .ladder-frame img{display:block;width:100%;height:auto}
 .ladder-actions{margin:1.15rem 0 0;display:flex;flex-wrap:wrap;gap:.8rem;align-items:center}
-/* Free Levels tab with Example dropdown (Nov 17, 2026) */
+/* Levels tab with Example dropdown (Nov 17, 2026) */
 nav.main li.hasdrop{position:relative}
 nav.main ul.drop{display:none;position:absolute;left:-.8rem;top:100%;min-width:9rem;background:var(--navy);border:1px solid var(--navy2);border-top:2px solid var(--gold);padding:.6rem .8rem;flex-direction:column;gap:.5rem;z-index:50}
 nav.main li.hasdrop:hover>ul.drop,nav.main li.hasdrop:focus-within>ul.drop{display:flex}
