@@ -1,49 +1,49 @@
 {
   "version": 1,
-  "pulled_at": "2026-12-30 10:07 CT",
-  "updated": "10:07 AM CT, December 30, 2026",
-  "generated_at": "10:07 AM CT, December 30, 2026",
+  "pulled_at": "2026-12-30 15:11 CT",
+  "updated": "3:11 PM CT, December 30, 2026",
+  "generated_at": "3:11 PM CT, December 30, 2026",
   "price": {
-    "mark": 48876.0,
-    "mark_asof": "2026-12-30 10:07 CT",
-    "reference_price": 48838.0,
-    "bid": 48830.99999999999,
-    "ask": 48834.0,
-    "basis_usd": 38.0,
-    "basis_pct": 0.07780826405667796,
-    "change_24h_pct": 1.316307705064168,
+    "mark": 48232.0,
+    "mark_asof": "2026-12-30 15:10 CT",
+    "reference_price": 48228.0,
+    "bid": 48234.0,
+    "ask": 48236.0,
+    "basis_usd": 4.0,
+    "basis_pct": 0.008293937131953477,
+    "change_24h_pct": 0.682600981108461,
     "high_24h": 49210.0,
     "low_24h": 47636.0,
-    "open_interest_contracts": 4658141.04,
-    "open_interest_usd": 22746634.326528,
-    "oi_chg_24h": 56179.62999999989,
-    "oi_chg_7d": 19758.44000000041,
-    "volume_24h_usd": 392329674.790574,
-    "volume_24h_btc": 8110.995779000001,
+    "open_interest_contracts": 4550118.15,
+    "open_interest_usd": 21948404.920155,
+    "oi_chg_24h": -12032.05999999959,
+    "oi_chg_7d": 42097.5,
+    "volume_24h_usd": 374866639.962989,
+    "volume_24h_btc": 7732.735136,
     "today_date": "2026-12-30",
     "today_low": 47877.0,
     "today_high": 49210.0,
-    "today_close": 48831.0,
+    "today_close": 48225.0,
     "funding_last_rate": 0.0,
-    "funding_last_at": "2026-12-30 07:00 CT",
+    "funding_last_at": "2026-12-30 15:00 CT",
     "funding_est": 0.0,
-    "funding_next": "2026-12-30 15:00 CT",
-    "funding_n": 630,
+    "funding_next": "2026-12-30 23:00 CT",
+    "funding_n": 631,
     "funding_n_neg": 10,
-    "funding_n_zero": 329,
+    "funding_n_zero": 330,
     "funding_n_pos": 291,
     "funding_first": "2026-06-03 15:00 CT"
   },
   "price_action": {
-    "sample_start": "2026-06-13 12:00 CT",
-    "sample_end": "2026-12-30 10:00 CT",
+    "sample_start": "2026-06-13 17:00 CT",
+    "sample_end": "2026-12-30 15:00 CT",
     "hourly_n": 4757,
     "daily_n": 201,
-    "drawdown_pct": -44.09443415002401,
+    "drawdown_pct": -44.8310571225951,
     "period_high": 87425.99999999999,
     "period_high_at": "2026-09-21 16:00 CT",
-    "rvol_7d": 46.5316725942483,
-    "rvol_30d": 85.32048129897684,
+    "rvol_7d": 44.97989601692451,
+    "rvol_30d": 84.93597774039972,
     "atr14": 2123.0714285714284,
     "avg_weekly_range": 6713.785714285713,
     "complete_weeks": 28,
@@ -128,7 +128,7 @@
         "n": 29
       },
       "Wednesday": {
-        "mean_pct": 0.07856597147008489,
+        "mean_pct": 0.03550459807119496,
         "n": 29
       },
       "Thursday": {
@@ -154,11 +154,11 @@
         "n": 201
       },
       "08-16 CT": {
-        "mean_pct": -0.046807350613815094,
+        "mean_pct": -0.05516139540560855,
         "n": 201
       },
       "16-24 CT": {
-        "mean_pct": -0.1364531585917209,
+        "mean_pct": -0.13782149163244917,
         "n": 201
       }
     },
@@ -215,72 +215,76 @@
   "cftc": {
     "cme-btc": {
       "market": "BITCOIN - CHICAGO MERCANTILE EXCHANGE",
-      "report_date": "2026-12-21",
+      "report_date": "2026-12-28",
       "units": "(5 Bitcoins)",
-      "oi": 17633.0,
-      "oi_chg": -3036.0,
-      "week": "2026 Report Week 52",
+      "oi": 16404.0,
+      "oi_chg": -1229.0,
+      "week": "2026 Report Week 53",
       "dealers": {
-        "long": 5182.0,
-        "short": 1392.0,
-        "net": 3790.0,
-        "chg_net": 1315.0
+        "long": 5559.0,
+        "short": 1246.0,
+        "net": 4313.0,
+        "chg_net": 523.0
       },
       "asset_managers": {
-        "long": 3952.0,
-        "short": 2066.0,
-        "net": 1886.0,
-        "chg_net": -1051.0
+        "long": 4250.0,
+        "short": 3012.0,
+        "net": 1238.0,
+        "chg_net": -648.0
       },
       "leveraged_funds": {
-        "long": 4237.0,
-        "short": 9510.0,
-        "net": -5273.0,
-        "chg_net": -2331.0
+        "long": 4358.0,
+        "short": 9203.0,
+        "net": -4845.0,
+        "chg_net": 428.0
       }
     },
     "cme-mbt": {
       "market": "MICRO BITCOIN - CHICAGO MERCANTILE EXCHANGE",
-      "report_date": "2026-12-21",
+      "report_date": "2026-12-28",
       "units": "(Bitcoin X $0.10)",
-      "oi": 50216.0,
-      "oi_chg": 618.0,
-      "week": "2026 Report Week 52",
+      "oi": 16546.0,
+      "oi_chg": -33670.0,
+      "week": "2026 Report Week 53",
       "dealers": {
-        "long": 1672.0,
-        "short": 2464.0,
-        "net": -792.0,
-        "chg_net": -1280.0
+        "long": 2197.0,
+        "short": 666.0,
+        "net": 1531.0,
+        "chg_net": 2323.0
       },
       "asset_managers": {
-        "long": 560.0,
-        "short": 2722.0,
-        "net": -2162.0,
-        "chg_net": -1229.0
+        "long": 310.0,
+        "short": 2261.0,
+        "net": -1951.0,
+        "chg_net": 211.0
       },
       "leveraged_funds": {
-        "long": 30791.0,
-        "short": 34437.0,
-        "net": -3646.0,
-        "chg_net": 1310.0
+        "long": 3265.0,
+        "short": 8825.0,
+        "net": -5560.0,
+        "chg_net": -1914.0
       }
     },
     "lag_note": "TFF positions are as of Tuesday; this report date is 2026-12-01, typically released Friday 2026-12-04. As of the pull, that is the latest weekly print.",
     "concentration_legacy_futures_only": {
-      "report_date": "2026-12-21",
-      "release_date_scheduled": "2026-12-28",
+      "report_date": "2026-12-28",
+      "release_date_scheduled": "2027-01-04",
       "series": [
         {
-          "latest": 56.4,
-          "prev": 50.6,
-          "wow": 5.799999999999997,
+          "latest": 61.3,
+          "prev": 56.4,
+          "wow": 4.899999999999999,
           "low52": 50.6,
           "high52": 72.8,
           "weeks_in_range": 52,
-          "pos_in_range": 0.2612612612612612,
+          "pos_in_range": 0.4819819819819819,
           "low52_date": "2026-12-16",
           "high52_date": "2026-03-31",
           "history": [
+            {
+              "date": "2026-12-28",
+              "value": 61.3
+            },
             {
               "date": "2026-12-21",
               "value": 56.4
@@ -324,26 +328,26 @@
             {
               "date": "2026-10-20",
               "value": 62.3
-            },
-            {
-              "date": "2026-10-13",
-              "value": 64.7
             }
           ],
           "field": "conc_gross_le_4_tdr_long",
           "label": "Gross long, 4 or fewer traders"
         },
         {
-          "latest": 30.5,
-          "prev": 25.8,
-          "wow": 4.699999999999999,
+          "latest": 24.5,
+          "prev": 30.5,
+          "wow": -6.0,
           "low52": 20.9,
           "high52": 34.6,
           "weeks_in_range": 52,
-          "pos_in_range": 0.7007299270072992,
+          "pos_in_range": 0.2627737226277373,
           "low52_date": "2026-02-24",
           "high52_date": "2026-11-03",
           "history": [
+            {
+              "date": "2026-12-28",
+              "value": 24.5
+            },
             {
               "date": "2026-12-21",
               "value": 30.5
@@ -387,26 +391,26 @@
             {
               "date": "2026-10-20",
               "value": 31.4
-            },
-            {
-              "date": "2026-10-13",
-              "value": 31.6
             }
           ],
           "field": "conc_gross_le_4_tdr_short",
           "label": "Gross short, 4 or fewer traders"
         },
         {
-          "latest": 68.7,
-          "prev": 65.5,
-          "wow": 3.200000000000003,
+          "latest": 72.2,
+          "prev": 68.7,
+          "wow": 3.5,
           "low52": 65.5,
           "high52": 82.8,
           "weeks_in_range": 52,
-          "pos_in_range": 0.18497109826589614,
+          "pos_in_range": 0.3872832369942199,
           "low52_date": "2026-12-16",
           "high52_date": "2026-08-04",
           "history": [
+            {
+              "date": "2026-12-28",
+              "value": 72.2
+            },
             {
               "date": "2026-12-21",
               "value": 68.7
@@ -450,26 +454,26 @@
             {
               "date": "2026-10-20",
               "value": 73.3
-            },
-            {
-              "date": "2026-10-13",
-              "value": 72.7
             }
           ],
           "field": "conc_gross_le_8_tdr_long",
           "label": "Gross long, 8 or fewer traders"
         },
         {
-          "latest": 47.2,
-          "prev": 41.8,
-          "wow": 5.400000000000006,
+          "latest": 44.0,
+          "prev": 47.2,
+          "wow": -3.200000000000003,
           "low52": 35.6,
           "high52": 53.7,
           "weeks_in_range": 52,
-          "pos_in_range": 0.6408839779005525,
+          "pos_in_range": 0.4640883977900551,
           "low52_date": "2026-06-09",
           "high52_date": "2026-09-29",
           "history": [
+            {
+              "date": "2026-12-28",
+              "value": 44.0
+            },
             {
               "date": "2026-12-21",
               "value": 47.2
@@ -513,26 +517,26 @@
             {
               "date": "2026-10-20",
               "value": 52.4
-            },
-            {
-              "date": "2026-10-13",
-              "value": 53.3
             }
           ],
           "field": "conc_gross_le_8_tdr_short",
           "label": "Gross short, 8 or fewer traders"
         },
         {
-          "latest": 50.8,
-          "prev": 46.2,
-          "wow": 4.599999999999994,
+          "latest": 58.4,
+          "prev": 50.8,
+          "wow": 7.600000000000001,
           "low52": 46.2,
           "high52": 69.9,
           "weeks_in_range": 52,
-          "pos_in_range": 0.19409282700421915,
+          "pos_in_range": 0.5147679324894512,
           "low52_date": "2026-12-16",
           "high52_date": "2026-11-03",
           "history": [
+            {
+              "date": "2026-12-28",
+              "value": 58.4
+            },
             {
               "date": "2026-12-21",
               "value": 50.8
@@ -576,26 +580,26 @@
             {
               "date": "2026-10-20",
               "value": 61.7
-            },
-            {
-              "date": "2026-10-13",
-              "value": 63.9
             }
           ],
           "field": "conc_net_le_4_tdr_long_all",
           "label": "Net long, 4 or fewer traders"
         },
         {
-          "latest": 29.3,
-          "prev": 25.8,
-          "wow": 3.5,
+          "latest": 24.5,
+          "prev": 29.3,
+          "wow": -4.800000000000001,
           "low52": 18.5,
           "high52": 33.4,
           "weeks_in_range": 52,
-          "pos_in_range": 0.7248322147651007,
+          "pos_in_range": 0.4026845637583893,
           "low52_date": "2026-02-24",
           "high52_date": "2026-11-03",
           "history": [
+            {
+              "date": "2026-12-28",
+              "value": 24.5
+            },
             {
               "date": "2026-12-21",
               "value": 29.3
@@ -639,26 +643,26 @@
             {
               "date": "2026-10-20",
               "value": 29.9
-            },
-            {
-              "date": "2026-10-13",
-              "value": 30.8
             }
           ],
           "field": "conc_net_le_4_tdr_short_all",
           "label": "Net short, 4 or fewer traders"
         },
         {
-          "latest": 62.4,
-          "prev": 57.5,
-          "wow": 4.899999999999999,
+          "latest": 69.3,
+          "prev": 62.4,
+          "wow": 6.899999999999999,
           "low52": 57.5,
           "high52": 77.6,
           "weeks_in_range": 52,
-          "pos_in_range": 0.24378109452736318,
+          "pos_in_range": 0.5870646766169154,
           "low52_date": "2026-12-16",
           "high52_date": "2026-08-04",
           "history": [
+            {
+              "date": "2026-12-28",
+              "value": 69.3
+            },
             {
               "date": "2026-12-21",
               "value": 62.4
@@ -702,26 +706,26 @@
             {
               "date": "2026-10-20",
               "value": 68.3
-            },
-            {
-              "date": "2026-10-13",
-              "value": 69.9
             }
           ],
           "field": "conc_net_le_8_tdr_long_all",
           "label": "Net long, 8 or fewer traders"
         },
         {
-          "latest": 42.6,
-          "prev": 39.2,
-          "wow": 3.3999999999999986,
+          "latest": 44.0,
+          "prev": 42.6,
+          "wow": 1.3999999999999986,
           "low52": 28.7,
           "high52": 52.1,
           "weeks_in_range": 52,
-          "pos_in_range": 0.594017094017094,
+          "pos_in_range": 0.6538461538461539,
           "low52_date": "2026-02-17",
           "high52_date": "2026-09-29",
           "history": [
+            {
+              "date": "2026-12-28",
+              "value": 44.0
+            },
             {
               "date": "2026-12-21",
               "value": 42.6
@@ -765,10 +769,6 @@
             {
               "date": "2026-10-20",
               "value": 47.9
-            },
-            {
-              "date": "2026-10-13",
-              "value": 50.1
             }
           ],
           "field": "conc_net_le_8_tdr_short_all",
@@ -777,39 +777,51 @@
       ],
       "long_minus_short_gaps": {
         "gross_4": {
-          "gap": 25.9,
-          "prev_gap": 24.8,
-          "wow": 1.0999999999999979,
+          "gap": 36.8,
+          "prev_gap": 25.9,
+          "wow": 10.899999999999999,
           "low52": 23.5,
           "high52": 46.3,
-          "pos_in_range": 0.1052631578947368
+          "pos_in_range": 0.5833333333333333
         },
         "gross_8": {
-          "gap": 21.5,
-          "prev_gap": 23.700000000000003,
-          "wow": -2.200000000000003,
+          "gap": 28.200000000000003,
+          "prev_gap": 21.5,
+          "wow": 6.700000000000003,
           "low52": 16.300000000000004,
           "high52": 42.0,
-          "pos_in_range": 0.20233463035019442
+          "pos_in_range": 0.46303501945525294
         },
         "net_4": {
-          "gap": 21.499999999999996,
-          "prev_gap": 20.400000000000002,
-          "wow": 1.0999999999999943,
+          "gap": 33.9,
+          "prev_gap": 21.499999999999996,
+          "wow": 12.400000000000002,
           "low52": 20.400000000000002,
           "high52": 43.300000000000004,
-          "pos_in_range": 0.04803493449781634
+          "pos_in_range": 0.5895196506550217
         },
         "net_8": {
-          "gap": 19.799999999999997,
-          "prev_gap": 18.299999999999997,
-          "wow": 1.5,
+          "gap": 25.299999999999997,
+          "prev_gap": 19.799999999999997,
+          "wow": 5.5,
           "low52": 17.299999999999997,
           "high52": 40.89999999999999,
-          "pos_in_range": 0.10593220338983053
+          "pos_in_range": 0.3389830508474577
         }
       },
       "history_12w": [
+        {
+          "date": "2026-12-28",
+          "oi": 16404.0,
+          "conc_gross_le_4_tdr_long": 61.3,
+          "conc_gross_le_4_tdr_short": 24.5,
+          "conc_gross_le_8_tdr_long": 72.2,
+          "conc_gross_le_8_tdr_short": 44.0,
+          "conc_net_le_4_tdr_long_all": 58.4,
+          "conc_net_le_4_tdr_short_all": 24.5,
+          "conc_net_le_8_tdr_long_all": 69.3,
+          "conc_net_le_8_tdr_short_all": 44.0
+        },
         {
           "date": "2026-12-21",
           "oi": 17633.0,
@@ -941,67 +953,55 @@
           "conc_net_le_4_tdr_short_all": 29.9,
           "conc_net_le_8_tdr_long_all": 68.3,
           "conc_net_le_8_tdr_short_all": 47.9
-        },
-        {
-          "date": "2026-10-13",
-          "oi": 20752.0,
-          "conc_gross_le_4_tdr_long": 64.7,
-          "conc_gross_le_4_tdr_short": 31.6,
-          "conc_gross_le_8_tdr_long": 72.7,
-          "conc_gross_le_8_tdr_short": 53.3,
-          "conc_net_le_4_tdr_long_all": 63.9,
-          "conc_net_le_4_tdr_short_all": 30.8,
-          "conc_net_le_8_tdr_long_all": 69.9,
-          "conc_net_le_8_tdr_short_all": 50.1
         }
       ]
     }
   },
-  "main_html": "<section class=\"hero\"><div class=\"wrap wrap-tracker\">\n<h1>BTC Tracker</h1>\n<p class=\"lead\">A factual snapshot of Bitcoin on Kalshi, plus price action, technicals, and institutional positioning. Research, not advice. Not a forecast and not a recommendation to buy or sell.</p>\n<p class=\"tracker-meta\">Refresh is scheduled around 6:00 AM, 10:00 AM, 3:15 PM and 8:00 PM CT. Page generated 10:07 AM CT, December 30, 2026.</p>\n</div></section>\n\n<section class=\"tracker\" id=\"price\"><div class=\"wrap wrap-tracker\">\n<h2>Price and funding</h2>\n<p>The Bitcoin price on this page is the Kalshi KXBTCPERP mark. Burke Futures is not affiliated with Kalshi.</p>\n<div class=\"metric-grid\">\n<div class=\"metric\"><span class=\"lbl\">Kalshi mark</span><span class=\"val\">$48,876</span><span class=\"sub\">10:07 AM CT, December 30, 2026</span></div>\n<div class=\"metric\"><span class=\"lbl\">24-hour change</span><span class=\"val\">1.32%</span><span class=\"sub\">High $49,210 / low $47,636</span></div>\n<div class=\"metric\"><span class=\"lbl\">Bid / ask</span><span class=\"val\">$48,831 / $48,834</span><span class=\"sub\">Mark vs mid: $44</span></div>\n<div class=\"metric\"><span class=\"lbl\">Basis vs reference</span><span class=\"val\">$38 (0.078%)</span><span class=\"sub\">Reference $48,838</span></div>\n<div class=\"metric\"><span class=\"lbl\">Open interest</span><span class=\"val\">4,658,141 contracts</span><span class=\"sub\">465.8 BTC, $22,746,634.3</span></div>\n<div class=\"metric\"><span class=\"lbl\">24-hour volume</span><span class=\"val\">$392.3M</span><span class=\"sub\">8,111 BTC</span></div>\n</div>\n<p>December 30, 2026 so far (CT): low $47,877, high $49,210, last CT hourly close $48,831. Open interest change: +56,180 contracts vs 24 hours, +19,758 vs 7 days.</p>\n<p>Funding: last settled rate 0 at 7:00 AM CT, December 30, 2026. Estimate 0.000000; next funding 3:00 PM CT, December 30, 2026. In the sample of 630 settled periods from 3:00 PM CT, June 3, 2026 through 7:00 AM CT, December 30, 2026: 10 negative, 329 zero, 291 positive.</p>\n</div></section>\n\n<section class=\"alt tracker\" id=\"price-action\"><div class=\"wrap wrap-tracker\">\n<h2>Price action</h2>\n<p>All figures in this section are calculated from Kalshi KXBTCPERP hourly candles, bucketed to Central Time. Methods are described in the quality table at the bottom of this page. This is a record of what printed, not a view on what comes next.</p>\n<div class=\"metric-grid\">\n<div class=\"metric\"><span class=\"lbl\">Drawdown from period high</span><span class=\"val\">−44.09%</span><span class=\"sub\">High $87,426 at 4:00 PM CT, September 21, 2026</span></div>\n<div class=\"metric\"><span class=\"lbl\">Realized vol, 7-day</span><span class=\"val\">46.5%</span><span class=\"sub\">Annualized, close-to-close</span></div>\n<div class=\"metric\"><span class=\"lbl\">Realized vol, 30-day</span><span class=\"val\">85.3%</span><span class=\"sub\">Annualized, close-to-close</span></div>\n<div class=\"metric\"><span class=\"lbl\">ATR(14)</span><span class=\"val\">$2,123</span><span class=\"sub\">Simple average of true range</span></div>\n<div class=\"metric\"><span class=\"lbl\">Average weekly range</span><span class=\"val\">$6,714</span><span class=\"sub\">28 complete Monday-Sunday weeks</span></div>\n<div class=\"metric\"><span class=\"lbl\">This week so far</span><span class=\"val\">$47,626 – $49,252</span><span class=\"sub\">Range $1,626, week of December 28, 2026</span></div>\n</div>\n<p>On Kalshi, the CT daily low on Saturday, December 5, 2026 was $40,750. The Sunday, December 6 low was $43,367, a higher low than Saturday. From the sample-period high of $87,426 at 4:00 PM CT, September 21, 2026, the mark at 10:07 AM CT, December 30, 2026 was −44.09% below that high. Those figures are observations from the Kalshi series, not a statement that a low is in.</p>\n<p>Last confirmed swing high: $50,684 on December 25, 2026 (higher high). Last confirmed swing low: $47,626 on December 28, 2026 (higher low).</p>\n<div class=\"table-wrap\"><table><caption>Confirmed 5-bar swings, most recent in the sample.</caption><thead><tr><th scope='col'>Date (CT)</th><th scope='col'>Swing</th><th scope='col'>Price</th><th scope='col'>Structure</th></tr></thead><tbody><tr><td>December 9, 2026</td><td>High</td><td>$51,096</td><td>Lower high</td></tr><tr><td>December 11, 2026</td><td>Low</td><td>$45,614</td><td>Higher low</td></tr><tr><td>December 13, 2026</td><td>High</td><td>$48,740</td><td>Lower high</td></tr><tr><td>December 16, 2026</td><td>Low</td><td>$42,440</td><td>Lower low</td></tr><tr><td>December 19, 2026</td><td>High</td><td>$47,454</td><td>Lower high</td></tr><tr><td>December 21, 2026</td><td>Low</td><td>$44,409</td><td>Higher low</td></tr><tr><td>December 25, 2026</td><td>High</td><td>$50,684</td><td>Higher high</td></tr><tr><td>December 28, 2026</td><td>Low</td><td>$47,626</td><td>Higher low</td></tr></tbody></table></div>\n\n<h3>Returns by weekday and by CT clock window</h3>\n<p>Mean of CT daily (weekday) or intra-day session log returns in the Kalshi sample, in percent. A mean in a limited sample is a description of that sample, not a seasonal rule.</p>\n<div class=\"table-wrap\"><table><thead><tr><th scope='col'>Weekday</th><th scope='col'>Mean CT daily log return</th><th scope='col'>Days in sample</th></tr></thead><tbody><tr><td>Monday</td><td>−0.00%</td><td>29</td></tr><tr><td>Tuesday</td><td>−0.14%</td><td>29</td></tr><tr><td>Wednesday</td><td>0.08%</td><td>29</td></tr><tr><td>Thursday</td><td>−0.72%</td><td>28</td></tr><tr><td>Friday</td><td>−0.68%</td><td>28</td></tr><tr><td>Saturday</td><td>0.16%</td><td>28</td></tr><tr><td>Sunday</td><td>0.30%</td><td>29</td></tr></tbody></table></div>\n\n<div class=\"table-wrap\"><table><thead><tr><th scope='col'>Clock window (CT)</th><th scope='col'>Mean return in the window</th><th scope='col'>Days in sample</th></tr></thead><tbody><tr><td>00-08 CT</td><td>0.049%</td><td>201</td></tr><tr><td>08-16 CT</td><td>−0.047%</td><td>201</td></tr><tr><td>16-24 CT</td><td>−0.136%</td><td>201</td></tr></tbody></table></div>\n\n<h3>Largest-volume hours, last 7 days</h3>\n<div class=\"table-wrap\"><table><thead><tr><th scope='col'>Hour ending</th><th scope='col'>Volume</th><th scope='col'>Volume (BTC)</th><th scope='col'>Hourly range</th></tr></thead><tbody><tr><td>10:00 AM CT, December 24, 2026</td><td>$56.6M</td><td>1,145.1 BTC</td><td>$48,981 – $49,874</td></tr><tr><td>1:00 PM CT, December 24, 2026</td><td>$56.3M</td><td>1,151.6 BTC</td><td>$48,447 – $49,590</td></tr><tr><td>5:00 PM CT, December 24, 2026</td><td>$55.2M</td><td>1,126.3 BTC</td><td>$48,511 – $49,488</td></tr><tr><td>6:00 PM CT, December 24, 2026</td><td>$53.6M</td><td>1,091.2 BTC</td><td>$48,982 – $49,374</td></tr><tr><td>11:00 AM CT, December 24, 2026</td><td>$50.9M</td><td>1,024.9 BTC</td><td>$49,308 – $49,939</td></tr></tbody></table></div>\n\n</div></section>\n\n<section class=\"tracker\" id=\"technicals\"><div class=\"wrap wrap-tracker\">\n<h2>Technicals</h2>\n<p>Calculated by Burke Futures from Kalshi KXBTCPERP hourly candles; the price is the last hourly close of that series, $48,831 as of 10:00 AM CT, December 30, 2026. Weekly bars are Central Time weeks running from Monday 00:00 CT to Sunday 24:00 CT. Daily bars use Central Time dates and 4-hour bars start at 12:00, 4:00 and 8:00 AM and at 12:00, 4:00 and 8:00 PM CT. The bar that is still forming is included in every figure. These are readings of what the indicators currently show, not signals and not a forecast.</p>\n<p>Kalshi KXBTCPERP hourly history starts June 13, 2026: 30 CT weekly bars (Monday-Sunday), 201 CT daily bars and 1201 four-hour bars. Where a column does not yet have enough bars for an indicator, the cell says so.</p>\n<div class=\"metric-grid\"><div class=\"metric\"><span class=\"lbl\">RSI(14), daily</span><span class=\"val\">47.1</span><span class=\"sub\">4-hour: 53.1</span></div><div class=\"metric\"><span class=\"lbl\">MACD histogram, daily</span><span class=\"val\">+$890</span><span class=\"sub\">4-hour: -$14</span></div><div class=\"metric\"><span class=\"lbl\">ATR(14), daily</span><span class=\"val\">$2,123</span><span class=\"sub\">4.3% of close</span></div><div class=\"metric\"><span class=\"lbl\">Volatility band width, daily</span><span class=\"val\">13.4%</span><span class=\"sub\">20 bars, 2 standard deviations</span></div><div class=\"metric\"><span class=\"lbl\">Close vs daily SMA 20</span><span class=\"val\">+3.6%</span><span class=\"sub\">SMA 20 $47,126</span></div><div class=\"metric\"><span class=\"lbl\">Close vs 4-hour EMA 200</span><span class=\"val\">-4.4%</span><span class=\"sub\">EMA 200 $51,092</span></div></div>\n<div class=\"table-wrap\"><table><caption>Computed 10:00 AM CT, December 30, 2026. Moving-average cells show the average and the close's distance from it.</caption><thead><tr><th scope='col'>Indicator</th><th scope='col'>Weekly (CT weeks, Monday–Sunday)</th><th scope='col'>Daily (CT dates)</th><th scope='col'>4-hour</th></tr></thead><tbody><tr><td>RSI(14), Wilder smoothing</td><td>32.0</td><td>47.1</td><td>53.1</td></tr><tr><td>MACD line (12, 26)</td><td>-$6,528</td><td>-$1,341</td><td>-$24</td></tr><tr><td>MACD signal (9)</td><td>Not yet available (30 of 34 bars)</td><td>-$2,231</td><td>-$10</td></tr><tr><td>MACD histogram</td><td>Not yet available (30 of 34 bars)</td><td>+$890</td><td>-$14</td></tr><tr><td>ATR(14), simple average of true range</td><td>$7,554 (15.5% of close)</td><td>$2,123 (4.3% of close)</td><td>$666 (1.4% of close)</td></tr><tr><td>Volatility band width (20 bars, 2 standard deviations), % of 20-bar average</td><td>82.4%</td><td>13.4%</td><td>4.3%</td></tr><tr><td>Close position inside that band (0 = lower edge, 1 = upper edge)</td><td>0.14</td><td>0.77</td><td>0.56</td></tr><tr><td>SMA 20 (close vs average)</td><td>$69,248 (-29.5%)</td><td>$47,126 (+3.6%)</td><td>$48,714 (+0.2%)</td></tr><tr><td>SMA 50 (close vs average)</td><td>Not yet available (30 of 50 bars)</td><td>$53,808 (-9.2%)</td><td>$48,515 (+0.7%)</td></tr><tr><td>SMA 200 (close vs average)</td><td>Not yet available (30 of 200 bars)</td><td>$68,035 (-28.2%)</td><td>$49,484 (-1.3%)</td></tr><tr><td>EMA 20 (close vs average)</td><td>$61,258 (-20.3%)</td><td>$48,572 (+0.5%)</td><td>$48,645 (+0.4%)</td></tr><tr><td>EMA 50 (close vs average)</td><td>Not yet available (30 of 50 bars)</td><td>$54,324 (-10.1%)</td><td>$48,331 (+1.0%)</td></tr><tr><td>EMA 200 (close vs average)</td><td>Not yet available (30 of 200 bars)</td><td>$67,922 (-28.1%)</td><td>$51,092 (-4.4%)</td></tr><tr><td>Realized volatility, 7 / 30 periods (annualized; weekly closes in the weekly column, daily closes in the daily column)</td><td>68.1% / 30-week: not yet available (30 of 31 bars)</td><td>46.5% / 85.3%</td><td>—</td></tr></tbody></table></div>\n\n<h3>Distance from highs and lows, and reference levels</h3>\n<div class=\"table-wrap\"><table><caption>Reference levels are prices that printed in the Kalshi sample (confirmed 5-bar daily swings, rolling highs and lows). They describe past prints.</caption><thead><tr><th scope='col'>Level</th><th scope='col'>Price</th><th scope='col'>Detail</th></tr></thead><tbody><tr><td>Period high</td><td>$87,426</td><td>-44.1% from last close; printed 4:00 PM CT, September 21, 2026</td></tr><tr><td>Period low</td><td>$40,750</td><td>+19.8% from last close; printed 8:00 AM CT, December 5, 2026</td></tr><tr><td>7-day high / low</td><td>$50,684 / $46,594</td><td>Hourly highs and lows</td></tr><tr><td>30-day high / low</td><td>$61,448 / $40,750</td><td>Hourly highs and lows</td></tr><tr><td>90-day high / low</td><td>$87,270 / $40,750</td><td>Hourly highs and lows</td></tr><tr><td>Confirmed swing high above last close</td><td>$50,684</td><td>Dec 25, 2026 (higher high); +3.8% from last close</td></tr><tr><td>Confirmed swing high above last close</td><td>$51,096</td><td>Dec 9, 2026 (lower high); +4.6% from last close</td></tr><tr><td>Confirmed swing low above last close</td><td>$55,055</td><td>Nov 21, 2026 (lower low); +12.7% from last close</td></tr><tr><td>Confirmed swing high below last close</td><td>$48,740</td><td>Dec 13, 2026 (lower high); -0.2% from last close</td></tr><tr><td>Confirmed swing low below last close</td><td>$47,626</td><td>Dec 28, 2026 (higher low); -2.5% from last close</td></tr><tr><td>Confirmed swing high below last close</td><td>$47,454</td><td>Dec 19, 2026 (lower high); -2.8% from last close</td></tr></tbody></table></div>\n\n\n<p id=\"tv-technicals-link\">For a live public read of Bitcoin technicals (moving averages, oscillators and a summary gauge across timeframes), see <a href=\"https://www.tradingview.com/symbols/BTCUSD/technicals/\" target=\"_blank\" rel=\"noopener\">TradingView's BTCUSD Technicals</a>. This page links to it and does not republish TradingView data.</p>\n</div></section>\n\n<section class=\"alt tracker\" id=\"institutional\"><div class=\"wrap wrap-tracker\">\n<h2>Institutional</h2>\n<h3>CFTC Traders in Financial Futures (CME Bitcoin)</h3>\n<p>Weekly futures-only positioning at CME, from the CFTC public report. The report date is a Tuesday and is typically published on Friday. Net position is long minus short. Standard Bitcoin (5 BTC per contract) and Micro Bitcoin are shown separately and are not added together: the asset-manager net sign can differ between the two markets.</p>\n<div class=\"table-wrap\"><table><caption>CME Bitcoin (5 BTC), as of December 21, 2026, 2026 Report Week 52. Open interest 17,633 (−3,036 on the week). Units: (5 Bitcoins).</caption><thead><tr><th scope='col'>Group (net = long - short)</th><th scope='col'>Net</th><th scope='col'>Weekly change in net</th></tr></thead><tbody><tr><td>Dealers</td><td>+3,790</td><td>+1,315</td></tr><tr><td>Asset managers</td><td>+1,886</td><td>−1,051</td></tr><tr><td>Leveraged funds</td><td>−5,273</td><td>−2,331</td></tr></tbody></table></div>\n\n<div class=\"table-wrap\"><table><caption>CME Micro Bitcoin, as of December 21, 2026, 2026 Report Week 52. Open interest 50,216 (+618 on the week). Units: (Bitcoin X $0.10).</caption><thead><tr><th scope='col'>Group (net = long - short)</th><th scope='col'>Net</th><th scope='col'>Weekly change in net</th></tr></thead><tbody><tr><td>Dealers</td><td>−792</td><td>−1,280</td></tr><tr><td>Asset managers</td><td>−2,162</td><td>−1,229</td></tr><tr><td>Leveraged funds</td><td>−3,646</td><td>+1,310</td></tr></tbody></table></div>\n\n<style>details.cot{border:1px solid #d9d2c3;border-radius:6px;padding:.6rem 1rem;margin:.8rem 0;background:rgba(255,255,255,.35)}details.cot>summary{cursor:pointer;font-weight:600}.cot-spark{display:block}</style>\n\n<h3>Top 4 and top 8 traders: concentration of open interest (CME Bitcoin futures)</h3>\n<p>Weekly concentration of positions among the largest traders in futures markets in the United States, as a percentage of total open interest. Published by the Commodity Futures Trading Commission in its Legacy futures-only Commitments of Traders report. Figures show the share held by the four and eight largest traders, both gross and net of offsetting positions.</p>\n<p>Report date (as of Tuesday): Monday, December 21, 2026. Scheduled CFTC release: Monday, December 28, 2026, 3:30 PM ET (moved by a federal holiday in the report week). Contract: CME Bitcoin futures, 5 BTC per contract.</p>\n<div class=\"table-wrap\"><table><caption>Percent of total open interest. Gross counts each trader's long and short positions separately; net offsets a trader's long against its short. Weekly change is in percentage points (pp).</caption><thead><tr><th scope='col'>Share of open interest held by</th><th scope='col'>Week of Dec 21</th><th scope='col'>Change on the week</th><th scope='col'>52-week low – high</th><th scope='col'>Where the latest week sits in its 52-week range</th><th scope='col'>Last 12 weeks</th></tr></thead><tbody><tr><td>Gross long, 4 or fewer traders</td><td>56.4%</td><td>+5.8 pp</td><td>50.6% (Dec 16) – 72.8% (Mar 31)</td><td>26% of the way from low to high</td><td><svg class=\"cot-spark\" viewBox=\"0 0 120 28\" width=\"120\" height=\"28\" role=\"img\" aria-label=\"Last 12 weeks\"><polyline fill=\"none\" stroke=\"#1f3b57\" stroke-width=\"1.6\" points=\"3.0,9.8 13.4,12.4 23.7,10.3 34.1,3.0 44.5,11.7 54.8,17.8 65.2,13.0 75.5,16.5 85.9,20.4 96.3,20.7 106.6,25.0 117.0,18.7\"/><circle cx=\"117.0\" cy=\"18.7\" r=\"2.6\" fill=\"#b8860b\"/></svg></td></tr><tr><td>Gross short, 4 or fewer traders</td><td>30.5%</td><td>+4.7 pp</td><td>20.9% (Feb 24) – 34.6% (Nov 3)</td><td>70% of the way from low to high</td><td><svg class=\"cot-spark\" viewBox=\"0 0 120 28\" width=\"120\" height=\"28\" role=\"img\" aria-label=\"Last 12 weeks\"><polyline fill=\"none\" stroke=\"#1f3b57\" stroke-width=\"1.6\" points=\"3.0,10.5 13.4,11.0 23.7,10.8 34.1,3.0 44.5,8.0 54.8,5.0 65.2,12.3 75.5,11.2 85.9,24.8 96.3,23.2 106.6,25.0 117.0,13.3\"/><circle cx=\"117.0\" cy=\"13.3\" r=\"2.6\" fill=\"#b8860b\"/></svg></td></tr><tr><td>Gross long, 8 or fewer traders</td><td>68.7%</td><td>+3.2 pp</td><td>65.5% (Dec 16) – 82.8% (Aug 4)</td><td>18% of the way from low to high</td><td><svg class=\"cot-spark\" viewBox=\"0 0 120 28\" width=\"120\" height=\"28\" role=\"img\" aria-label=\"Last 12 weeks\"><polyline fill=\"none\" stroke=\"#1f3b57\" stroke-width=\"1.6\" points=\"3.0,11.0 13.4,9.8 23.7,7.9 34.1,3.0 44.5,4.9 54.8,14.9 65.2,15.7 75.5,16.8 85.9,15.8 96.3,17.4 106.6,25.0 117.0,18.8\"/><circle cx=\"117.0\" cy=\"18.8\" r=\"2.6\" fill=\"#b8860b\"/></svg></td></tr><tr><td>Gross short, 8 or fewer traders</td><td>47.2%</td><td>+5.4 pp</td><td>35.6% (Jun 9) – 53.7% (Sep 29)</td><td>64% of the way from low to high</td><td><svg class=\"cot-spark\" viewBox=\"0 0 120 28\" width=\"120\" height=\"28\" role=\"img\" aria-label=\"Last 12 weeks\"><polyline fill=\"none\" stroke=\"#1f3b57\" stroke-width=\"1.6\" points=\"3.0,3.6 13.4,5.2 23.7,3.0 34.1,9.9 44.5,11.4 54.8,10.5 65.2,13.8 75.5,11.9 85.9,20.7 96.3,19.0 106.6,25.0 117.0,14.9\"/><circle cx=\"117.0\" cy=\"14.9\" r=\"2.6\" fill=\"#b8860b\"/></svg></td></tr><tr><td>Net long, 4 or fewer traders</td><td>50.8%</td><td>+4.6 pp</td><td>46.2% (Dec 16) – 69.9% (Nov 3)</td><td>19% of the way from low to high</td><td><svg class=\"cot-spark\" viewBox=\"0 0 120 28\" width=\"120\" height=\"28\" role=\"img\" aria-label=\"Last 12 weeks\"><polyline fill=\"none\" stroke=\"#1f3b57\" stroke-width=\"1.6\" points=\"3.0,8.6 13.4,10.6 23.7,9.4 34.1,3.0 44.5,10.9 54.8,17.1 65.2,15.5 75.5,16.4 85.9,22.2 96.3,22.0 106.6,25.0 117.0,20.7\"/><circle cx=\"117.0\" cy=\"20.7\" r=\"2.6\" fill=\"#b8860b\"/></svg></td></tr><tr><td>Net short, 4 or fewer traders</td><td>29.3%</td><td>+3.5 pp</td><td>18.5% (Feb 24) – 33.4% (Nov 3)</td><td>72% of the way from low to high</td><td><svg class=\"cot-spark\" viewBox=\"0 0 120 28\" width=\"120\" height=\"28\" role=\"img\" aria-label=\"Last 12 weeks\"><polyline fill=\"none\" stroke=\"#1f3b57\" stroke-width=\"1.6\" points=\"3.0,10.1 13.4,12.6 23.7,12.9 34.1,3.0 44.5,12.9 54.8,9.9 65.2,21.1 75.5,12.3 85.9,25.0 96.3,25.0 106.6,23.9 117.0,14.3\"/><circle cx=\"117.0\" cy=\"14.3\" r=\"2.6\" fill=\"#b8860b\"/></svg></td></tr><tr><td>Net long, 8 or fewer traders</td><td>62.4%</td><td>+4.9 pp</td><td>57.5% (Dec 16) – 77.6% (Aug 4)</td><td>24% of the way from low to high</td><td><svg class=\"cot-spark\" viewBox=\"0 0 120 28\" width=\"120\" height=\"28\" role=\"img\" aria-label=\"Last 12 weeks\"><polyline fill=\"none\" stroke=\"#1f3b57\" stroke-width=\"1.6\" points=\"3.0,9.9 13.4,11.9 23.7,9.3 34.1,3.0 44.5,7.7 54.8,16.7 65.2,19.0 75.5,16.1 85.9,24.1 96.3,23.2 106.6,25.0 117.0,19.0\"/><circle cx=\"117.0\" cy=\"19.0\" r=\"2.6\" fill=\"#b8860b\"/></svg></td></tr><tr><td>Net short, 8 or fewer traders</td><td>42.6%</td><td>+3.4 pp</td><td>28.7% (Feb 17) – 52.1% (Sep 29)</td><td>59% of the way from low to high</td><td><svg class=\"cot-spark\" viewBox=\"0 0 120 28\" width=\"120\" height=\"28\" role=\"img\" aria-label=\"Last 12 weeks\"><polyline fill=\"none\" stroke=\"#1f3b57\" stroke-width=\"1.6\" points=\"3.0,3.0 13.4,7.1 23.7,4.5 34.1,6.6 44.5,15.2 54.8,15.6 65.2,19.7 75.5,7.9 85.9,25.0 96.3,23.7 106.6,23.5 117.0,17.1\"/><circle cx=\"117.0\" cy=\"17.1\" r=\"2.6\" fill=\"#b8860b\"/></svg></td></tr></tbody></table></div>\n\n<h4>Long-versus-short concentration gap</h4>\n<div class=\"table-wrap\"><table><caption>A positive gap means the largest traders hold a larger share of the long side than of the short side.</caption><thead><tr><th scope='col'>Gap (long share minus short share)</th><th scope='col'>Latest week</th><th scope='col'>Change on the week</th><th scope='col'>52-week range of the gap</th><th scope='col'>Where the latest week sits</th></tr></thead><tbody><tr><td>Gross, 4 or fewer traders</td><td>+25.9 pp</td><td>+1.1 pp</td><td>+23.5 pp to +46.3 pp</td><td>11% of the way from low to high</td></tr><tr><td>Gross, 8 or fewer traders</td><td>+21.5 pp</td><td>−2.2 pp</td><td>+16.3 pp to +42.0 pp</td><td>20% of the way from low to high</td></tr><tr><td>Net, 4 or fewer traders</td><td>+21.5 pp</td><td>+1.1 pp</td><td>+20.4 pp to +43.3 pp</td><td>5% of the way from low to high</td></tr><tr><td>Net, 8 or fewer traders</td><td>+19.8 pp</td><td>+1.5 pp</td><td>+17.3 pp to +40.9 pp</td><td>11% of the way from low to high</td></tr></tbody></table></div>\n\n<h4>Last 12 weekly reports</h4>\n<div class=\"table-wrap\"><table><caption>Percent of total open interest, Legacy futures-only report. Newest report first.</caption><thead><tr><th scope='col'>Report date (Tuesday)</th><th scope='col'>Open interest</th><th scope='col'>Gross long 4</th><th scope='col'>Gross short 4</th><th scope='col'>Gross long 8</th><th scope='col'>Gross short 8</th><th scope='col'>Net long 4</th><th scope='col'>Net short 4</th><th scope='col'>Net long 8</th><th scope='col'>Net short 8</th></tr></thead><tbody><tr><td>December 21, 2026</td><td>17,633</td><td>56.4%</td><td>30.5%</td><td>68.7%</td><td>47.2%</td><td>50.8%</td><td>29.3%</td><td>62.4%</td><td>42.6%</td></tr><tr><td>December 16, 2026</td><td>20,669</td><td>50.6%</td><td>25.8%</td><td>65.5%</td><td>41.8%</td><td>46.2%</td><td>25.8%</td><td>57.5%</td><td>39.2%</td></tr><tr><td>December 14, 2026</td><td>18,931</td><td>54.6%</td><td>26.5%</td><td>69.4%</td><td>45.0%</td><td>49.4%</td><td>25.4%</td><td>59.0%</td><td>39.1%</td></tr><tr><td>December 8, 2026</td><td>18,973</td><td>54.9%</td><td>25.9%</td><td>70.2%</td><td>44.1%</td><td>49.2%</td><td>25.4%</td><td>58.2%</td><td>38.4%</td></tr><tr><td>December 1, 2026</td><td>16,424</td><td>58.5%</td><td>31.3%</td><td>69.7%</td><td>48.8%</td><td>55.5%</td><td>30.0%</td><td>64.8%</td><td>47.5%</td></tr><tr><td>November 24, 2026</td><td>16,679</td><td>61.7%</td><td>30.9%</td><td>70.3%</td><td>47.8%</td><td>56.4%</td><td>26.8%</td><td>62.4%</td><td>41.2%</td></tr><tr><td>November 17, 2026</td><td>19,257</td><td>57.3%</td><td>33.8%</td><td>70.7%</td><td>49.6%</td><td>54.7%</td><td>30.9%</td><td>64.3%</td><td>43.4%</td></tr><tr><td>November 10, 2026</td><td>19,265</td><td>62.9%</td><td>32.6%</td><td>75.8%</td><td>49.1%</td><td>61.4%</td><td>29.8%</td><td>71.7%</td><td>43.6%</td></tr><tr><td>November 3, 2026</td><td>17,527</td><td>71.0%</td><td>34.6%</td><td>76.8%</td><td>49.9%</td><td>69.9%</td><td>33.4%</td><td>75.6%</td><td>48.2%</td></tr><tr><td>October 27, 2026</td><td>20,791</td><td>64.2%</td><td>31.5%</td><td>74.3%</td><td>53.6%</td><td>63.0%</td><td>29.8%</td><td>70.4%</td><td>49.3%</td></tr><tr><td>October 20, 2026</td><td>21,040</td><td>62.3%</td><td>31.4%</td><td>73.3%</td><td>52.4%</td><td>61.7%</td><td>29.9%</td><td>68.3%</td><td>47.9%</td></tr><tr><td>October 13, 2026</td><td>20,752</td><td>64.7%</td><td>31.6%</td><td>72.7%</td><td>53.3%</td><td>63.9%</td><td>30.8%</td><td>69.9%</td><td>50.1%</td></tr></tbody></table></div>\n\n<details class=\"cot\"><summary>Legacy futures-only: positions by trader category</summary>\n<p>CFTC Legacy futures-only report. Non-reportable positions are the residual between open interest and total reportable positions; the CFTC does not publish a trader count for them.</p><div class=\"table-wrap\"><table><caption>Report date December 21, 2026.</caption><thead><tr><th scope='col'>Category</th><th scope='col'>Positions (contracts)</th><th scope='col'>Change on the week</th><th scope='col'>Percent of open interest</th><th scope='col'>Number of traders</th></tr></thead><tbody><tr><td>Open interest</td><td>17,633</td><td>−3,036</td><td>—</td><td>115</td></tr><tr><td>Non-commercial long</td><td>13,583</td><td>+31</td><td>77.0%</td><td>43</td></tr><tr><td>Non-commercial short</td><td>12,844</td><td>−1,783</td><td>72.8%</td><td>64</td></tr><tr><td>Non-commercial spreading</td><td>2,628</td><td>−1,335</td><td>14.9%</td><td>30</td></tr><tr><td>Commercial long</td><td>409</td><td>−1,754</td><td>2.3%</td><td>3</td></tr><tr><td>Commercial short</td><td>1,050</td><td>+197</td><td>6.0%</td><td>6</td></tr><tr><td>Total reportable long</td><td>16,620</td><td>−3,058</td><td>94.3%</td><td>62</td></tr><tr><td>Total reportable short</td><td>16,522</td><td>−2,921</td><td>93.7%</td><td>85</td></tr><tr><td>Non-reportable long</td><td>1,013</td><td>+22</td><td>5.7%</td><td>—</td></tr><tr><td>Non-reportable short</td><td>1,111</td><td>−115</td><td>6.3%</td><td>—</td></tr></tbody></table></div>\n</details>\n<details class=\"cot\"><summary>Traders in Financial Futures (futures-only): full category breakdown</summary>\n<p>CFTC Traders in Financial Futures report, futures-only, same report date. Categories: Dealer/Intermediary, Asset Manager/Institutional, Leveraged Funds, Other Reportables, and Non-reportables. A dash in the trader-count column means the CFTC did not publish a count for that cell.</p><div class=\"table-wrap\"><table><caption>Report date December 21, 2026.</caption><thead><tr><th scope='col'>Category</th><th scope='col'>Positions (contracts)</th><th scope='col'>Change on the week</th><th scope='col'>Percent of open interest</th><th scope='col'>Number of traders</th></tr></thead><tbody><tr><td>Open interest</td><td>17,633</td><td>−3,036</td><td>—</td><td>115</td></tr><tr><td>Dealer/Intermediary long</td><td>5,182</td><td>+805</td><td>29.4%</td><td>11</td></tr><tr><td>Dealer/Intermediary short</td><td>1,392</td><td>−510</td><td>7.9%</td><td>8</td></tr><tr><td>Dealer/Intermediary spreading</td><td>626</td><td>−408</td><td>3.6%</td><td>5</td></tr><tr><td>Asset Manager/Institutional long</td><td>3,952</td><td>−598</td><td>22.4%</td><td>4</td></tr><tr><td>Asset Manager/Institutional short</td><td>2,066</td><td>+453</td><td>11.7%</td><td>11</td></tr><tr><td>Asset Manager/Institutional spreading</td><td>1,174</td><td>+225</td><td>6.7%</td><td>—</td></tr><tr><td>Leveraged Funds long</td><td>4,237</td><td>−2,228</td><td>24.0%</td><td>26</td></tr><tr><td>Leveraged Funds short</td><td>9,510</td><td>+103</td><td>53.9%</td><td>44</td></tr><tr><td>Leveraged Funds spreading</td><td>1,201</td><td>−916</td><td>6.8%</td><td>24</td></tr><tr><td>Other Reportables long</td><td>245</td><td>+62</td><td>1.4%</td><td>—</td></tr><tr><td>Other Reportables short</td><td>550</td><td>−1,868</td><td>3.1%</td><td>7</td></tr><tr><td>Other Reportables spreading</td><td>3</td><td>0</td><td>0.0%</td><td>—</td></tr><tr><td>Non-reportable long</td><td>1,013</td><td>+22</td><td>5.7%</td><td>—</td></tr><tr><td>Non-reportable short</td><td>1,111</td><td>−115</td><td>6.3%</td><td>—</td></tr></tbody></table></div>\n</details>\n<details class=\"cot\"><summary>Futures-and-options-combined comparison</summary>\n<p>The futures-and-options-combined reports add options positions, counted in futures-equivalent contracts. Open interest: 17,633 futures-only versus 18,253 combined, a difference of 620 contracts (3.4% of combined open interest), report date December 21, 2026.</p><h4>Legacy, futures and options combined</h4><div class=\"table-wrap\"><table><thead><tr><th scope='col'>Category</th><th scope='col'>Positions (contracts)</th><th scope='col'>Change on the week</th><th scope='col'>Percent of open interest</th><th scope='col'>Number of traders</th></tr></thead><tbody><tr><td>Open interest</td><td>18,253</td><td>−3,040</td><td>—</td><td>119</td></tr><tr><td>Non-commercial long</td><td>13,463</td><td>−2</td><td>73.8%</td><td>42</td></tr><tr><td>Non-commercial short</td><td>12,689</td><td>−1,818</td><td>69.5%</td><td>68</td></tr><tr><td>Non-commercial spreading</td><td>3,314</td><td>−1,297</td><td>18.2%</td><td>35</td></tr><tr><td>Commercial long</td><td>410</td><td>−1,754</td><td>2.2%</td><td>4</td></tr><tr><td>Commercial short</td><td>1,050</td><td>+197</td><td>5.8%</td><td>6</td></tr><tr><td>Total reportable long</td><td>17,187</td><td>−3,053</td><td>94.2%</td><td>67</td></tr><tr><td>Total reportable short</td><td>17,053</td><td>−2,918</td><td>93.4%</td><td>89</td></tr><tr><td>Non-reportable long</td><td>1,067</td><td>+13</td><td>5.8%</td><td>—</td></tr><tr><td>Non-reportable short</td><td>1,200</td><td>−122</td><td>6.6%</td><td>—</td></tr></tbody></table></div>\n<h4>Traders in Financial Futures, futures and options combined</h4><div class=\"table-wrap\"><table><thead><tr><th scope='col'>Category</th><th scope='col'>Positions (contracts)</th><th scope='col'>Change on the week</th><th scope='col'>Percent of open interest</th><th scope='col'>Number of traders</th></tr></thead><tbody><tr><td>Open interest</td><td>18,253</td><td>−3,041</td><td>—</td><td>119</td></tr><tr><td>Dealer/Intermediary long</td><td>5,182</td><td>+805</td><td>28.4%</td><td>12</td></tr><tr><td>Dealer/Intermediary short</td><td>1,287</td><td>−506</td><td>7.1%</td><td>8</td></tr><tr><td>Dealer/Intermediary spreading</td><td>731</td><td>−412</td><td>4.0%</td><td>7</td></tr><tr><td>Asset Manager/Institutional long</td><td>3,953</td><td>−598</td><td>21.7%</td><td>4</td></tr><tr><td>Asset Manager/Institutional short</td><td>2,066</td><td>+453</td><td>11.3%</td><td>11</td></tr><tr><td>Asset Manager/Institutional spreading</td><td>1,174</td><td>+225</td><td>6.4%</td><td>—</td></tr><tr><td>Leveraged Funds long</td><td>4,122</td><td>−2,263</td><td>22.6%</td><td>24</td></tr><tr><td>Leveraged Funds short</td><td>9,454</td><td>+63</td><td>51.8%</td><td>48</td></tr><tr><td>Leveraged Funds spreading</td><td>1,747</td><td>−873</td><td>9.6%</td><td>25</td></tr><tr><td>Other Reportables long</td><td>241</td><td>+65</td><td>1.3%</td><td>4</td></tr><tr><td>Other Reportables short</td><td>556</td><td>−1,867</td><td>3.0%</td><td>7</td></tr><tr><td>Other Reportables spreading</td><td>38</td><td>−1</td><td>0.2%</td><td>—</td></tr><tr><td>Non-reportable long</td><td>1,066</td><td>+12</td><td>5.8%</td><td>—</td></tr><tr><td>Non-reportable short</td><td>1,200</td><td>−123</td><td>6.6%</td><td>—</td></tr></tbody></table></div>\n</details>\n<h3>US spot Bitcoin ETF flows and holdings</h3>\n<p>Daily net flows for US spot Bitcoin ETFs are compiled publicly by Farside Investors at <a href=\"https://farside.co.uk/btc/\" rel=\"noopener\">farside.co.uk/btc/</a>. That table is not republished here (no public republication license was found in Farside's terms). Combined holdings for all issuers were not obtained from a source that allows public display. Issuer-level holdings files that prohibit posting or distribution are not used on this page.</p>\n<h3>CME daily settlements, volume, open interest, basis, and options</h3>\n<p>For CME Bitcoin futures (BTC) daily settlements, volume and open interest, see CME Group's <a href=\"https://www.cmegroup.com/markets/cryptocurrencies/bitcoin/bitcoin.quotes.html\" target=\"_blank\" rel=\"noopener\">Bitcoin futures quotes</a>, <a href=\"https://www.cmegroup.com/markets/cryptocurrencies/bitcoin/bitcoin.settlements.html\" target=\"_blank\" rel=\"noopener\">settlements</a>, <a href=\"https://www.cmegroup.com/markets/cryptocurrencies/bitcoin/bitcoin.volume.html\" target=\"_blank\" rel=\"noopener\">volume and open interest</a>, and the <a href=\"https://www.cmegroup.com/market-data/daily-bulletin.html\" target=\"_blank\" rel=\"noopener\">CME Daily Bulletin</a>, which includes Bitcoin futures and options. This page does not republish CME data. Weekly open interest and positioning above are from the CFTC report.</p>\n</div></section>\n\n<section class=\"alt tracker\" id=\"bfg-fedwatch\"><div class=\"wrap wrap-tracker\"><style>#bfg-fedwatch table.fw th,#bfg-fedwatch table.fw td{font-size:.9rem;white-space:nowrap}#bfg-fedwatch table.fw td.num{font-variant-numeric:tabular-nums;text-align:right}#bfg-fedwatch table.fw th.rng{text-align:right}#bfg-fedwatch table.fw td.top{background:#e8eef7;color:var(--navy);font-weight:700;border-bottom:2px solid var(--navy)}#bfg-fedwatch table.fw td.zero{color:#b9b3a6}#bfg-fedwatch table.fw td.cur,#bfg-fedwatch table.fw th.cur{border-top:3px solid var(--navy)}#bfg-fedwatch .fw-label{font-size:.9rem;color:var(--muted)}</style><h2>BFG FedWatch</h2><p class=\"fw-label\">BFG calculation using CME&#x27;s FedWatch method from 30-Day Fed Funds futures (delayed ~10 min). Not affiliated with CME.</p><div class=\"metric-grid\"><div class=\"metric\"><span class=\"lbl\">Fed target range</span><span class=\"val\">4.00–4.25%</span><span class=\"sub\">New York Fed</span></div><div class=\"metric\"><span class=\"lbl\">Effective fed funds rate</span><span class=\"val\">4.14%</span><span class=\"sub\">New York Fed, 2026-12-29</span></div><div class=\"metric\"><span class=\"lbl\">As of</span><span class=\"val\" style=\"font-size:1.05rem\">10:07 AM CT, December 30, 2026</span><span class=\"sub\">Futures quotes delayed about 10 minutes</span></div></div><div class=\"table-wrap\"><table class=\"fw stack\"><caption>Probability of each fed funds target range in effect after each FOMC meeting (decision date shown). The highest-probability range for each meeting is highlighted. Probabilities are cumulative across meetings, starting from the current range.</caption><thead><tr><th scope='col'>Meeting</th><th scope='col' class='rng cur'>4.00–4.25%<br><small>current</small></th><th scope='col' class='rng'>4.25–4.50%</th><th scope='col' class='rng'>4.50–4.75%</th><th scope='col' class='rng'>4.75–5.00%</th><th scope='col' class='rng'>5.00–5.25%</th><th scope='col' class='rng'>5.25–5.50%</th></tr></thead><tbody><tr><th scope='row'>Jan 27, 2027</th><td class='num' data-label='4.00–4.25%'>15.0%</td><td class='num top' data-label='4.25–4.50%'>85.0%</td><td class='num zero' data-label='4.50–4.75%'>0.0%</td><td class='num zero' data-label='4.75–5.00%'>0.0%</td><td class='num zero' data-label='5.00–5.25%'>0.0%</td><td class='num zero' data-label='5.25–5.50%'>0.0%</td></tr><tr><th scope='row'>Mar 17, 2027</th><td class='num' data-label='4.00–4.25%'>4.0%</td><td class='num' data-label='4.25–4.50%'>33.5%</td><td class='num top' data-label='4.50–4.75%'>62.5%</td><td class='num zero' data-label='4.75–5.00%'>0.0%</td><td class='num zero' data-label='5.00–5.25%'>0.0%</td><td class='num zero' data-label='5.25–5.50%'>0.0%</td></tr><tr><th scope='row'>Apr 28, 2027</th><td class='num' data-label='4.00–4.25%'>2.5%</td><td class='num' data-label='4.25–4.50%'>22.8%</td><td class='num top' data-label='4.50–4.75%'>51.9%</td><td class='num' data-label='4.75–5.00%'>22.8%</td><td class='num zero' data-label='5.00–5.25%'>0.0%</td><td class='num zero' data-label='5.25–5.50%'>0.0%</td></tr><tr><th scope='row'>Jun 9, 2027</th><td class='num' data-label='4.00–4.25%'>1.6%</td><td class='num' data-label='4.25–4.50%'>15.3%</td><td class='num top' data-label='4.50–4.75%'>41.2%</td><td class='num' data-label='4.75–5.00%'>33.5%</td><td class='num' data-label='5.00–5.25%'>8.4%</td><td class='num zero' data-label='5.25–5.50%'>0.0%</td></tr><tr><th scope='row'>Jul 28, 2027</th><td class='num' data-label='4.00–4.25%'>1.4%</td><td class='num' data-label='4.25–4.50%'>13.5%</td><td class='num top' data-label='4.50–4.75%'>37.8%</td><td class='num' data-label='4.75–5.00%'>34.5%</td><td class='num' data-label='5.00–5.25%'>11.7%</td><td class='num' data-label='5.25–5.50%'>1.1%</td></tr><tr><th scope='row'>Sep 15, 2027</th><td class='num' data-label='4.00–4.25%'>1.4%</td><td class='num' data-label='4.25–4.50%'>13.5%</td><td class='num top' data-label='4.50–4.75%'>37.8%</td><td class='num' data-label='4.75–5.00%'>34.5%</td><td class='num' data-label='5.00–5.25%'>11.7%</td><td class='num' data-label='5.25–5.50%'>1.1%</td></tr></tbody></table></div>\n<p>Each percentage comes from the price of the 30-Day Fed Funds futures contract for each month: 100 minus the price is the implied average fed funds rate, and the change in that rate across a meeting, in 25 bp steps, sets the probability of each target range. The figures are market prices at the time shown, not a forecast.</p><p class=\"small\">Research, not advice.</p></div></section>\n\n<section class=\"tracker\" id=\"coverage\"><div class=\"wrap wrap-tracker\">\n<h3>Source, timing, method, and quality</h3>\n<div class=\"table-wrap\"><table class=\"quality\"><thead><tr><th scope='col'>Metric</th><th scope='col'>Method</th><th scope='col'>As-of / lag</th><th scope='col'>Quality check</th></tr></thead><tbody><tr><td>Kalshi mark</td><td>Kalshi public API, KXBTCPERP settlement mark / contract size</td><td>10:07 AM CT, December 30, 2026</td><td>This is the Bitcoin price used on this site. Bid/ask mid is shown for context only.</td></tr><tr><td>Kalshi basis</td><td>Mark minus Kalshi reference_price (same snapshot)</td><td>10:07 AM CT, December 30, 2026</td><td>A gap between mark and reference_price is the Kalshi basis, not a second venue's price.</td></tr><tr><td>Funding</td><td>Kalshi historical settled rates and the public funding-rate estimate</td><td>Last settled 7:00 AM CT, December 30, 2026; estimate as of 10:07 AM CT, December 30, 2026</td><td>630 settled periods in the sample. Zero rates are kept (not dropped).</td></tr><tr><td>Open interest</td><td>Kalshi market open interest (contracts and notional at the mark)</td><td>10:07 AM CT, December 30, 2026</td><td>24-hour and 7-day changes are vs the same Kalshi series.</td></tr><tr><td>CT daily bars</td><td>Hourly KXBTCPERP candles bucketed to the America/Chicago date</td><td>Sample 12:00 PM CT, June 13, 2026 through 10:00 AM CT, December 30, 2026</td><td>4757 hourly bars, 201 CT daily bars. History starts when the public API series begins (June 3, 2026 in this sample).</td></tr><tr><td>ATR(14)</td><td>Simple 14-day average of true range on CT daily bars (not Wilder smoothing)</td><td>10:07 AM CT, December 30, 2026</td><td>True range uses the prior CT daily close. Report as a dollar range, not a forecast.</td></tr><tr><td>Realized vol 7d / 30d</td><td>Sample standard deviation of the last N CT close-to-close log returns, annualized x sqrt(365) x 100</td><td>10:07 AM CT, December 30, 2026</td><td>A short window can move sharply after a large day. Not implied volatility.</td></tr><tr><td>Drawdown from period high</td><td>Mark / sample-period high - 1</td><td>Period high $87,426 at 4:00 PM CT, September 21, 2026</td><td>The period is the Kalshi public candle sample, not all-time history.</td></tr><tr><td>Confirmed swings</td><td>5-bar (two neighbors on each side) confirmed highs and lows on CT daily bars</td><td>10:07 AM CT, December 30, 2026</td><td>Labels (higher/lower high or low) are structural descriptions of those confirmed points, not a view.</td></tr><tr><td>CFTC TFF</td><td>CFTC Traders in Financial Futures, futures-only, public Socrata dataset; net = long - short (spreads excluded)</td><td>As-of December 21, 2026 (typically published the following Friday)</td><td>CME Bitcoin (5 BTC) and Micro Bitcoin are shown separately and are not added. Other Bitcoin-named markets are omitted.</td></tr><tr><td>CFTC concentration (top 4 / top 8)</td><td>CFTC Legacy futures-only Commitments of Traders, CME Bitcoin (contract code 133741); percent of open interest held by the 4 or fewer and 8 or fewer largest traders, gross and net; weekly change and 52-week range computed by Burke Futures</td><td>Report date December 21, 2026; scheduled release December 28, 2026</td><td>The same concentration fields in the CFTC Traders in Financial Futures futures-only dataset matched in 120 of 120 overlapping weeks.</td></tr><tr><td>Technicals (RSI, MACD, moving averages, ATR, volatility band width)</td><td>Burke Futures calculation on Kalshi KXBTCPERP hourly candles: Wilder RSI(14); MACD 12/26/9 from EMAs seeded with an SMA; population standard deviation for band width; simple-average ATR(14)</td><td>Last hourly close at 10:00 AM CT, December 30, 2026</td><td>ATR(14) from this section equals the Price action section ($2,123.07 vs $2,104.07). RSI(14) recomputed with a second implementation: — vs —. History starts Jun 13, 2026, so 200-bar daily averages are not available until enough daily bars print.</td></tr></tbody></table></div>\n\n</div></section>\n\n<section class=\"alt tracker\" id=\"sources\"><div class=\"wrap wrap-tracker\">\n<h2>Sources</h2>\n<ul>\n<li>Kalshi public trade API, market KXBTCPERP — prices, funding, open interest, and volume. <a href=\"https://kalshi.com\" rel=\"noopener\">kalshi.com</a>. Not an affiliation.</li>\n<li>CFTC Traders in Financial Futures (futures only), public reporting — CME Bitcoin and Micro Bitcoin. <a href=\"https://publicreporting.cftc.gov\" rel=\"noopener\">publicreporting.cftc.gov</a>.</li>\n<li>CFTC Legacy futures-only Commitments of Traders, public reporting — CME Bitcoin futures concentration held by the four and eight largest traders. <a href=\"https://publicreporting.cftc.gov\" rel=\"noopener\">publicreporting.cftc.gov</a>.</li>\n<li>Farside Investors US spot Bitcoin ETF flow table is cited as a public compilation only; the table itself is not republished. <a href=\"https://farside.co.uk/btc/\" rel=\"noopener\">farside.co.uk/btc/</a>.</li>\n<li>Technicals are calculated by Burke Futures from the Kalshi candles listed above; no third-party technical ratings are used.</li>\n</ul>\n<p class=\"small\">Research and education only, not advice. See the full <a href=\"disclaimer.html\">disclaimer</a>.</p>\n</div></section>\n<section class=\"followbar\" id=\"follow\"><div class=\"wrap narrow\"><p class=\"followline\"><a href=\"https://x.com/BFG_Trading\" rel=\"noopener\">Follow @BFG_Trading on X</a> for the live tape.</p></div></section>\n",
+  "main_html": "<section class=\"hero\"><div class=\"wrap wrap-tracker\">\n<h1>BTC Tracker</h1>\n<p class=\"lead\">A factual snapshot of Bitcoin on Kalshi, plus price action, technicals, and institutional positioning. Research, not advice. Not a forecast and not a recommendation to buy or sell.</p>\n<p class=\"tracker-meta\">Refresh is scheduled around 6:00 AM, 10:00 AM, 3:15 PM and 8:00 PM CT. Page generated 3:11 PM CT, December 30, 2026.</p>\n</div></section>\n\n<section class=\"tracker\" id=\"price\"><div class=\"wrap wrap-tracker\">\n<h2>Price and funding</h2>\n<p>The Bitcoin price on this page is the Kalshi KXBTCPERP mark. Burke Futures is not affiliated with Kalshi.</p>\n<div class=\"metric-grid\">\n<div class=\"metric\"><span class=\"lbl\">Kalshi mark</span><span class=\"val\">$48,232</span><span class=\"sub\">3:10 PM CT, December 30, 2026</span></div>\n<div class=\"metric\"><span class=\"lbl\">24-hour change</span><span class=\"val\">0.68%</span><span class=\"sub\">High $49,210 / low $47,636</span></div>\n<div class=\"metric\"><span class=\"lbl\">Bid / ask</span><span class=\"val\">$48,234 / $48,236</span><span class=\"sub\">Mark vs mid: $-3</span></div>\n<div class=\"metric\"><span class=\"lbl\">Basis vs reference</span><span class=\"val\">$4 (0.008%)</span><span class=\"sub\">Reference $48,228</span></div>\n<div class=\"metric\"><span class=\"lbl\">Open interest</span><span class=\"val\">4,550,118 contracts</span><span class=\"sub\">455.0 BTC, $21,948,404.9</span></div>\n<div class=\"metric\"><span class=\"lbl\">24-hour volume</span><span class=\"val\">$374.9M</span><span class=\"sub\">7,733 BTC</span></div>\n</div>\n<p>December 30, 2026 so far (CT): low $47,877, high $49,210, last CT hourly close $48,225. Open interest change: −12,032 contracts vs 24 hours, +42,098 vs 7 days.</p>\n<p>Funding: last settled rate 0 at 3:00 PM CT, December 30, 2026. Estimate 0.000000; next funding 11:00 PM CT, December 30, 2026. In the sample of 631 settled periods from 3:00 PM CT, June 3, 2026 through 3:00 PM CT, December 30, 2026: 10 negative, 330 zero, 291 positive.</p>\n</div></section>\n\n<section class=\"alt tracker\" id=\"price-action\"><div class=\"wrap wrap-tracker\">\n<h2>Price action</h2>\n<p>All figures in this section are calculated from Kalshi KXBTCPERP hourly candles, bucketed to Central Time. Methods are described in the quality table at the bottom of this page. This is a record of what printed, not a view on what comes next.</p>\n<div class=\"metric-grid\">\n<div class=\"metric\"><span class=\"lbl\">Drawdown from period high</span><span class=\"val\">−44.83%</span><span class=\"sub\">High $87,426 at 4:00 PM CT, September 21, 2026</span></div>\n<div class=\"metric\"><span class=\"lbl\">Realized vol, 7-day</span><span class=\"val\">45.0%</span><span class=\"sub\">Annualized, close-to-close</span></div>\n<div class=\"metric\"><span class=\"lbl\">Realized vol, 30-day</span><span class=\"val\">84.9%</span><span class=\"sub\">Annualized, close-to-close</span></div>\n<div class=\"metric\"><span class=\"lbl\">ATR(14)</span><span class=\"val\">$2,123</span><span class=\"sub\">Simple average of true range</span></div>\n<div class=\"metric\"><span class=\"lbl\">Average weekly range</span><span class=\"val\">$6,714</span><span class=\"sub\">28 complete Monday-Sunday weeks</span></div>\n<div class=\"metric\"><span class=\"lbl\">This week so far</span><span class=\"val\">$47,626 – $49,252</span><span class=\"sub\">Range $1,626, week of December 28, 2026</span></div>\n</div>\n<p>On Kalshi, the CT daily low on Saturday, December 5, 2026 was $40,750. The Sunday, December 6 low was $43,367, a higher low than Saturday. From the sample-period high of $87,426 at 4:00 PM CT, September 21, 2026, the mark at 3:10 PM CT, December 30, 2026 was −44.83% below that high. Those figures are observations from the Kalshi series, not a statement that a low is in.</p>\n<p>Last confirmed swing high: $50,684 on December 25, 2026 (higher high). Last confirmed swing low: $47,626 on December 28, 2026 (higher low).</p>\n<div class=\"table-wrap\"><table><caption>Confirmed 5-bar swings, most recent in the sample.</caption><thead><tr><th scope='col'>Date (CT)</th><th scope='col'>Swing</th><th scope='col'>Price</th><th scope='col'>Structure</th></tr></thead><tbody><tr><td>December 9, 2026</td><td>High</td><td>$51,096</td><td>Lower high</td></tr><tr><td>December 11, 2026</td><td>Low</td><td>$45,614</td><td>Higher low</td></tr><tr><td>December 13, 2026</td><td>High</td><td>$48,740</td><td>Lower high</td></tr><tr><td>December 16, 2026</td><td>Low</td><td>$42,440</td><td>Lower low</td></tr><tr><td>December 19, 2026</td><td>High</td><td>$47,454</td><td>Lower high</td></tr><tr><td>December 21, 2026</td><td>Low</td><td>$44,409</td><td>Higher low</td></tr><tr><td>December 25, 2026</td><td>High</td><td>$50,684</td><td>Higher high</td></tr><tr><td>December 28, 2026</td><td>Low</td><td>$47,626</td><td>Higher low</td></tr></tbody></table></div>\n\n<h3>Returns by weekday and by CT clock window</h3>\n<p>Mean of CT daily (weekday) or intra-day session log returns in the Kalshi sample, in percent. A mean in a limited sample is a description of that sample, not a seasonal rule.</p>\n<div class=\"table-wrap\"><table><thead><tr><th scope='col'>Weekday</th><th scope='col'>Mean CT daily log return</th><th scope='col'>Days in sample</th></tr></thead><tbody><tr><td>Monday</td><td>−0.00%</td><td>29</td></tr><tr><td>Tuesday</td><td>−0.14%</td><td>29</td></tr><tr><td>Wednesday</td><td>0.04%</td><td>29</td></tr><tr><td>Thursday</td><td>−0.72%</td><td>28</td></tr><tr><td>Friday</td><td>−0.68%</td><td>28</td></tr><tr><td>Saturday</td><td>0.16%</td><td>28</td></tr><tr><td>Sunday</td><td>0.30%</td><td>29</td></tr></tbody></table></div>\n\n<div class=\"table-wrap\"><table><thead><tr><th scope='col'>Clock window (CT)</th><th scope='col'>Mean return in the window</th><th scope='col'>Days in sample</th></tr></thead><tbody><tr><td>00-08 CT</td><td>0.049%</td><td>201</td></tr><tr><td>08-16 CT</td><td>−0.055%</td><td>201</td></tr><tr><td>16-24 CT</td><td>−0.138%</td><td>201</td></tr></tbody></table></div>\n\n<h3>Largest-volume hours, last 7 days</h3>\n<div class=\"table-wrap\"><table><thead><tr><th scope='col'>Hour ending</th><th scope='col'>Volume</th><th scope='col'>Volume (BTC)</th><th scope='col'>Hourly range</th></tr></thead><tbody><tr><td>10:00 AM CT, December 24, 2026</td><td>$56.6M</td><td>1,145.1 BTC</td><td>$48,981 – $49,874</td></tr><tr><td>1:00 PM CT, December 24, 2026</td><td>$56.3M</td><td>1,151.6 BTC</td><td>$48,447 – $49,590</td></tr><tr><td>5:00 PM CT, December 24, 2026</td><td>$55.2M</td><td>1,126.3 BTC</td><td>$48,511 – $49,488</td></tr><tr><td>6:00 PM CT, December 24, 2026</td><td>$53.6M</td><td>1,091.2 BTC</td><td>$48,982 – $49,374</td></tr><tr><td>11:00 AM CT, December 24, 2026</td><td>$50.9M</td><td>1,024.9 BTC</td><td>$49,308 – $49,939</td></tr></tbody></table></div>\n\n</div></section>\n\n<section class=\"tracker\" id=\"technicals\"><div class=\"wrap wrap-tracker\">\n<h2>Technicals</h2>\n<p>Calculated by Burke Futures from Kalshi KXBTCPERP hourly candles; the price is the last hourly close of that series, $48,225 as of 3:00 PM CT, December 30, 2026. Weekly bars are Central Time weeks running from Monday 00:00 CT to Sunday 24:00 CT. Daily bars use Central Time dates and 4-hour bars start at 12:00, 4:00 and 8:00 AM and at 12:00, 4:00 and 8:00 PM CT. The bar that is still forming is included in every figure. These are readings of what the indicators currently show, not signals and not a forecast.</p>\n<p>Kalshi KXBTCPERP hourly history starts June 13, 2026: 30 CT weekly bars (Monday-Sunday), 201 CT daily bars and 1200 four-hour bars. Where a column does not yet have enough bars for an indicator, the cell says so.</p>\n<div class=\"metric-grid\"><div class=\"metric\"><span class=\"lbl\">RSI(14), daily</span><span class=\"val\">44.8</span><span class=\"sub\">4-hour: 45.3</span></div><div class=\"metric\"><span class=\"lbl\">MACD histogram, daily</span><span class=\"val\">+$851</span><span class=\"sub\">4-hour: -$51</span></div><div class=\"metric\"><span class=\"lbl\">ATR(14), daily</span><span class=\"val\">$2,123</span><span class=\"sub\">4.4% of close</span></div><div class=\"metric\"><span class=\"lbl\">Volatility band width, daily</span><span class=\"val\">13.1%</span><span class=\"sub\">20 bars, 2 standard deviations</span></div><div class=\"metric\"><span class=\"lbl\">Close vs daily SMA 20</span><span class=\"val\">+2.4%</span><span class=\"sub\">SMA 20 $47,096</span></div><div class=\"metric\"><span class=\"lbl\">Close vs 4-hour EMA 200</span><span class=\"val\">-5.5%</span><span class=\"sub\">EMA 200 $51,058</span></div></div>\n<div class=\"table-wrap\"><table><caption>Computed 3:00 PM CT, December 30, 2026. Moving-average cells show the average and the close's distance from it.</caption><thead><tr><th scope='col'>Indicator</th><th scope='col'>Weekly (CT weeks, Monday–Sunday)</th><th scope='col'>Daily (CT dates)</th><th scope='col'>4-hour</th></tr></thead><tbody><tr><td>RSI(14), Wilder smoothing</td><td>31.1</td><td>44.8</td><td>45.3</td></tr><tr><td>MACD line (12, 26)</td><td>-$6,577</td><td>-$1,390</td><td>-$81</td></tr><tr><td>MACD signal (9)</td><td>Not yet available (30 of 34 bars)</td><td>-$2,240</td><td>-$30</td></tr><tr><td>MACD histogram</td><td>Not yet available (30 of 34 bars)</td><td>+$851</td><td>-$51</td></tr><tr><td>ATR(14), simple average of true range</td><td>$7,554 (15.7% of close)</td><td>$2,123 (4.4% of close)</td><td>$642 (1.3% of close)</td></tr><tr><td>Volatility band width (20 bars, 2 standard deviations), % of 20-bar average</td><td>82.7%</td><td>13.1%</td><td>4.1%</td></tr><tr><td>Close position inside that band (0 = lower edge, 1 = upper edge)</td><td>0.13</td><td>0.68</td><td>0.30</td></tr><tr><td>SMA 20 (close vs average)</td><td>$69,218 (-30.3%)</td><td>$47,096 (+2.4%)</td><td>$48,624 (-0.8%)</td></tr><tr><td>SMA 50 (close vs average)</td><td>Not yet available (30 of 50 bars)</td><td>$53,796 (-10.4%)</td><td>$48,568 (-0.7%)</td></tr><tr><td>SMA 200 (close vs average)</td><td>Not yet available (30 of 200 bars)</td><td>$68,032 (-29.1%)</td><td>$49,416 (-2.4%)</td></tr><tr><td>EMA 20 (close vs average)</td><td>$61,200 (-21.2%)</td><td>$48,514 (-0.6%)</td><td>$48,565 (-0.7%)</td></tr><tr><td>EMA 50 (close vs average)</td><td>Not yet available (30 of 50 bars)</td><td>$54,300 (-11.2%)</td><td>$48,309 (-0.2%)</td></tr><tr><td>EMA 200 (close vs average)</td><td>Not yet available (30 of 200 bars)</td><td>$67,916 (-29.0%)</td><td>$51,058 (-5.5%)</td></tr><tr><td>Realized volatility, 7 / 30 periods (annualized; weekly closes in the weekly column, daily closes in the daily column)</td><td>67.4% / 30-week: not yet available (30 of 31 bars)</td><td>45.0% / 84.9%</td><td>—</td></tr></tbody></table></div>\n\n<h3>Distance from highs and lows, and reference levels</h3>\n<div class=\"table-wrap\"><table><caption>Reference levels are prices that printed in the Kalshi sample (confirmed 5-bar daily swings, rolling highs and lows). They describe past prints.</caption><thead><tr><th scope='col'>Level</th><th scope='col'>Price</th><th scope='col'>Detail</th></tr></thead><tbody><tr><td>Period high</td><td>$87,426</td><td>-44.8% from last close; printed 4:00 PM CT, September 21, 2026</td></tr><tr><td>Period low</td><td>$40,750</td><td>+18.3% from last close; printed 8:00 AM CT, December 5, 2026</td></tr><tr><td>7-day high / low</td><td>$50,684 / $46,785</td><td>Hourly highs and lows</td></tr><tr><td>30-day high / low</td><td>$61,448 / $40,750</td><td>Hourly highs and lows</td></tr><tr><td>90-day high / low</td><td>$87,270 / $40,750</td><td>Hourly highs and lows</td></tr><tr><td>Confirmed swing high above last close</td><td>$48,740</td><td>Dec 13, 2026 (lower high); +1.1% from last close</td></tr><tr><td>Confirmed swing high above last close</td><td>$50,684</td><td>Dec 25, 2026 (higher high); +5.1% from last close</td></tr><tr><td>Confirmed swing high above last close</td><td>$51,096</td><td>Dec 9, 2026 (lower high); +6.0% from last close</td></tr><tr><td>Confirmed swing low below last close</td><td>$47,626</td><td>Dec 28, 2026 (higher low); -1.2% from last close</td></tr><tr><td>Confirmed swing high below last close</td><td>$47,454</td><td>Dec 19, 2026 (lower high); -1.6% from last close</td></tr><tr><td>Confirmed swing low below last close</td><td>$45,614</td><td>Dec 11, 2026 (higher low); -5.4% from last close</td></tr></tbody></table></div>\n\n\n<p id=\"tv-technicals-link\">For a live public read of Bitcoin technicals (moving averages, oscillators and a summary gauge across timeframes), see <a href=\"https://www.tradingview.com/symbols/BTCUSD/technicals/\" target=\"_blank\" rel=\"noopener\">TradingView's BTCUSD Technicals</a>. This page links to it and does not republish TradingView data.</p>\n</div></section>\n\n<section class=\"alt tracker\" id=\"institutional\"><div class=\"wrap wrap-tracker\">\n<h2>Institutional</h2>\n<h3>CFTC Traders in Financial Futures (CME Bitcoin)</h3>\n<p>Weekly futures-only positioning at CME, from the CFTC public report. The report date is a Tuesday and is typically published on Friday. Net position is long minus short. Standard Bitcoin (5 BTC per contract) and Micro Bitcoin are shown separately and are not added together: the asset-manager net sign can differ between the two markets.</p>\n<div class=\"table-wrap\"><table><caption>CME Bitcoin (5 BTC), as of December 28, 2026, 2026 Report Week 53. Open interest 16,404 (−1,229 on the week). Units: (5 Bitcoins).</caption><thead><tr><th scope='col'>Group (net = long - short)</th><th scope='col'>Net</th><th scope='col'>Weekly change in net</th></tr></thead><tbody><tr><td>Dealers</td><td>+4,313</td><td>+523</td></tr><tr><td>Asset managers</td><td>+1,238</td><td>−648</td></tr><tr><td>Leveraged funds</td><td>−4,845</td><td>+428</td></tr></tbody></table></div>\n\n<div class=\"table-wrap\"><table><caption>CME Micro Bitcoin, as of December 28, 2026, 2026 Report Week 53. Open interest 16,546 (−33,670 on the week). Units: (Bitcoin X $0.10).</caption><thead><tr><th scope='col'>Group (net = long - short)</th><th scope='col'>Net</th><th scope='col'>Weekly change in net</th></tr></thead><tbody><tr><td>Dealers</td><td>+1,531</td><td>+2,323</td></tr><tr><td>Asset managers</td><td>−1,951</td><td>+211</td></tr><tr><td>Leveraged funds</td><td>−5,560</td><td>−1,914</td></tr></tbody></table></div>\n\n<style>details.cot{border:1px solid #d9d2c3;border-radius:6px;padding:.6rem 1rem;margin:.8rem 0;background:rgba(255,255,255,.35)}details.cot>summary{cursor:pointer;font-weight:600}.cot-spark{display:block}</style>\n\n<h3>Top 4 and top 8 traders: concentration of open interest (CME Bitcoin futures)</h3>\n<p>Weekly concentration of positions among the largest traders in futures markets in the United States, as a percentage of total open interest. Published by the Commodity Futures Trading Commission in its Legacy futures-only Commitments of Traders report. Figures show the share held by the four and eight largest traders, both gross and net of offsetting positions.</p>\n<p>Report date (as of Tuesday): Monday, December 28, 2026. Scheduled CFTC release: Monday, January 4, 2027, 3:30 PM ET (moved by a federal holiday in the report week). Contract: CME Bitcoin futures, 5 BTC per contract.</p>\n<div class=\"table-wrap\"><table><caption>Percent of total open interest. Gross counts each trader's long and short positions separately; net offsets a trader's long against its short. Weekly change is in percentage points (pp).</caption><thead><tr><th scope='col'>Share of open interest held by</th><th scope='col'>Week of Dec 28</th><th scope='col'>Change on the week</th><th scope='col'>52-week low – high</th><th scope='col'>Where the latest week sits in its 52-week range</th><th scope='col'>Last 12 weeks</th></tr></thead><tbody><tr><td>Gross long, 4 or fewer traders</td><td>61.3%</td><td>+4.9 pp</td><td>50.6% (Dec 16) – 72.8% (Mar 31)</td><td>48% of the way from low to high</td><td><svg class=\"cot-spark\" viewBox=\"0 0 120 28\" width=\"120\" height=\"28\" role=\"img\" aria-label=\"Last 12 weeks\"><polyline fill=\"none\" stroke=\"#1f3b57\" stroke-width=\"1.6\" points=\"3.0,12.4 13.4,10.3 23.7,3.0 34.1,11.7 44.5,17.8 54.8,13.0 65.2,16.5 75.5,20.4 85.9,20.7 96.3,25.0 106.6,18.7 117.0,13.5\"/><circle cx=\"117.0\" cy=\"13.5\" r=\"2.6\" fill=\"#b8860b\"/></svg></td></tr><tr><td>Gross short, 4 or fewer traders</td><td>24.5%</td><td>−6.0 pp</td><td>20.9% (Feb 24) – 34.6% (Nov 3)</td><td>26% of the way from low to high</td><td><svg class=\"cot-spark\" viewBox=\"0 0 120 28\" width=\"120\" height=\"28\" role=\"img\" aria-label=\"Last 12 weeks\"><polyline fill=\"none\" stroke=\"#1f3b57\" stroke-width=\"1.6\" points=\"3.0,10.0 13.4,9.8 23.7,3.0 34.1,7.4 44.5,4.7 54.8,11.1 65.2,10.2 75.5,22.0 85.9,20.6 96.3,22.2 106.6,11.9 117.0,25.0\"/><circle cx=\"117.0\" cy=\"25.0\" r=\"2.6\" fill=\"#b8860b\"/></svg></td></tr><tr><td>Gross long, 8 or fewer traders</td><td>72.2%</td><td>+3.5 pp</td><td>65.5% (Dec 16) – 82.8% (Aug 4)</td><td>39% of the way from low to high</td><td><svg class=\"cot-spark\" viewBox=\"0 0 120 28\" width=\"120\" height=\"28\" role=\"img\" aria-label=\"Last 12 weeks\"><polyline fill=\"none\" stroke=\"#1f3b57\" stroke-width=\"1.6\" points=\"3.0,9.8 13.4,7.9 23.7,3.0 34.1,4.9 44.5,14.9 54.8,15.7 65.2,16.8 75.5,15.8 85.9,17.4 96.3,25.0 106.6,18.8 117.0,12.0\"/><circle cx=\"117.0\" cy=\"12.0\" r=\"2.6\" fill=\"#b8860b\"/></svg></td></tr><tr><td>Gross short, 8 or fewer traders</td><td>44.0%</td><td>−3.2 pp</td><td>35.6% (Jun 9) – 53.7% (Sep 29)</td><td>46% of the way from low to high</td><td><svg class=\"cot-spark\" viewBox=\"0 0 120 28\" width=\"120\" height=\"28\" role=\"img\" aria-label=\"Last 12 weeks\"><polyline fill=\"none\" stroke=\"#1f3b57\" stroke-width=\"1.6\" points=\"3.0,5.2 13.4,3.0 23.7,9.9 34.1,11.4 44.5,10.5 54.8,13.8 65.2,11.9 75.5,20.7 85.9,19.0 96.3,25.0 106.6,14.9 117.0,20.9\"/><circle cx=\"117.0\" cy=\"20.9\" r=\"2.6\" fill=\"#b8860b\"/></svg></td></tr><tr><td>Net long, 4 or fewer traders</td><td>58.4%</td><td>+7.6 pp</td><td>46.2% (Dec 16) – 69.9% (Nov 3)</td><td>51% of the way from low to high</td><td><svg class=\"cot-spark\" viewBox=\"0 0 120 28\" width=\"120\" height=\"28\" role=\"img\" aria-label=\"Last 12 weeks\"><polyline fill=\"none\" stroke=\"#1f3b57\" stroke-width=\"1.6\" points=\"3.0,10.6 13.4,9.4 23.7,3.0 34.1,10.9 44.5,17.1 54.8,15.5 65.2,16.4 75.5,22.2 85.9,22.0 96.3,25.0 106.6,20.7 117.0,13.7\"/><circle cx=\"117.0\" cy=\"13.7\" r=\"2.6\" fill=\"#b8860b\"/></svg></td></tr><tr><td>Net short, 4 or fewer traders</td><td>24.5%</td><td>−4.8 pp</td><td>18.5% (Feb 24) – 33.4% (Nov 3)</td><td>40% of the way from low to high</td><td><svg class=\"cot-spark\" viewBox=\"0 0 120 28\" width=\"120\" height=\"28\" role=\"img\" aria-label=\"Last 12 weeks\"><polyline fill=\"none\" stroke=\"#1f3b57\" stroke-width=\"1.6\" points=\"3.0,11.7 13.4,11.9 23.7,3.0 34.1,11.9 44.5,9.2 54.8,19.3 65.2,11.4 75.5,22.8 85.9,22.8 96.3,21.8 106.6,13.1 117.0,25.0\"/><circle cx=\"117.0\" cy=\"25.0\" r=\"2.6\" fill=\"#b8860b\"/></svg></td></tr><tr><td>Net long, 8 or fewer traders</td><td>69.3%</td><td>+6.9 pp</td><td>57.5% (Dec 16) – 77.6% (Aug 4)</td><td>59% of the way from low to high</td><td><svg class=\"cot-spark\" viewBox=\"0 0 120 28\" width=\"120\" height=\"28\" role=\"img\" aria-label=\"Last 12 weeks\"><polyline fill=\"none\" stroke=\"#1f3b57\" stroke-width=\"1.6\" points=\"3.0,11.9 13.4,9.3 23.7,3.0 34.1,7.7 44.5,16.7 54.8,19.0 65.2,16.1 75.5,24.1 85.9,23.2 96.3,25.0 106.6,19.0 117.0,10.7\"/><circle cx=\"117.0\" cy=\"10.7\" r=\"2.6\" fill=\"#b8860b\"/></svg></td></tr><tr><td>Net short, 8 or fewer traders</td><td>44.0%</td><td>+1.4 pp</td><td>28.7% (Feb 17) – 52.1% (Sep 29)</td><td>65% of the way from low to high</td><td><svg class=\"cot-spark\" viewBox=\"0 0 120 28\" width=\"120\" height=\"28\" role=\"img\" aria-label=\"Last 12 weeks\"><polyline fill=\"none\" stroke=\"#1f3b57\" stroke-width=\"1.6\" points=\"3.0,5.8 13.4,3.0 23.7,5.2 34.1,14.5 44.5,14.9 54.8,19.3 65.2,6.6 75.5,25.0 85.9,23.6 96.3,23.4 106.6,16.5 117.0,13.7\"/><circle cx=\"117.0\" cy=\"13.7\" r=\"2.6\" fill=\"#b8860b\"/></svg></td></tr></tbody></table></div>\n\n<h4>Long-versus-short concentration gap</h4>\n<div class=\"table-wrap\"><table><caption>A positive gap means the largest traders hold a larger share of the long side than of the short side.</caption><thead><tr><th scope='col'>Gap (long share minus short share)</th><th scope='col'>Latest week</th><th scope='col'>Change on the week</th><th scope='col'>52-week range of the gap</th><th scope='col'>Where the latest week sits</th></tr></thead><tbody><tr><td>Gross, 4 or fewer traders</td><td>+36.8 pp</td><td>+10.9 pp</td><td>+23.5 pp to +46.3 pp</td><td>58% of the way from low to high</td></tr><tr><td>Gross, 8 or fewer traders</td><td>+28.2 pp</td><td>+6.7 pp</td><td>+16.3 pp to +42.0 pp</td><td>46% of the way from low to high</td></tr><tr><td>Net, 4 or fewer traders</td><td>+33.9 pp</td><td>+12.4 pp</td><td>+20.4 pp to +43.3 pp</td><td>59% of the way from low to high</td></tr><tr><td>Net, 8 or fewer traders</td><td>+25.3 pp</td><td>+5.5 pp</td><td>+17.3 pp to +40.9 pp</td><td>34% of the way from low to high</td></tr></tbody></table></div>\n\n<h4>Last 12 weekly reports</h4>\n<div class=\"table-wrap\"><table><caption>Percent of total open interest, Legacy futures-only report. Newest report first.</caption><thead><tr><th scope='col'>Report date (Tuesday)</th><th scope='col'>Open interest</th><th scope='col'>Gross long 4</th><th scope='col'>Gross short 4</th><th scope='col'>Gross long 8</th><th scope='col'>Gross short 8</th><th scope='col'>Net long 4</th><th scope='col'>Net short 4</th><th scope='col'>Net long 8</th><th scope='col'>Net short 8</th></tr></thead><tbody><tr><td>December 28, 2026</td><td>16,404</td><td>61.3%</td><td>24.5%</td><td>72.2%</td><td>44.0%</td><td>58.4%</td><td>24.5%</td><td>69.3%</td><td>44.0%</td></tr><tr><td>December 21, 2026</td><td>17,633</td><td>56.4%</td><td>30.5%</td><td>68.7%</td><td>47.2%</td><td>50.8%</td><td>29.3%</td><td>62.4%</td><td>42.6%</td></tr><tr><td>December 16, 2026</td><td>20,669</td><td>50.6%</td><td>25.8%</td><td>65.5%</td><td>41.8%</td><td>46.2%</td><td>25.8%</td><td>57.5%</td><td>39.2%</td></tr><tr><td>December 14, 2026</td><td>18,931</td><td>54.6%</td><td>26.5%</td><td>69.4%</td><td>45.0%</td><td>49.4%</td><td>25.4%</td><td>59.0%</td><td>39.1%</td></tr><tr><td>December 8, 2026</td><td>18,973</td><td>54.9%</td><td>25.9%</td><td>70.2%</td><td>44.1%</td><td>49.2%</td><td>25.4%</td><td>58.2%</td><td>38.4%</td></tr><tr><td>December 1, 2026</td><td>16,424</td><td>58.5%</td><td>31.3%</td><td>69.7%</td><td>48.8%</td><td>55.5%</td><td>30.0%</td><td>64.8%</td><td>47.5%</td></tr><tr><td>November 24, 2026</td><td>16,679</td><td>61.7%</td><td>30.9%</td><td>70.3%</td><td>47.8%</td><td>56.4%</td><td>26.8%</td><td>62.4%</td><td>41.2%</td></tr><tr><td>November 17, 2026</td><td>19,257</td><td>57.3%</td><td>33.8%</td><td>70.7%</td><td>49.6%</td><td>54.7%</td><td>30.9%</td><td>64.3%</td><td>43.4%</td></tr><tr><td>November 10, 2026</td><td>19,265</td><td>62.9%</td><td>32.6%</td><td>75.8%</td><td>49.1%</td><td>61.4%</td><td>29.8%</td><td>71.7%</td><td>43.6%</td></tr><tr><td>November 3, 2026</td><td>17,527</td><td>71.0%</td><td>34.6%</td><td>76.8%</td><td>49.9%</td><td>69.9%</td><td>33.4%</td><td>75.6%</td><td>48.2%</td></tr><tr><td>October 27, 2026</td><td>20,791</td><td>64.2%</td><td>31.5%</td><td>74.3%</td><td>53.6%</td><td>63.0%</td><td>29.8%</td><td>70.4%</td><td>49.3%</td></tr><tr><td>October 20, 2026</td><td>21,040</td><td>62.3%</td><td>31.4%</td><td>73.3%</td><td>52.4%</td><td>61.7%</td><td>29.9%</td><td>68.3%</td><td>47.9%</td></tr></tbody></table></div>\n\n<details class=\"cot\"><summary>Legacy futures-only: positions by trader category</summary>\n<p>CFTC Legacy futures-only report. Non-reportable positions are the residual between open interest and total reportable positions; the CFTC does not publish a trader count for them.</p><div class=\"table-wrap\"><table><caption>Report date December 28, 2026.</caption><thead><tr><th scope='col'>Category</th><th scope='col'>Positions (contracts)</th><th scope='col'>Change on the week</th><th scope='col'>Percent of open interest</th><th scope='col'>Number of traders</th></tr></thead><tbody><tr><td>Open interest</td><td>16,404</td><td>−1,229</td><td>—</td><td>109</td></tr><tr><td>Non-commercial long</td><td>14,442</td><td>+859</td><td>88.0%</td><td>42</td></tr><tr><td>Non-commercial short</td><td>11,919</td><td>−925</td><td>72.7%</td><td>59</td></tr><tr><td>Non-commercial spreading</td><td>1,128</td><td>−1,500</td><td>6.9%</td><td>15</td></tr><tr><td>Commercial long</td><td>58</td><td>−351</td><td>0.4%</td><td>1</td></tr><tr><td>Commercial short</td><td>2,429</td><td>+1,379</td><td>14.8%</td><td>6</td></tr><tr><td>Total reportable long</td><td>15,628</td><td>−992</td><td>95.3%</td><td>50</td></tr><tr><td>Total reportable short</td><td>15,476</td><td>−1,046</td><td>94.3%</td><td>74</td></tr><tr><td>Non-reportable long</td><td>776</td><td>−237</td><td>4.7%</td><td>—</td></tr><tr><td>Non-reportable short</td><td>928</td><td>−183</td><td>5.7%</td><td>—</td></tr></tbody></table></div>\n</details>\n<details class=\"cot\"><summary>Traders in Financial Futures (futures-only): full category breakdown</summary>\n<p>CFTC Traders in Financial Futures report, futures-only, same report date. Categories: Dealer/Intermediary, Asset Manager/Institutional, Leveraged Funds, Other Reportables, and Non-reportables. A dash in the trader-count column means the CFTC did not publish a count for that cell.</p><div class=\"table-wrap\"><table><caption>Report date December 28, 2026.</caption><thead><tr><th scope='col'>Category</th><th scope='col'>Positions (contracts)</th><th scope='col'>Change on the week</th><th scope='col'>Percent of open interest</th><th scope='col'>Number of traders</th></tr></thead><tbody><tr><td>Open interest</td><td>16,404</td><td>−1,229</td><td>—</td><td>109</td></tr><tr><td>Dealer/Intermediary long</td><td>5,559</td><td>+377</td><td>33.9%</td><td>11</td></tr><tr><td>Dealer/Intermediary short</td><td>1,246</td><td>−146</td><td>7.6%</td><td>8</td></tr><tr><td>Dealer/Intermediary spreading</td><td>269</td><td>−357</td><td>1.6%</td><td>4</td></tr><tr><td>Asset Manager/Institutional long</td><td>4,250</td><td>+298</td><td>25.9%</td><td>4</td></tr><tr><td>Asset Manager/Institutional short</td><td>3,012</td><td>+946</td><td>18.4%</td><td>11</td></tr><tr><td>Asset Manager/Institutional spreading</td><td>413</td><td>−761</td><td>2.5%</td><td>—</td></tr><tr><td>Leveraged Funds long</td><td>4,358</td><td>+121</td><td>26.6%</td><td>25</td></tr><tr><td>Leveraged Funds short</td><td>9,203</td><td>−307</td><td>56.1%</td><td>42</td></tr><tr><td>Leveraged Funds spreading</td><td>446</td><td>−755</td><td>2.7%</td><td>9</td></tr><tr><td>Other Reportables long</td><td>333</td><td>+88</td><td>2.0%</td><td>—</td></tr><tr><td>Other Reportables short</td><td>887</td><td>+337</td><td>5.4%</td><td>4</td></tr><tr><td>Other Reportables spreading</td><td>0</td><td>−3</td><td>0.0%</td><td>0</td></tr><tr><td>Non-reportable long</td><td>776</td><td>−237</td><td>4.7%</td><td>—</td></tr><tr><td>Non-reportable short</td><td>928</td><td>−183</td><td>5.7%</td><td>—</td></tr></tbody></table></div>\n</details>\n<details class=\"cot\"><summary>Futures-and-options-combined comparison</summary>\n<p>The futures-and-options-combined reports add options positions, counted in futures-equivalent contracts. Open interest: 16,404 futures-only versus 16,578 combined, a difference of 174 contracts (1.0% of combined open interest), report date December 28, 2026.</p><h4>Legacy, futures and options combined</h4><div class=\"table-wrap\"><table><thead><tr><th scope='col'>Category</th><th scope='col'>Positions (contracts)</th><th scope='col'>Change on the week</th><th scope='col'>Percent of open interest</th><th scope='col'>Number of traders</th></tr></thead><tbody><tr><td>Open interest</td><td>16,578</td><td>−1,676</td><td>—</td><td>111</td></tr><tr><td>Non-commercial long</td><td>14,440</td><td>+978</td><td>87.1%</td><td>43</td></tr><tr><td>Non-commercial short</td><td>11,923</td><td>−766</td><td>71.9%</td><td>59</td></tr><tr><td>Non-commercial spreading</td><td>1,270</td><td>−2,043</td><td>7.7%</td><td>19</td></tr><tr><td>Commercial long</td><td>58</td><td>−351</td><td>0.4%</td><td>2</td></tr><tr><td>Commercial short</td><td>2,429</td><td>+1,379</td><td>14.7%</td><td>6</td></tr><tr><td>Total reportable long</td><td>15,769</td><td>−1,417</td><td>95.1%</td><td>55</td></tr><tr><td>Total reportable short</td><td>15,622</td><td>−1,431</td><td>94.2%</td><td>75</td></tr><tr><td>Non-reportable long</td><td>808</td><td>−259</td><td>4.9%</td><td>—</td></tr><tr><td>Non-reportable short</td><td>955</td><td>−245</td><td>5.8%</td><td>—</td></tr></tbody></table></div>\n<h4>Traders in Financial Futures, futures and options combined</h4><div class=\"table-wrap\"><table><thead><tr><th scope='col'>Category</th><th scope='col'>Positions (contracts)</th><th scope='col'>Change on the week</th><th scope='col'>Percent of open interest</th><th scope='col'>Number of traders</th></tr></thead><tbody><tr><td>Open interest</td><td>16,578</td><td>−1,675</td><td>—</td><td>111</td></tr><tr><td>Dealer/Intermediary long</td><td>5,559</td><td>+377</td><td>33.5%</td><td>11</td></tr><tr><td>Dealer/Intermediary short</td><td>1,220</td><td>−68</td><td>7.4%</td><td>8</td></tr><tr><td>Dealer/Intermediary spreading</td><td>295</td><td>−435</td><td>1.8%</td><td>5</td></tr><tr><td>Asset Manager/Institutional long</td><td>4,251</td><td>+298</td><td>25.6%</td><td>4</td></tr><tr><td>Asset Manager/Institutional short</td><td>3,012</td><td>+946</td><td>18.2%</td><td>11</td></tr><tr><td>Asset Manager/Institutional spreading</td><td>413</td><td>−761</td><td>2.5%</td><td>—</td></tr><tr><td>Leveraged Funds long</td><td>4,349</td><td>+227</td><td>26.2%</td><td>26</td></tr><tr><td>Leveraged Funds short</td><td>9,233</td><td>−221</td><td>55.7%</td><td>42</td></tr><tr><td>Leveraged Funds spreading</td><td>562</td><td>−1,185</td><td>3.4%</td><td>12</td></tr><tr><td>Other Reportables long</td><td>340</td><td>+100</td><td>2.1%</td><td>4</td></tr><tr><td>Other Reportables short</td><td>887</td><td>+331</td><td>5.4%</td><td>4</td></tr><tr><td>Other Reportables spreading</td><td>0</td><td>−38</td><td>0.0%</td><td>0</td></tr><tr><td>Non-reportable long</td><td>809</td><td>−258</td><td>4.9%</td><td>—</td></tr><tr><td>Non-reportable short</td><td>956</td><td>−244</td><td>5.8%</td><td>—</td></tr></tbody></table></div>\n</details>\n<h3>US spot Bitcoin ETF flows and holdings</h3>\n<p>Daily net flows for US spot Bitcoin ETFs are compiled publicly by Farside Investors at <a href=\"https://farside.co.uk/btc/\" rel=\"noopener\">farside.co.uk/btc/</a>. That table is not republished here (no public republication license was found in Farside's terms). Combined holdings for all issuers were not obtained from a source that allows public display. Issuer-level holdings files that prohibit posting or distribution are not used on this page.</p>\n<h3>CME daily settlements, volume, open interest, basis, and options</h3>\n<p>For CME Bitcoin futures (BTC) daily settlements, volume and open interest, see CME Group's <a href=\"https://www.cmegroup.com/markets/cryptocurrencies/bitcoin/bitcoin.quotes.html\" target=\"_blank\" rel=\"noopener\">Bitcoin futures quotes</a>, <a href=\"https://www.cmegroup.com/markets/cryptocurrencies/bitcoin/bitcoin.settlements.html\" target=\"_blank\" rel=\"noopener\">settlements</a>, <a href=\"https://www.cmegroup.com/markets/cryptocurrencies/bitcoin/bitcoin.volume.html\" target=\"_blank\" rel=\"noopener\">volume and open interest</a>, and the <a href=\"https://www.cmegroup.com/market-data/daily-bulletin.html\" target=\"_blank\" rel=\"noopener\">CME Daily Bulletin</a>, which includes Bitcoin futures and options. This page does not republish CME data. Weekly open interest and positioning above are from the CFTC report.</p>\n</div></section>\n\n<section class=\"alt tracker\" id=\"bfg-fedwatch\"><div class=\"wrap wrap-tracker\"><style>#bfg-fedwatch table.fw th,#bfg-fedwatch table.fw td{font-size:.9rem;white-space:nowrap}#bfg-fedwatch table.fw td.num{font-variant-numeric:tabular-nums;text-align:right}#bfg-fedwatch table.fw th.rng{text-align:right}#bfg-fedwatch table.fw td.top{background:#e8eef7;color:var(--navy);font-weight:700;border-bottom:2px solid var(--navy)}#bfg-fedwatch table.fw td.zero{color:#b9b3a6}#bfg-fedwatch table.fw td.cur,#bfg-fedwatch table.fw th.cur{border-top:3px solid var(--navy)}#bfg-fedwatch .fw-label{font-size:.9rem;color:var(--muted)}</style><h2>BFG FedWatch</h2><p class=\"fw-label\">BFG calculation using CME&#x27;s FedWatch method from 30-Day Fed Funds futures (delayed ~10 min). Not affiliated with CME.</p><div class=\"metric-grid\"><div class=\"metric\"><span class=\"lbl\">Fed target range</span><span class=\"val\">4.00–4.25%</span><span class=\"sub\">New York Fed</span></div><div class=\"metric\"><span class=\"lbl\">Effective fed funds rate</span><span class=\"val\">4.14%</span><span class=\"sub\">New York Fed, 2026-12-29</span></div><div class=\"metric\"><span class=\"lbl\">As of</span><span class=\"val\" style=\"font-size:1.05rem\">3:11 PM CT, December 30, 2026</span><span class=\"sub\">Futures quotes delayed about 10 minutes</span></div></div><div class=\"table-wrap\"><table class=\"fw stack\"><caption>Probability of each fed funds target range in effect after each FOMC meeting (decision date shown). The highest-probability range for each meeting is highlighted. Probabilities are cumulative across meetings, starting from the current range.</caption><thead><tr><th scope='col'>Meeting</th><th scope='col' class='rng cur'>4.00–4.25%<br><small>current</small></th><th scope='col' class='rng'>4.25–4.50%</th><th scope='col' class='rng'>4.50–4.75%</th><th scope='col' class='rng'>4.75–5.00%</th><th scope='col' class='rng'>5.00–5.25%</th><th scope='col' class='rng'>5.25–5.50%</th></tr></thead><tbody><tr><th scope='row'>Jan 27, 2027</th><td class='num' data-label='4.00–4.25%'>15.0%</td><td class='num top' data-label='4.25–4.50%'>85.0%</td><td class='num zero' data-label='4.50–4.75%'>0.0%</td><td class='num zero' data-label='4.75–5.00%'>0.0%</td><td class='num zero' data-label='5.00–5.25%'>0.0%</td><td class='num zero' data-label='5.25–5.50%'>0.0%</td></tr><tr><th scope='row'>Mar 17, 2027</th><td class='num' data-label='4.00–4.25%'>4.3%</td><td class='num' data-label='4.25–4.50%'>34.8%</td><td class='num top' data-label='4.50–4.75%'>60.9%</td><td class='num zero' data-label='4.75–5.00%'>0.0%</td><td class='num zero' data-label='5.00–5.25%'>0.0%</td><td class='num zero' data-label='5.25–5.50%'>0.0%</td></tr><tr><th scope='row'>Apr 28, 2027</th><td class='num' data-label='4.00–4.25%'>2.8%</td><td class='num' data-label='4.25–4.50%'>24.3%</td><td class='num top' data-label='4.50–4.75%'>52.0%</td><td class='num' data-label='4.75–5.00%'>20.9%</td><td class='num zero' data-label='5.00–5.25%'>0.0%</td><td class='num zero' data-label='5.25–5.50%'>0.0%</td></tr><tr><th scope='row'>Jun 9, 2027</th><td class='num' data-label='4.00–4.25%'>1.8%</td><td class='num' data-label='4.25–4.50%'>16.4%</td><td class='num top' data-label='4.50–4.75%'>41.8%</td><td class='num' data-label='4.75–5.00%'>32.3%</td><td class='num' data-label='5.00–5.25%'>7.7%</td><td class='num zero' data-label='5.25–5.50%'>0.0%</td></tr><tr><th scope='row'>Jul 28, 2027</th><td class='num' data-label='4.00–4.25%'>1.5%</td><td class='num' data-label='4.25–4.50%'>14.5%</td><td class='num top' data-label='4.50–4.75%'>38.5%</td><td class='num' data-label='4.75–5.00%'>33.6%</td><td class='num' data-label='5.00–5.25%'>10.9%</td><td class='num' data-label='5.25–5.50%'>1.0%</td></tr><tr><th scope='row'>Sep 15, 2027</th><td class='num' data-label='4.00–4.25%'>1.8%</td><td class='num' data-label='4.25–4.50%'>15.0%</td><td class='num top' data-label='4.50–4.75%'>38.4%</td><td class='num' data-label='4.75–5.00%'>33.1%</td><td class='num' data-label='5.00–5.25%'>10.7%</td><td class='num' data-label='5.25–5.50%'>1.0%</td></tr></tbody></table></div>\n<p>Each percentage comes from the price of the 30-Day Fed Funds futures contract for each month: 100 minus the price is the implied average fed funds rate, and the change in that rate across a meeting, in 25 bp steps, sets the probability of each target range. The figures are market prices at the time shown, not a forecast.</p><p class=\"small\">Research, not advice.</p></div></section>\n\n<section class=\"tracker\" id=\"coverage\"><div class=\"wrap wrap-tracker\">\n<h3>Source, timing, method, and quality</h3>\n<div class=\"table-wrap\"><table class=\"quality\"><thead><tr><th scope='col'>Metric</th><th scope='col'>Method</th><th scope='col'>As-of / lag</th><th scope='col'>Quality check</th></tr></thead><tbody><tr><td>Kalshi mark</td><td>Kalshi public API, KXBTCPERP settlement mark / contract size</td><td>3:10 PM CT, December 30, 2026</td><td>This is the Bitcoin price used on this site. Bid/ask mid is shown for context only.</td></tr><tr><td>Kalshi basis</td><td>Mark minus Kalshi reference_price (same snapshot)</td><td>3:11 PM CT, December 30, 2026</td><td>A gap between mark and reference_price is the Kalshi basis, not a second venue's price.</td></tr><tr><td>Funding</td><td>Kalshi historical settled rates and the public funding-rate estimate</td><td>Last settled 3:00 PM CT, December 30, 2026; estimate as of 3:11 PM CT, December 30, 2026</td><td>631 settled periods in the sample. Zero rates are kept (not dropped).</td></tr><tr><td>Open interest</td><td>Kalshi market open interest (contracts and notional at the mark)</td><td>3:11 PM CT, December 30, 2026</td><td>24-hour and 7-day changes are vs the same Kalshi series.</td></tr><tr><td>CT daily bars</td><td>Hourly KXBTCPERP candles bucketed to the America/Chicago date</td><td>Sample 5:00 PM CT, June 13, 2026 through 3:00 PM CT, December 30, 2026</td><td>4757 hourly bars, 201 CT daily bars. History starts when the public API series begins (June 3, 2026 in this sample).</td></tr><tr><td>ATR(14)</td><td>Simple 14-day average of true range on CT daily bars (not Wilder smoothing)</td><td>3:11 PM CT, December 30, 2026</td><td>True range uses the prior CT daily close. Report as a dollar range, not a forecast.</td></tr><tr><td>Realized vol 7d / 30d</td><td>Sample standard deviation of the last N CT close-to-close log returns, annualized x sqrt(365) x 100</td><td>3:11 PM CT, December 30, 2026</td><td>A short window can move sharply after a large day. Not implied volatility.</td></tr><tr><td>Drawdown from period high</td><td>Mark / sample-period high - 1</td><td>Period high $87,426 at 4:00 PM CT, September 21, 2026</td><td>The period is the Kalshi public candle sample, not all-time history.</td></tr><tr><td>Confirmed swings</td><td>5-bar (two neighbors on each side) confirmed highs and lows on CT daily bars</td><td>3:11 PM CT, December 30, 2026</td><td>Labels (higher/lower high or low) are structural descriptions of those confirmed points, not a view.</td></tr><tr><td>CFTC TFF</td><td>CFTC Traders in Financial Futures, futures-only, public Socrata dataset; net = long - short (spreads excluded)</td><td>As-of December 28, 2026 (typically published the following Friday)</td><td>CME Bitcoin (5 BTC) and Micro Bitcoin are shown separately and are not added. Other Bitcoin-named markets are omitted.</td></tr><tr><td>CFTC concentration (top 4 / top 8)</td><td>CFTC Legacy futures-only Commitments of Traders, CME Bitcoin (contract code 133741); percent of open interest held by the 4 or fewer and 8 or fewer largest traders, gross and net; weekly change and 52-week range computed by Burke Futures</td><td>Report date December 28, 2026; scheduled release January 4, 2027</td><td>The same concentration fields in the CFTC Traders in Financial Futures futures-only dataset matched in 120 of 120 overlapping weeks.</td></tr><tr><td>Technicals (RSI, MACD, moving averages, ATR, volatility band width)</td><td>Burke Futures calculation on Kalshi KXBTCPERP hourly candles: Wilder RSI(14); MACD 12/26/9 from EMAs seeded with an SMA; population standard deviation for band width; simple-average ATR(14)</td><td>Last hourly close at 3:00 PM CT, December 30, 2026</td><td>ATR(14) from this section equals the Price action section ($2,123.07 vs $2,123.07). RSI(14) recomputed with a second implementation: — vs —. History starts Jun 13, 2026, so 200-bar daily averages are not available until enough daily bars print.</td></tr></tbody></table></div>\n\n</div></section>\n\n<section class=\"alt tracker\" id=\"sources\"><div class=\"wrap wrap-tracker\">\n<h2>Sources</h2>\n<ul>\n<li>Kalshi public trade API, market KXBTCPERP — prices, funding, open interest, and volume. <a href=\"https://kalshi.com\" rel=\"noopener\">kalshi.com</a>. Not an affiliation.</li>\n<li>CFTC Traders in Financial Futures (futures only), public reporting — CME Bitcoin and Micro Bitcoin. <a href=\"https://publicreporting.cftc.gov\" rel=\"noopener\">publicreporting.cftc.gov</a>.</li>\n<li>CFTC Legacy futures-only Commitments of Traders, public reporting — CME Bitcoin futures concentration held by the four and eight largest traders. <a href=\"https://publicreporting.cftc.gov\" rel=\"noopener\">publicreporting.cftc.gov</a>.</li>\n<li>Farside Investors US spot Bitcoin ETF flow table is cited as a public compilation only; the table itself is not republished. <a href=\"https://farside.co.uk/btc/\" rel=\"noopener\">farside.co.uk/btc/</a>.</li>\n<li>Technicals are calculated by Burke Futures from the Kalshi candles listed above; no third-party technical ratings are used.</li>\n</ul>\n<p class=\"small\">Research and education only, not advice. See the full <a href=\"disclaimer.html\">disclaimer</a>.</p>\n</div></section>\n<section class=\"followbar\" id=\"follow\"><div class=\"wrap narrow\"><p class=\"followline\"><a href=\"https://x.com/BFG_Trading\" rel=\"noopener\">Follow @BFG_Trading on X</a> for the live tape.</p></div></section>\n",
   "technicals": {
-    "asof": "2026-12-30 10:00 CT",
-    "history_note": "Kalshi KXBTCPERP hourly history starts June 13, 2026: 30 CT weekly bars (Monday-Sunday), 201 CT daily bars and 1201 four-hour bars. Where a column does not yet have enough bars for an indicator, the cell says so.",
+    "asof": "2026-12-30 15:00 CT",
+    "history_note": "Kalshi KXBTCPERP hourly history starts June 13, 2026: 30 CT weekly bars (Monday-Sunday), 201 CT daily bars and 1200 four-hour bars. Where a column does not yet have enough bars for an indicator, the cell says so.",
     "weekly": {
       "timeframe": "1W (CT weeks Monday-Sunday)",
       "bars": 30,
-      "last_close": 48830.99999999999,
-      "rsi14": 32.02475690352681,
+      "last_close": 48224.99999999999,
+      "rsi14": 31.13673785290233,
       "atr14": 7553.714285714285,
       "macd": {
-        "macd": -6528.419580529364,
+        "macd": -6576.7614608712465,
         "signal": null,
         "hist": null
       },
       "band": {
-        "mid": 69248.35,
-        "upper": 97778.43749565975,
-        "lower": 40718.262504340266,
-        "width_pct": 82.3993279136896,
-        "position": 0.14217862978678056
+        "mid": 69218.05,
+        "upper": 97835.96105217151,
+        "lower": 40600.1389478285,
+        "width_pct": 82.68915709752443,
+        "position": 0.1332183372551388
       },
       "sma": {
-        "20": 69248.35,
+        "20": 69218.05,
         "50": null,
         "200": null
       },
       "ema": {
-        "20": 61258.19601726618,
+        "20": 61200.481731551896,
         "50": null,
         "200": null
       },
       "dist_sma_pct": {
-        "20": -29.484240418724795,
+        "20": -30.328866531201047,
         "50": null,
         "200": null
       },
       "dist_ema_pct": {
-        "20": -20.286585020824756,
+        "20": -21.201600648287698,
         "50": null,
         "200": null
       },
-      "atr14_pct": 15.469096036768216,
+      "atr14_pct": 15.663482189143155,
       "first_bar": "2026-06-08",
-      "rvol_7w": 68.11763486375732,
+      "rvol_7w": 67.38667672895818,
       "rvol_30w": null,
       "macd_line_only": null,
       "first_week_monday": "2026-06-08",
@@ -1010,101 +1010,101 @@
     "daily": {
       "timeframe": "1D (CT dates)",
       "bars": 201,
-      "last_close": 48830.99999999999,
-      "rsi14": 47.07217640321847,
+      "last_close": 48224.99999999999,
+      "rsi14": 44.833697475158885,
       "atr14": 2123.0714285714284,
       "macd": {
-        "macd": -1341.2066434243752,
-        "signal": -2230.765671599864,
-        "hist": 889.559028175489
+        "macd": -1389.5485237662579,
+        "signal": -2240.4340476682405,
+        "hist": 850.8855239019827
       },
       "band": {
-        "mid": 47126.45,
-        "upper": 50276.669895499355,
-        "lower": 43976.23010450064,
-        "width_pct": 13.369222148069113,
-        "position": 0.7705446058599345
+        "mid": 47096.15,
+        "upper": 50191.384613078626,
+        "lower": 44000.91538692138,
+        "width_pct": 13.144321194316836,
+        "position": 0.6823528974556793
       },
       "sma": {
-        "20": 47126.45,
-        "50": 53807.62,
-        "200": 68035.03
+        "20": 47096.15,
+        "50": 53795.5,
+        "200": 68032.0
       },
       "ema": {
-        "20": 48571.87126647285,
-        "50": 54324.21404553585,
-        "200": 67921.56997512438
+        "20": 48514.15698075857,
+        "50": 54300.4493396535,
+        "200": 67915.54012437811
       },
       "dist_sma_pct": {
-        "20": 3.6169709367032565,
-        "50": -9.2489130721634,
-        "200": -28.226679697208933
+        "20": 2.3969050548717785,
+        "50": -10.35495534013069,
+        "200": -29.11424035747885
       },
       "dist_ema_pct": {
-        "20": 0.5334954712893802,
-        "50": -10.11190707873163,
-        "200": -28.106785491142393
+        "20": -0.5960259824225322,
+        "50": -11.18858023006607,
+        "200": -28.99268722345072
       },
-      "atr14_pct": 4.347794287586633,
+      "atr14_pct": 4.40242908983189,
       "first_bar": "2026-06-13",
-      "rvol_7d": 46.5316725942483,
-      "rvol_30d": 85.32048129897684
+      "rvol_7d": 44.97989601692451,
+      "rvol_30d": 84.93597774039972
     },
     "h4": {
       "timeframe": "4H (CT-aligned blocks)",
-      "bars": 1201,
-      "last_close": 48830.99999999999,
-      "rsi14": 53.126013442312534,
-      "atr14": 665.6428571428571,
+      "bars": 1200,
+      "last_close": 48224.99999999999,
+      "rsi14": 45.28074798565388,
+      "atr14": 642.2142857142846,
       "macd": {
-        "macd": -24.13582920130284,
-        "signal": -10.037785602895486,
-        "hist": -14.098043598407354
+        "macd": -81.2478803054255,
+        "signal": -30.240374343971865,
+        "hist": -51.00750596145363
       },
       "band": {
-        "mid": 48713.55,
-        "upper": 49768.37803811806,
-        "lower": 47658.72196188194,
-        "width_pct": 4.330737702828307,
-        "position": 0.555672581575256
+        "mid": 48623.5,
+        "upper": 49626.83613510129,
+        "lower": 47620.16386489871,
+        "width_pct": 4.126959742105334,
+        "position": 0.30141251468044855
       },
       "sma": {
-        "20": 48713.55,
-        "50": 48515.28,
-        "200": 49483.745
+        "20": 48623.5,
+        "50": 48568.42,
+        "200": 49415.56
       },
       "ema": {
-        "20": 48644.91215543908,
-        "50": 48331.137137816906,
-        "200": 51091.596063514065
+        "20": 48564.68015877595,
+        "50": 48309.379356941354,
+        "200": 51058.47119643999
       },
       "dist_sma_pct": {
-        "20": 0.24110334804174904,
-        "50": 0.6507640479452848,
-        "200": -1.3191099420628127
+        "20": -0.8195625571997267,
+        "50": -0.7070849741457663,
+        "200": -2.409281610893421
       },
       "dist_ema_pct": {
-        "20": 0.3825432842108789,
-        "50": 1.0342460198230485,
-        "200": -4.424594723374531
+        "20": -0.6994386819091813,
+        "50": -0.17466454354114758,
+        "200": -5.549463448560044
       },
-      "atr14_pct": 1.3631563087851102,
+      "atr14_pct": 1.3317040657631618,
       "first_bar": [
         "2026-06-13",
-        8
+        16
       ]
     },
     "levels": {
-      "mark": 48830.99999999999,
+      "mark": 48224.99999999999,
       "period_high": 87425.99999999999,
       "period_high_at": "2026-09-21 16:00 CT",
       "period_low": 40750.0,
       "period_low_at": "2026-12-05 08:00 CT",
-      "dist_from_period_high_pct": -44.14590625214467,
-      "dist_from_period_low_pct": 19.83067484662575,
+      "dist_from_period_high_pct": -44.8390638940361,
+      "dist_from_period_low_pct": 18.343558282208573,
       "high_low_7d": {
         "high": 50683.99999999999,
-        "low": 46593.99999999999
+        "low": 46784.99999999999
       },
       "high_low_30d": {
         "high": 61448.0,
@@ -1117,6 +1117,12 @@
       "swings_above": [
         {
           "kind": "high",
+          "date": "2026-12-13",
+          "price": 48739.99999999999,
+          "structure": "lower high"
+        },
+        {
+          "kind": "high",
           "date": "2026-12-25",
           "price": 50683.99999999999,
           "structure": "higher high"
@@ -1126,21 +1132,9 @@
           "date": "2026-12-09",
           "price": 51096.0,
           "structure": "lower high"
-        },
-        {
-          "kind": "low",
-          "date": "2026-11-21",
-          "price": 55054.99999999999,
-          "structure": "lower low"
         }
       ],
       "swings_below": [
-        {
-          "kind": "high",
-          "date": "2026-12-13",
-          "price": 48739.99999999999,
-          "structure": "lower high"
-        },
         {
           "kind": "low",
           "date": "2026-12-28",
@@ -1152,15 +1146,21 @@
           "date": "2026-12-19",
           "price": 47454.0,
           "structure": "lower high"
+        },
+        {
+          "kind": "low",
+          "date": "2026-12-11",
+          "price": 45614.0,
+          "structure": "higher low"
         }
       ]
     }
   },
   "fedwatch": {
     "version": 1,
-    "as_of_ct": "2026-12-30T10:07:41-06:00",
-    "as_of_label": "10:07 AM CT, December 30, 2026",
-    "futures_quotes_latest_ct": "2026-12-30T09:56:49-06:00",
+    "as_of_ct": "2026-12-30T15:11:05-06:00",
+    "as_of_label": "3:11 PM CT, December 30, 2026",
+    "futures_quotes_latest_ct": "2026-12-30T14:03:54-06:00",
     "futures_delay_note": "30-Day Fed Funds futures quotes delayed about 10 minutes",
     "current_target_range": "4.00–4.25",
     "current_target_source": "NY Fed",
@@ -1181,64 +1181,64 @@
         "decision_date": "2027-03-17",
         "label": "Mar 17, 2027",
         "most_likely_range": "4.50–4.75",
-        "most_likely_pct": 62.5,
+        "most_likely_pct": 60.9,
         "target_range_distribution_pct": {
-          "4.00–4.25": 4.0,
-          "4.25–4.50": 33.5,
-          "4.50–4.75": 62.5
+          "4.00–4.25": 4.3,
+          "4.25–4.50": 34.8,
+          "4.50–4.75": 60.9
         }
       },
       {
         "decision_date": "2027-04-28",
         "label": "Apr 28, 2027",
         "most_likely_range": "4.50–4.75",
-        "most_likely_pct": 51.9,
+        "most_likely_pct": 52.0,
         "target_range_distribution_pct": {
-          "4.00–4.25": 2.5,
-          "4.25–4.50": 22.8,
-          "4.50–4.75": 51.9,
-          "4.75–5.00": 22.8
+          "4.00–4.25": 2.8,
+          "4.25–4.50": 24.3,
+          "4.50–4.75": 52.0,
+          "4.75–5.00": 20.9
         }
       },
       {
         "decision_date": "2027-06-09",
         "label": "Jun 9, 2027",
         "most_likely_range": "4.50–4.75",
-        "most_likely_pct": 41.2,
+        "most_likely_pct": 41.8,
         "target_range_distribution_pct": {
-          "4.00–4.25": 1.6,
-          "4.25–4.50": 15.3,
-          "4.50–4.75": 41.2,
-          "4.75–5.00": 33.5,
-          "5.00–5.25": 8.4
+          "4.00–4.25": 1.8,
+          "4.25–4.50": 16.4,
+          "4.50–4.75": 41.8,
+          "4.75–5.00": 32.3,
+          "5.00–5.25": 7.7
         }
       },
       {
         "decision_date": "2027-07-28",
         "label": "Jul 28, 2027",
         "most_likely_range": "4.50–4.75",
-        "most_likely_pct": 37.8,
+        "most_likely_pct": 38.5,
         "target_range_distribution_pct": {
-          "4.00–4.25": 1.4,
-          "4.25–4.50": 13.5,
-          "4.50–4.75": 37.8,
-          "4.75–5.00": 34.5,
-          "5.00–5.25": 11.7,
-          "5.25–5.50": 1.1
+          "4.00–4.25": 1.5,
+          "4.25–4.50": 14.5,
+          "4.50–4.75": 38.5,
+          "4.75–5.00": 33.6,
+          "5.00–5.25": 10.9,
+          "5.25–5.50": 1.0
         }
       },
       {
         "decision_date": "2027-09-15",
         "label": "Sep 15, 2027",
         "most_likely_range": "4.50–4.75",
-        "most_likely_pct": 37.8,
+        "most_likely_pct": 38.4,
         "target_range_distribution_pct": {
-          "4.00–4.25": 1.4,
-          "4.25–4.50": 13.5,
-          "4.50–4.75": 37.8,
-          "4.75–5.00": 34.5,
-          "5.00–5.25": 11.7,
-          "5.25–5.50": 1.1
+          "4.00–4.25": 1.8,
+          "4.25–4.50": 15.0,
+          "4.50–4.75": 38.4,
+          "4.75–5.00": 33.1,
+          "5.00–5.25": 10.7,
+          "5.25–5.50": 1.0
         }
       }
     ]
